@@ -6,6 +6,400 @@
 
 const LICOES = [
   {
+    id: 9,
+    titulo: "Testando os profetas",
+    data: "21 de Novembro de 2026",
+    semana: "Lição 9 - 4º Trimestre 2026",
+    versiculo: "1Jo 4:1",
+    texto: "Amados, não deem crédito a qualquer espírito, mas provem os espíritos para ver se procedem de Deus; porque muitos falsos profetas têm saído mundo afora",
+    resumo: "Assim como pedras preciosas precisam ser testadas para que sua autenticidade seja comprovada, as alegações ao dom profético devem ser examinadas com rigor. A Bíblia fornece testes seguros para distinguir os verdadeiros mensageiros dos falsos profetas, exigindo harmonia com as Escrituras, centralidade em Cristo e frutos condizentes. Ao aplicar esses critérios, o povo de Deus permanece protegido contra enganos e alicerçado na verdade divina.",
+    leituras: [{"ref": "Dn 10:7-19", "versoes": {"naa": "Só eu, Daniel, tive aquela visão. Os homens que estavam comigo nada viram, mas ficaram com muito medo, fugiram e se esconderam. Assim, fiquei sozinho e contemplei esta grande visão, e não restou força em mim. O meu rosto mudou de cor e se desfigurou, e perdi as forças. Contudo, ouvi a voz das suas palavras; e, ouvindo essa voz, caí sem sentidos, com o rosto em terra. Eis que a mão de alguém tocou em mim, e me ajudou a ficar de joelhos, apoiado nas palmas das mãos. Ele me disse: — Daniel, homem muito amado, esteja atento às palavras que vou lhe dizer. Fique em pé, porque fui enviado para falar com você. Enquanto ele falava comigo, eu me pus em pé, tremendo. Então ele me disse: — Não tenha medo, Daniel, porque as suas palavras foram ouvidas, desde o primeiro dia em que você dispôs o coração a compreender e a se humilhar na presença do seu Deus. Foi por causa dessas suas palavras que eu vim. Mas o príncipe do reino da Pérsia me resistiu durante vinte e um dias. Porém Miguel, um dos príncipes mais importantes, veio me ajudar, e eu fiquei ali com os reis da Pérsia. Agora, vim para fazer com que você entenda o que vai acontecer com o seu povo nos últimos dias. Porque a visão se refere a dias ainda distantes. Enquanto ele me dizia essas palavras, dirigi o olhar para o chão e fiquei mudo. Então um ser semelhante aos filhos dos homens me tocou os lábios, e passei a falar. Eu disse àquele que estava diante de mim: — Meu senhor, essa visão me causou muita dor, e eu fiquei sem força alguma. Como pode este seu servo falar com o meu senhor? Porque, quanto a mim, não me resta mais nenhuma força, e quase não posso respirar. Então aquele ser semelhante a um homem tocou em mim outra vez e me fortaleceu. E disse: — Não tenha medo, homem muito amado! Que a paz esteja com você! Anime-se! Sim, anime-se! Enquanto ele falava comigo, fiquei fortalecido e disse: — Fale agora, meu senhor, pois as suas palavras me fortaleceram.", "ntlh": "Eu fui o único que vi essa visão. Os meus companheiros não viram nada, mas ficaram apavorados, e fugiram, e se esconderam. Eu estava ali sozinho enquanto via essa visão impressionante. Fiquei pálido de medo e perdi as forças. Quando ouvi o anjo falar, desmaiei e caí de bruços no chão. Aí a mão de alguém me levantou, e eu fiquei de joelhos, apoiando-me nas palmas das mãos. E o anjo me disse: — Daniel, Deus o ama muito e me mandou falar com você. Fique de pé e preste atenção no que vou dizer. Então eu fiquei de pé, tremendo dos pés até a cabeça. Aí ele disse: — Não fique com medo, Daniel, pois Deus ouviu a sua oração desde a primeira vez que você se humilhou na presença dele a fim de ganhar sabedoria. Eu vim em resposta à sua oração. O anjo protetor do Reino da Pérsia lutou contra mim durante vinte e um dias. Mas Miguel, um dos anjos-chefes, veio me ajudar, pois eu estava lutando sozinho contra os reis da Pérsia. Agora, eu vim explicar a você o que vai acontecer com o seu povo, pois essa visão é a respeito de coisas futuras. Enquanto ele me dizia isso, eu fiquei calado, olhando para o chão. De repente, um ser parecido com um homem tocou nos meus lábios; aí comecei a falar e disse ao anjo que estava na minha frente: — Meu senhor, essa visão me deixou aflito, e estou me sentindo fraco. Como é que eu, o seu criado, posso falar com o senhor? Estou completamente sem forças e quase não posso respirar. Então ele me tocou de novo, e com isso senti as minhas forças voltarem. Ele disse: — Deus o ama. Portanto, não fique com medo. Que a paz de Deus esteja com você. Anime-se! Tenha coragem! Então eu me senti bem mais forte e respondi: — Fale, pois o senhor me deu novas forças.", "nvi": "Somente eu, Daniel, tive a visão; os que me acompanhavam nada viram, mas foram tomados de tanto pavor que fugiram e se esconderam. Assim fiquei sozinho, olhando para aquela grande visão; fiquei sem forças, muito pálido, e quase desfaleci. Então eu o ouvi falando e, ao ouvi-lo, caí prostrado com o rosto em terra, e perdi os sentidos. Em seguida, a mão de alguém tocou em mim e me pôs sobre as minhas mãos e os meus joelhos vacilantes. E ele disse: “Daniel, você é muito amado. Preste bem atenção ao que vou falar; levante-se, pois eu fui enviado a você”. Quando ele me disse isso, pus-me em pé, tremendo. E ele prosseguiu: “Não tenha medo, Daniel. Desde o primeiro dia em que você decidiu buscar entendimento e humilhar-se diante do seu Deus, suas palavras foram ouvidas, e eu vim em resposta a elas. Mas o príncipe do reino da Pérsia me resistiu durante vinte e um dias. Então Miguel, um dos príncipes supremos, veio em minha ajuda, pois eu fui impedido de continuar ali com os reis da Pérsia. Agora vim explicar a você o que acontecerá ao seu povo no futuro, pois a visão se refere a uma época futura”. Quando ele me disse isso, prostrei-me com o rosto em terra, sem conseguir falar. Então um ser que parecia homem tocou nos meus lábios, e eu abri a minha boca e comecei a falar. Eu disse àquele que estava em pé diante de mim: Estou angustiado por causa da visão, meu senhor, e quase desfaleço. Como posso eu, teu servo, conversar contigo, meu senhor? Minhas forças se foram, e mal posso respirar. O ser que parecia homem tocou em mim outra vez e me deu forças. Ele disse: “Não tenha medo, você, que é muito amado. Que a paz seja com você! Seja forte! Seja forte!” Ditas essas palavras, senti-me fortalecido e disse: Fala, meu senhor, visto que me deste forças.", "acf": "E só eu, Daniel, tive aquela visão. Os homens que estavam comigo não a viram; contudo caiu sobre eles um grande temor, e fugiram, escondendo-se. Fiquei, pois, eu só, a contemplar esta grande visão, e não ficou força em mim; transmudou-se o meu semblante em corrupção, e não tive força alguma. Contudo ouvi a voz das suas palavras; e, ouvindo o som das suas palavras, eu caí sobre o meu rosto num profundo sono, com o meu rosto em terra. E eis que certa mão me tocou, e fez com que me movesse sobre os meus joelhos e sobre as palmas das minhas mãos. E me disse: Daniel, homem muito amado, entende as palavras que vou te dizer, e levanta-te sobre os teus pés, porque a ti sou enviado. E, falando ele comigo esta palavra, levantei-me tremendo. Então me disse: Não temas, Daniel, porque desde o primeiro dia em que aplicaste o teu coração a compreender e a humilhar-te perante o teu Deus, são ouvidas as tuas palavras; e eu vim por causa das tuas palavras. Mas o príncipe do reino da Pérsia me resistiu vinte e um dias, e eis que Miguel, um dos primeiros príncipes, veio para ajudar-me, e eu fiquei ali com os reis da Pérsia. Agora vim, para fazer-te entender o que há de acontecer ao teu povo nos derradeiros dias; porque a visão é ainda para muitos dias. E, falando ele comigo estas palavras, abaixei o meu rosto para a terra, e emudeci. E eis que alguém, semelhante aos filhos dos homens, tocou-me os lábios; então abri a minha boca, e falei, dizendo àquele que estava em pé diante de mim: SENHOR meu, por causa da visão sobrevieram-me dores, e não me ficou força alguma. Como, pois, pode o servo do meu senhor falar com o meu senhor? Porque, quanto a mim, desde agora não resta força em mim, e nem fôlego ficou em mim. E aquele, que tinha aparência de um homem, tocou-me outra vez, e fortaleceu-me. E disse: Não temas, homem muito amado, paz seja contigo; anima-te, sim, anima-te. E, falando ele comigo, fiquei fortalecido, e disse: Fala, meu senhor, porque me fortaleceste."}}, {"ref": "Dt 13:1-5", "versoes": {"naa": "— Se aparecer no meio de vocês um profeta ou sonhador e anunciar um sinal ou prodígio, e se acontecer esse sinal ou prodígio de que ele falou, e ele disser: “Vamos seguir e adorar outros deuses”, deuses esses que vocês não conheceram, não deem ouvidos às palavras desse profeta ou sonhador. Porque o SENHOR, seu Deus, está pondo vocês à prova, para saber se vocês amam o SENHOR, seu Deus, de todo o coração e de toda a alma. Sigam o SENHOR, seu Deus, e temam somente a ele. Guardem os seus mandamentos, deem ouvidos à sua voz, sirvam-no e sejam fiéis a ele. Esse profeta ou sonhador será morto, pois pregou rebeldia contra o SENHOR, o Deus de vocês, que os tirou da terra do Egito e os resgatou da casa da servidão. Esse profeta ou sonhador quis afastá-los do caminho que o SENHOR, seu Deus, lhes ordenou, para que andassem nele. Assim eliminarão o mal do meio de vocês.", "ntlh": "— Se aparecer no meio de vocês um profeta ou alguém que explique sonhos, dizendo que vai acontecer um milagre ou outra coisa espantosa, e, se acontecer aquilo que ele disse, então ele vai procurar levá-los a adorar e servir deuses que vocês não conheciam. Mas não deem atenção a esse profeta ou a essa pessoa que explica sonhos. Pois é assim que o SENHOR, nosso Deus, vai pôr vocês à prova, para ver se, de fato, o amam com todo o coração e com toda a alma. Sigam as leis do SENHOR, nosso Deus; temam a Deus, obedeçam aos seus mandamentos e deem atenção a tudo o que ele diz. Adorem somente a Deus e fiquem ligados com ele. E o profeta ou o explicador de sonhos que procurou levá-los a se revoltarem contra Deus será morto. Pois ele procurou desviá-los do caminho indicado pelo SENHOR, o Deus que livrou vocês do Egito, onde eram escravos. Matem esse falso profeta e assim tirarão o mal do meio do povo.", "nvi": "“Se aparecer no meio de vocês um profeta ou alguém que faz predições por meio de sonhos e anunciar a vocês um sinal miraculoso ou um prodígio, e se o sinal ou prodígio de que ele falou acontecer, e ele disser: ‘Vamos seguir outros deuses que vocês não conhecem e vamos adorá-los’, não deem ouvidos às palavras daquele profeta ou sonhador. O SENHOR, o seu Deus, está pondo vocês à prova para ver se o amam de todo o coração e de toda a alma. Sigam somente o SENHOR, o seu Deus, e temam a ele somente. Cumpram os seus mandamentos e obedeçam-lhe; sirvam-no e apeguem-se a ele. Aquele profeta ou sonhador terá que ser morto, pois pregou rebelião contra o SENHOR, o seu Deus, que os tirou do Egito e os redimiu da terra da escravidão; ele tentou afastá-los do caminho que o SENHOR, o seu Deus, ordenou a vocês que seguissem. Eliminem o mal do meio de vocês.", "acf": "QUANDO profeta ou sonhador de sonhos se levantar no meio de ti, e te der um sinal ou prodígio, E suceder o tal sinal ou prodígio, de que te houver falado, dizendo: Vamos após outros deuses, que não conheceste, e sirvamo-los; Não ouvirás as palavras daquele profeta ou sonhador de sonhos; porquanto o SENHOR vosso Deus vos prova, para saber se amais o SENHOR vosso Deus com todo o vosso coração, e com toda a vossa alma. Após o SENHOR vosso Deus andareis, e a ele temereis, e os seus mandamentos guardareis, e a sua voz ouvireis, e a ele servireis, e a ele vos achegareis. E aquele profeta ou sonhador de sonhos morrerá, pois falou rebeldia contra o SENHOR vosso Deus, que vos tirou da terra do Egito, e vos resgatou da casa da servidão, para te apartar do caminho que te ordenou o SENHOR teu Deus, para andares nele: assim tirarás o mal do meio de ti."}}, {"ref": "Is 8:20", "versoes": {"naa": "À lei e ao testemunho! Se eles não falarem segundo esta palavra, jamais verão a luz do alvorecer.", "ntlh": "Mas vocês respondam assim: “O que devemos fazer é consultar a lei e os ensinamentos de Deus. O que os médiuns dizem não tem nenhum valor.”", "nvi": "respondam: “À lei e aos mandamentos!” Se eles não falarem conforme esta palavra, vocês jamais verão a luz!", "acf": "À lei e ao testemunho! Se eles não falarem segundo esta palavra, é porque não há luz neles."}}, {"ref": "Jo 11:25", "versoes": {"naa": "Então Jesus declarou: — Eu sou a ressurreição e a vida. Quem crê em mim, ainda que morra, viverá.", "ntlh": "Então Jesus afirmou: — Eu sou a ressurreição e a vida. Quem crê em mim, ainda que morra, viverá;", "nvi": "Disse-lhe Jesus: “Eu sou a ressurreição e a vida. Aquele que crê em mim, ainda que morra, viverá;", "acf": "Disse-lhe Jesus: Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, viverá;"}}, {"ref": "At 15:36-39", "versoes": {"naa": "Alguns dias depois, Paulo disse a Barnabé: — Vamos voltar e visitar os irmãos em todas as cidades nas quais anunciamos a palavra do Senhor, para ver como estão. Barnabé queria levar também João, chamado Marcos. Mas Paulo não achava justo levar aquele que tinha se afastado deles desde a Panfília, não os acompanhando no trabalho. Houve tal desavença entre eles, que vieram a separar-se. Então Barnabé, levando consigo Marcos, navegou para Chipre.", "ntlh": "Algum tempo depois, Paulo disse a Barnabé: — Vamos voltar e visitar os irmãos em todas as cidades onde já anunciamos a palavra do Senhor. Vamos ver se eles estão bem. Barnabé queria levar João Marcos. Porém Paulo não queria, pois Marcos não tinha ficado com eles até o fim da primeira viagem missionária, mas os havia deixado na província da Panfília. Por isso eles tiveram uma discussão tão forte, que se separaram. Barnabé levou João Marcos consigo e embarcou para a ilha de Chipre,", "nvi": "Algum tempo depois, Paulo disse a Barnabé: “Voltemos para visitar os irmãos em todas as cidades onde pregamos a palavra do Senhor, para ver como estão indo”. Barnabé queria levar João, também chamado Marcos. Mas Paulo não achava prudente levá-lo, pois ele, abandonando-os na Panfília, não permanecera com eles no trabalho. Tiveram um desentendimento tão sério que se separaram. Barnabé, levando consigo Marcos, navegou para Chipre,", "acf": "E alguns dias depois, disse Paulo a Barnabé: Tornemos a visitar nossos irmãos por todas as cidades em que já anunciamos a palavra do Senhor, para ver como estão. E Barnabé aconselhava que tomassem consigo a João, chamado Marcos. Mas a Paulo parecia razoável que não tomassem consigo aquele que desde a Panfília se tinha apartado deles e não os acompanhou naquela obra. E tal contenda houve entre eles, que se apartaram um do outro. Barnabé, levando consigo a Marcos, navegou para Chipre."}}, {"ref": "Jr 28:9, 15-17", "versoes": {"naa": "O profeta que profetizar paz será conhecido como profeta enviado pelo SENHOR apenas quando a sua palavra se cumprir. Então o profeta Jeremias disse ao profeta Hananias: — Escute bem, Hananias: O SENHOR não o enviou, mas você fez com que este povo confiasse em mentiras. Por isso, assim diz o SENHOR: “Eis que eu o expulsarei da face da terra. Você morrerá ainda este ano, porque pregou rebeldia contra o SENHOR.” E o profeta Hananias morreu naquele mesmo ano, no sétimo mês.", "ntlh": "Mas o profeta que profetiza a paz só pode ser aceito como profeta mandado por Deus quando as palavras dele se cumprem. E eu continuei: — Escute bem, Hananias! O SENHOR Deus não o enviou; você está fazendo esse povo acreditar em mentiras. Por isso, o SENHOR diz que vai se livrar de você. Você vai morrer ainda este ano, pois disse ao povo que se revoltasse contra o SENHOR. E o profeta Hananias morreu no sétimo mês daquele mesmo ano.", "nvi": "Mas o profeta que profetiza prosperidade será reconhecido como verdadeiro enviado do SENHOR se aquilo que profetizou se realizar”. Disse, pois, o profeta Jeremias ao profeta Hananias: “Escute, Hananias! O SENHOR não o enviou, mas assim mesmo você persuadiu esta nação a confiar em mentiras. Por isso, assim diz o SENHOR: ‘Vou tirá-lo da face da terra. Este ano você morrerá, porque pregou rebelião contra o SENHOR’ ”. E o profeta Hananias morreu no sétimo mês daquele mesmo ano.", "acf": "O profeta que profetizar de paz, quando se cumprir a palavra desse profeta, será conhecido como aquele a quem o SENHOR na verdade enviou. E disse o profeta Jeremias ao profeta Hananias: Ouve agora, Hananias: Não te enviou o SENHOR, mas tu fizeste que este povo confiasse em mentiras. Portanto, assim diz o SENHOR: Eis que te lançarei de sobre a face da terra; este ano morrerás, porque falaste em rebeldia contra o SENHOR. E morreu Hananias, o profeta, no mesmo ano, no sétimo mês."}}],
+    abertura: {
+      versiculo: "Amados, não deem crédito a qualquer espírito, mas provem os espíritos para ver se procedem de Deus; porque muitos falsos profetas têm saído mundo afora",
+      periodo: "21 de novembro a 27 de novembro de 2026",
+      resumo: "Verso para memorizar:\n\n“Amados, não deem crédito a qualquer espírito, mas provem os espíritos para ver se procedem de Deus; porque muitos falsos profetas têm saído mundo afora” (1Jo 4:1).\n\nLeituras da semana:\n\nDn 10:7-19; Dt 13:1-5; Is 8:20; Jo 11:25; At 15:36-39; Jr 28:9, 15-17\n\nO diamante é uma das joias mais valiosas do mundo. Muitos outros materiais se assemelham a um diamante, mas sem nenhum valor. Como saber, então, se um diamante é verdadeiro ou falso? A melhor maneira de descobrir é testando. Alguns testes podem ser feitos em casa, com ferramentas simples; outros exigem conhecimento especializado. Isoladamente, a maioria desses testes não é conclusiva, mas, se uma pedra passa por várias provas, podemos ter segurança de que se trata de um diamante autêntico.\n\nO diamante é um dos materiais mais resistentes que existem – com a capacidade de suportar temperaturas muito altas e mudanças bruscas de temperatura. Um dos testes seria aquecê-lo com um maçarico e depois lançá-lo em água fria. Um diamante verdadeiro não seria danificado; já uma imitação provavelmente se estilhaçaria.\n\nO dom de profecia é muito mais valioso do que qualquer diamante; ainda assim, não podemos aceitar, sem exame, qualquer pessoa que afirme possuir esse dom. Essa alegação precisa ser posta à prova. Nesta semana, vamos analisar o ministério dos profetas bíblicos a fim de identificar os princípios bíblicos para testar a autenticidade de um profeta.",
+      reflexao: "Que Deus nos fale por meio desta lição."
+    },
+    perguntas: [
+      {
+        pergunta: "Faça uma lista de alguns fenômenos físicos que Daniel experimentou ao estar em visão.",
+        resposta: "Daniel perdeu totalmente as forças físicas, ficou mudo e caiu prostrado ao chão, tornando-se inteiramente dependente do toque e do fortalecimento divinos durante a visão.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que Deuteronômio 13:1-5 nos ensina sobre o dom profético?",
+        resposta: "Ensina que sinais e prodígios não validam um profeta caso a sua mensagem incite o povo a abandonar a Deus e a desobedecer aos Seus mandamentos.",
+        versoes: {}
+      },
+      {
+        pergunta: "Que verdade essencial esse texto apresenta?",
+        resposta: "Apresenta que qualquer ensino ou profecia deve estar em plena conformidade com a lei e o testemunho bíblico; se contrariar a Palavra de Deus, não procede da luz divina.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que esses textos nos ensinam sobre Deus e sobre as mensagens proféticas que Ele tem transmitido ao longo dos séculos?",
+        resposta: "Mostram que a mensagem profética provém da inspiração do Espírito Santo e reflete a natureza imutável de Deus, fornecendo instrução segura e coerente para a nossa esperança.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que esses textos nos ensinam a respeito de Cristo?",
+        resposta: "Ensinam que Jesus é o Filho de Deus encarnado, a ressurreição e a vida, Aquele que Se fez pecado em nosso lugar, compreende nossas fraquezas e voltará para nos levar para Si.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que esses versos nos ensinam a respeito dos profetas?",
+        resposta: "Ensinam que os profetas e apóstolos eram seres humanos falíveis e pecadores que cometeram erros, destacando que a perfeição pertence exclusivamente a Deus.",
+        versoes: {}
+      },
+      {
+        pergunta: "Além de ajudar as pessoas a conhecerem e a se prepararem para eventos futuros, por que os profetas predizem o futuro?",
+        resposta: "Eles predizem o futuro para revelar a soberania de Deus e para que o cumprimento exato de suas palavras confirme que foram genuinamente enviados pelo Senhor.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que esse texto nos ensina sobre a natureza condicional de certas profecias?",
+        resposta: "Ensina que as advertências de castigo ou promessas de bênção divinas são condicionadas à atitude do ser humano em se arrepender do mal ou em desobedecer a Deus.",
+        versoes: {}
+      },
+    ],
+    dias: [
+      {
+        dia: "Sábado",
+        titulo: "Testando os profetas",
+        resumo: "O diamante é uma das joias mais resistentes e valiosas do mundo, demandando testes detalhados para ser distinguido de imitações sem valor. Nenhum teste isolado é conclusivo, mas a aprovação em múltiplas provas confirma a genuinidade da pedra preciosa.\n\nO dom de profecia possui valor incomparavelmente superior e jamais deve ser aceito sem criterioso exame. A Bíblia adverte sobre a presença de enganos e apresenta os princípios fundamentais necessários para testar e validar o ministério dos profetas.",
+        perguntas: [
+        ]
+      },
+      {
+        dia: "Domingo",
+        titulo: "O papel do sobrenatural",
+        resumo: "O chamado e as mensagens proféticas envolvem comunicação direta de Deus por meio de visões ou sonhos, indo além de impressões pessoais humanas. Essas experiências podem ser acompanhadas por manifestações físicas impressionantes destinadas a atrair a atenção para a mensagem proclamada.\n\nEntretanto, o elemento sobrenatural não é, por si só, critério decisivo de autenticidade profética, pois Satanás também opera sinais e prodígios mentirosos. Portanto, nenhuma evidência isolada basta; o profeta deve ser submetido a todos os testes bíblicos.",
+        perguntas: [
+          {
+            pergunta: "Faça uma lista de alguns fenômenos físicos que Daniel experimentou ao estar em visão.",
+            resposta: "Daniel perdeu totalmente as forças físicas, ficou mudo e caiu prostrado ao chão, tornando-se inteiramente dependente do toque e do fortalecimento divinos durante a visão.",
+            versoes: {"naa": "Só eu, Daniel, tive aquela visão. Os homens que estavam comigo nada viram, mas ficaram com muito medo, fugiram e se esconderam. Assim, fiquei sozinho e contemplei esta grande visão, e não restou força em mim. O meu rosto mudou de cor e se desfigurou, e perdi as forças. Contudo, ouvi a voz das suas palavras; e, ouvindo essa voz, caí sem sentidos, com o rosto em terra. Eis que a mão de alguém tocou em mim, e me ajudou a ficar de joelhos, apoiado nas palmas das mãos. Ele me disse: — Daniel, homem muito amado, esteja atento às palavras que vou lhe dizer. Fique em pé, porque fui enviado para falar com você. Enquanto ele falava comigo, eu me pus em pé, tremendo. Então ele me disse: — Não tenha medo, Daniel, porque as suas palavras foram ouvidas, desde o primeiro dia em que você dispôs o coração a compreender e a se humilhar na presença do seu Deus. Foi por causa dessas suas palavras que eu vim. Mas o príncipe do reino da Pérsia me resistiu durante vinte e um dias. Porém Miguel, um dos príncipes mais importantes, veio me ajudar, e eu fiquei ali com os reis da Pérsia. Agora, vim para fazer com que você entenda o que vai acontecer com o seu povo nos últimos dias. Porque a visão se refere a dias ainda distantes. Enquanto ele me dizia essas palavras, dirigi o olhar para o chão e fiquei mudo. Então um ser semelhante aos filhos dos homens me tocou os lábios, e passei a falar. Eu disse àquele que estava diante de mim: — Meu senhor, essa visão me causou muita dor, e eu fiquei sem força alguma. Como pode este seu servo falar com o meu senhor? Porque, quanto a mim, não me resta mais nenhuma força, e quase não posso respirar. Então aquele ser semelhante a um homem tocou em mim outra vez e me fortaleceu. E disse: — Não tenha medo, homem muito amado! Que a paz esteja com você! Anime-se! Sim, anime-se! Enquanto ele falava comigo, fiquei fortalecido e disse: — Fale agora, meu senhor, pois as suas palavras me fortaleceram.", "ntlh": "Eu fui o único que vi essa visão. Os meus companheiros não viram nada, mas ficaram apavorados, e fugiram, e se esconderam. Eu estava ali sozinho enquanto via essa visão impressionante. Fiquei pálido de medo e perdi as forças. Quando ouvi o anjo falar, desmaiei e caí de bruços no chão. Aí a mão de alguém me levantou, e eu fiquei de joelhos, apoiando-me nas palmas das mãos. E o anjo me disse: — Daniel, Deus o ama muito e me mandou falar com você. Fique de pé e preste atenção no que vou dizer. Então eu fiquei de pé, tremendo dos pés até a cabeça. Aí ele disse: — Não fique com medo, Daniel, pois Deus ouviu a sua oração desde a primeira vez que você se humilhou na presença dele a fim de ganhar sabedoria. Eu vim em resposta à sua oração. O anjo protetor do Reino da Pérsia lutou contra mim durante vinte e um dias. Mas Miguel, um dos anjos-chefes, veio me ajudar, pois eu estava lutando sozinho contra os reis da Pérsia. Agora, eu vim explicar a você o que vai acontecer com o seu povo, pois essa visão é a respeito de coisas futuras. Enquanto ele me dizia isso, eu fiquei calado, olhando para o chão. De repente, um ser parecido com um homem tocou nos meus lábios; aí comecei a falar e disse ao anjo que estava na minha frente: — Meu senhor, essa visão me deixou aflito, e estou me sentindo fraco. Como é que eu, o seu criado, posso falar com o senhor? Estou completamente sem forças e quase não posso respirar. Então ele me tocou de novo, e com isso senti as minhas forças voltarem. Ele disse: — Deus o ama. Portanto, não fique com medo. Que a paz de Deus esteja com você. Anime-se! Tenha coragem! Então eu me senti bem mais forte e respondi: — Fale, pois o senhor me deu novas forças.", "nvi": "Somente eu, Daniel, tive a visão; os que me acompanhavam nada viram, mas foram tomados de tanto pavor que fugiram e se esconderam. Assim fiquei sozinho, olhando para aquela grande visão; fiquei sem forças, muito pálido, e quase desfaleci. Então eu o ouvi falando e, ao ouvi-lo, caí prostrado com o rosto em terra, e perdi os sentidos. Em seguida, a mão de alguém tocou em mim e me pôs sobre as minhas mãos e os meus joelhos vacilantes. E ele disse: “Daniel, você é muito amado. Preste bem atenção ao que vou falar; levante-se, pois eu fui enviado a você”. Quando ele me disse isso, pus-me em pé, tremendo. E ele prosseguiu: “Não tenha medo, Daniel. Desde o primeiro dia em que você decidiu buscar entendimento e humilhar-se diante do seu Deus, suas palavras foram ouvidas, e eu vim em resposta a elas. Mas o príncipe do reino da Pérsia me resistiu durante vinte e um dias. Então Miguel, um dos príncipes supremos, veio em minha ajuda, pois eu fui impedido de continuar ali com os reis da Pérsia. Agora vim explicar a você o que acontecerá ao seu povo no futuro, pois a visão se refere a uma época futura”. Quando ele me disse isso, prostrei-me com o rosto em terra, sem conseguir falar. Então um ser que parecia homem tocou nos meus lábios, e eu abri a minha boca e comecei a falar. Eu disse àquele que estava em pé diante de mim: Estou angustiado por causa da visão, meu senhor, e quase desfaleço. Como posso eu, teu servo, conversar contigo, meu senhor? Minhas forças se foram, e mal posso respirar. O ser que parecia homem tocou em mim outra vez e me deu forças. Ele disse: “Não tenha medo, você, que é muito amado. Que a paz seja com você! Seja forte! Seja forte!” Ditas essas palavras, senti-me fortalecido e disse: Fala, meu senhor, visto que me deste forças.", "acf": "E só eu, Daniel, tive aquela visão. Os homens que estavam comigo não a viram; contudo caiu sobre eles um grande temor, e fugiram, escondendo-se. Fiquei, pois, eu só, a contemplar esta grande visão, e não ficou força em mim; transmudou-se o meu semblante em corrupção, e não tive força alguma. Contudo ouvi a voz das suas palavras; e, ouvindo o som das suas palavras, eu caí sobre o meu rosto num profundo sono, com o meu rosto em terra. E eis que certa mão me tocou, e fez com que me movesse sobre os meus joelhos e sobre as palmas das minhas mãos. E me disse: Daniel, homem muito amado, entende as palavras que vou te dizer, e levanta-te sobre os teus pés, porque a ti sou enviado. E, falando ele comigo esta palavra, levantei-me tremendo. Então me disse: Não temas, Daniel, porque desde o primeiro dia em que aplicaste o teu coração a compreender e a humilhar-te perante o teu Deus, são ouvidas as tuas palavras; e eu vim por causa das tuas palavras. Mas o príncipe do reino da Pérsia me resistiu vinte e um dias, e eis que Miguel, um dos primeiros príncipes, veio para ajudar-me, e eu fiquei ali com os reis da Pérsia. Agora vim, para fazer-te entender o que há de acontecer ao teu povo nos derradeiros dias; porque a visão é ainda para muitos dias. E, falando ele comigo estas palavras, abaixei o meu rosto para a terra, e emudeci. E eis que alguém, semelhante aos filhos dos homens, tocou-me os lábios; então abri a minha boca, e falei, dizendo àquele que estava em pé diante de mim: SENHOR meu, por causa da visão sobrevieram-me dores, e não me ficou força alguma. Como, pois, pode o servo do meu senhor falar com o meu senhor? Porque, quanto a mim, desde agora não resta força em mim, e nem fôlego ficou em mim. E aquele, que tinha aparência de um homem, tocou-me outra vez, e fortaleceu-me. E disse: Não temas, homem muito amado, paz seja contigo; anima-te, sim, anima-te. E, falando ele comigo, fiquei fortalecido, e disse: Fala, meu senhor, porque me fortaleceste."}
+          },
+          {
+            pergunta: "O que Deuteronômio 13:1-5 nos ensina sobre o dom profético?",
+            resposta: "Ensina que sinais e prodígios não validam um profeta caso a sua mensagem incite o povo a abandonar a Deus e a desobedecer aos Seus mandamentos.",
+            versoes: {"naa": "— Se aparecer no meio de vocês um profeta ou sonhador e anunciar um sinal ou prodígio, e se acontecer esse sinal ou prodígio de que ele falou, e ele disser: “Vamos seguir e adorar outros deuses”, deuses esses que vocês não conheceram, não deem ouvidos às palavras desse profeta ou sonhador. Porque o SENHOR, seu Deus, está pondo vocês à prova, para saber se vocês amam o SENHOR, seu Deus, de todo o coração e de toda a alma. Sigam o SENHOR, seu Deus, e temam somente a ele. Guardem os seus mandamentos, deem ouvidos à sua voz, sirvam-no e sejam fiéis a ele. Esse profeta ou sonhador será morto, pois pregou rebeldia contra o SENHOR, o Deus de vocês, que os tirou da terra do Egito e os resgatou da casa da servidão. Esse profeta ou sonhador quis afastá-los do caminho que o SENHOR, seu Deus, lhes ordenou, para que andassem nele. Assim eliminarão o mal do meio de vocês.", "ntlh": "— Se aparecer no meio de vocês um profeta ou alguém que explique sonhos, dizendo que vai acontecer um milagre ou outra coisa espantosa, e, se acontecer aquilo que ele disse, então ele vai procurar levá-los a adorar e servir deuses que vocês não conheciam. Mas não deem atenção a esse profeta ou a essa pessoa que explica sonhos. Pois é assim que o SENHOR, nosso Deus, vai pôr vocês à prova, para ver se, de fato, o amam com todo o coração e com toda a alma. Sigam as leis do SENHOR, nosso Deus; temam a Deus, obedeçam aos seus mandamentos e deem atenção a tudo o que ele diz. Adorem somente a Deus e fiquem ligados com ele. E o profeta ou o explicador de sonhos que procurou levá-los a se revoltarem contra Deus será morto. Pois ele procurou desviá-los do caminho indicado pelo SENHOR, o Deus que livrou vocês do Egito, onde eram escravos. Matem esse falso profeta e assim tirarão o mal do meio do povo.", "nvi": "“Se aparecer no meio de vocês um profeta ou alguém que faz predições por meio de sonhos e anunciar a vocês um sinal miraculoso ou um prodígio, e se o sinal ou prodígio de que ele falou acontecer, e ele disser: ‘Vamos seguir outros deuses que vocês não conhecem e vamos adorá-los’, não deem ouvidos às palavras daquele profeta ou sonhador. O SENHOR, o seu Deus, está pondo vocês à prova para ver se o amam de todo o coração e de toda a alma. Sigam somente o SENHOR, o seu Deus, e temam a ele somente. Cumpram os seus mandamentos e obedeçam-lhe; sirvam-no e apeguem-se a ele. Aquele profeta ou sonhador terá que ser morto, pois pregou rebelião contra o SENHOR, o seu Deus, que os tirou do Egito e os redimiu da terra da escravidão; ele tentou afastá-los do caminho que o SENHOR, o seu Deus, ordenou a vocês que seguissem. Eliminem o mal do meio de vocês.", "acf": "QUANDO profeta ou sonhador de sonhos se levantar no meio de ti, e te der um sinal ou prodígio, E suceder o tal sinal ou prodígio, de que te houver falado, dizendo: Vamos após outros deuses, que não conheceste, e sirvamo-los; Não ouvirás as palavras daquele profeta ou sonhador de sonhos; porquanto o SENHOR vosso Deus vos prova, para saber se amais o SENHOR vosso Deus com todo o vosso coração, e com toda a vossa alma. Após o SENHOR vosso Deus andareis, e a ele temereis, e os seus mandamentos guardareis, e a sua voz ouvireis, e a ele servireis, e a ele vos achegareis. E aquele profeta ou sonhador de sonhos morrerá, pois falou rebeldia contra o SENHOR vosso Deus, que vos tirou da terra do Egito, e vos resgatou da casa da servidão, para te apartar do caminho que te ordenou o SENHOR teu Deus, para andares nele: assim tirarás o mal do meio de ti."}
+          },
+        ]
+      },
+      {
+        dia: "Segunda-feira",
+        titulo: "Harmonia com a Bíblia",
+        resumo: "Deus é imutável e jamais mente, o que garante perfeita coerência em todas as Suas mensagens transmitidas por meio dos profetas ao longo da história. Por isso, a Bíblia é a norma suprema e final para testar qualquer alegação de inspiração.\n\nEmbora o Senhor conceda revelação progressiva, aprofundando o conhecimento da verdade para atender às necessidades de cada época, novas revelações jamais entram em contradição com o que Ele já revelou anteriormente. A conformidade doutrinária com a Palavra escrita é indispensável.",
+        perguntas: [
+          {
+            pergunta: "Que verdade essencial esse texto apresenta?",
+            resposta: "Apresenta que qualquer ensino ou profecia deve estar em plena conformidade com a lei e o testemunho bíblico; se contrariar a Palavra de Deus, não procede da luz divina.",
+            versoes: {"naa": "À lei e ao testemunho! Se eles não falarem segundo esta palavra, jamais verão a luz do alvorecer.", "ntlh": "Mas vocês respondam assim: “O que devemos fazer é consultar a lei e os ensinamentos de Deus. O que os médiuns dizem não tem nenhum valor.”", "nvi": "respondam: “À lei e aos mandamentos!” Se eles não falarem conforme esta palavra, vocês jamais verão a luz!", "acf": "À lei e ao testemunho! Se eles não falarem segundo esta palavra, é porque não há luz neles."}
+          },
+          {
+            pergunta: "O que esses textos nos ensinam sobre Deus e sobre as mensagens proféticas que Ele tem transmitido ao longo dos séculos?",
+            resposta: "Mostram que a mensagem profética provém da inspiração do Espírito Santo e reflete a natureza imutável de Deus, fornecendo instrução segura e coerente para a nossa esperança.",
+            versoes: {"naa": "Assim, temos ainda mais segura a palavra profética, e vocês fazem bem em dar atenção a ela, como a uma luz que brilha em lugar escuro, até que o dia clareie e a estrela da alva nasça no coração de vocês. Primeiramente, porém, saibam que nenhuma profecia da Escritura provém de interpretação pessoal; porque nunca jamais qualquer profecia foi dada por vontade humana; entretanto, homens falaram da parte de Deus, movidos pelo Espírito Santo. Pois tudo o que no passado foi escrito, para o nosso ensino foi escrito, a fim de que, pela paciência e pela consolação das Escrituras, tenhamos esperança. Toda boa dádiva e todo dom perfeito vêm lá do alto, descendo do Pai das luzes, em quem não pode existir variação ou sombra de mudança.", "ntlh": "Assim temos mais confiança ainda na mensagem anunciada pelos profetas. Vocês fazem bem em prestar atenção nessa mensagem. Pois ela é como uma luz que brilha em lugar escuro, até que o dia amanheça e a luz da estrela da manhã brilhe no coração de vocês. Acima de tudo, porém, lembrem disto: ninguém pode explicar, por si mesmo, uma profecia das Escrituras Sagradas. Pois nenhuma mensagem profética veio da vontade humana, mas as pessoas eram guiadas pelo Espírito Santo quando anunciavam a mensagem que vinha de Deus. Porque tudo o que está nas Escrituras foi escrito para nos ensinar, a fim de que tenhamos esperança por meio da paciência e da coragem que as Escrituras nos dão. Tudo de bom que recebemos e tudo o que é perfeito vêm do céu, vêm de Deus, o Criador das luzes do céu. Ele não muda, nem varia de posição, o que causaria a escuridão.", "nvi": "Assim, temos ainda mais firme a palavra dos profetas, e vocês farão bem se a ela prestarem atenção, como a uma candeia que brilha em lugar escuro, até que o dia clareie e a estrela da alva nasça no coração de vocês. Antes de mais nada, saibam que nenhuma profecia da Escritura provém de interpretação pessoal, pois jamais a profecia teve origem na vontade humana, mas homens falaram da parte de Deus, impelidos pelo Espírito Santo. Pois tudo o que foi escrito no passado foi escrito para nos ensinar, de forma que, por meio da perseverança e do bom ânimo procedentes das Escrituras, mantenhamos a nossa esperança. Toda boa dádiva e todo dom perfeito vêm do alto, descendo do Pai das luzes, que não muda como sombras inconstantes.", "acf": "E temos, mui firme, a palavra dos profetas, à qual bem fazeis em estar atentos, como a uma luz que alumia em lugar escuro, até que o dia amanheça, e a estrela da alva apareça em vossos corações. Sabendo primeiramente isto: que nenhuma profecia da Escritura é de particular interpretação. Porque a profecia nunca foi produzida por vontade de homem algum, mas os homens santos de Deus falaram inspirados pelo Espírito Santo. Porque tudo o que dantes foi escrito, para nosso ensino foi escrito, para que pela paciência e consolação das Escrituras tenhamos esperança. Toda a boa dádiva e todo o dom perfeito vem do alto, descendo do Pai das luzes, em quem não há mudança nem sombra de variação."}
+          },
+        ]
+      },
+      {
+        dia: "Terça-feira",
+        titulo: "A encarnação de Cristo",
+        resumo: "O teste profético estabelecido pelo apóstolo João exige a confissão sincera de que Jesus Cristo veio em carne. Essa declaração vai além do reconhecimento histórico de Sua existência, abrangendo a plena divindade e a autêntica humanidade do Salvador.\n\nO verdadeiro profeta sustenta toda a verdade sobre Cristo: Seu ministério perfeito, sacrifício expiatório, ressurreição, intercessão sumo-sacerdotal e segunda vinda. A palavra profética exalta unicamente a Jesus, guiando as pessoas a um relacionamento redentor com Ele, sem buscar aplauso pessoal.",
+        perguntas: [
+          {
+            pergunta: "O que esses textos nos ensinam a respeito de Cristo?",
+            resposta: "Ensinam que Jesus é o Filho de Deus encarnado, a ressurreição e a vida, Aquele que Se fez pecado em nosso lugar, compreende nossas fraquezas e voltará para nos levar para Si.",
+            versoes: {"naa": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo o que nele crê não pereça, mas tenha a vida eterna. Aquele que não conheceu pecado, Deus o fez pecado por nós, para que, nele, fôssemos feitos justiça de Deus. Tendo, pois, Jesus, o Filho de Deus, como grande sumo sacerdote que adentrou os céus, conservemos firmes a nossa confissão. Porque não temos sumo sacerdote que não possa se compadecer das nossas fraquezas; pelo contrário, ele foi tentado em todas as coisas, à nossa semelhança, mas sem pecado.", "ntlh": "Porque Deus amou o mundo tanto, que deu o seu único Filho, para que todo aquele que nele crer não morra, mas tenha a vida eterna. Em Cristo não havia pecado. Mas Deus colocou sobre Cristo a culpa dos nossos pecados para que nós, em união com ele, vivamos de acordo com a vontade de Deus. Portanto, fiquemos firmes na fé que anunciamos, pois temos um Grande Sacerdote poderoso, Jesus, o Filho de Deus, o qual entrou na própria presença de Deus. O nosso Grande Sacerdote não é como aqueles que não são capazes de compreender as nossas fraquezas. Pelo contrário, temos um Grande Sacerdote que foi tentado do mesmo modo que nós, mas não pecou.", "nvi": "“Porque Deus tanto amou o mundo que deu o seu Filho Unigênito , para que todo o que nele crer não pereça, mas tenha a vida eterna. Deus tornou pecado por nós aquele que não tinha pecado, para que nele nos tornássemos justiça de Deus. Portanto, visto que temos um grande sumo sacerdote que adentrou os céus, Jesus, o Filho de Deus, apeguemo-nos com toda a firmeza à fé que professamos, pois não temos um sumo sacerdote que não possa compadecer-se das nossas fraquezas, mas sim alguém que, como nós, passou por todo tipo de tentação, porém, sem pecado.", "acf": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna. Àquele que não conheceu pecado, o fez pecado por nós; para que nele fôssemos feitos justiça de Deus. Visto que temos um grande sumo sacerdote, Jesus, Filho de Deus, que penetrou nos céus, retenhamos firmemente a nossa confissão. Porque não temos um sumo sacerdote que não possa compadecer-se das nossas fraquezas; porém, um que, como nós, em tudo foi tentado, mas sem pecado."}
+          },
+        ]
+      },
+      {
+        dia: "Quarta-feira",
+        titulo: "Frutos positivos",
+        resumo: "No Sermão do Monte, Cristo advertiu contra falsos profetas e declarou que eles seriam reconhecidos pelos seus frutos. A avaliação do caráter do mensageiro e dos resultados de seu ministério ao longo do tempo revela se sua influência conduz as pessoas a Deus ou as afasta Dele.\n\nEmbora os profetas bíblicos fossem pessoas sujeitas a falhas e necessitadas da graça salvadora, o rumo geral de suas vidas evidenciava compromisso e amor genuíno pelo reino de Deus. A pregação profética autêntica é referendada por um viver coerente e piedoso.",
+        perguntas: [
+          {
+            pergunta: "O que esses versos nos ensinam a respeito dos profetas?",
+            resposta: "Ensinam que os profetas e apóstolos eram seres humanos falíveis e pecadores que cometeram erros, destacando que a perfeição pertence exclusivamente a Deus.",
+            versoes: {"naa": "A palavra do SENHOR veio a Jonas, filho de Amitai, dizendo: — Levante-se, vá à grande cidade de Nínive e pregue contra ela, porque a sua maldade subiu até a minha presença. Jonas se levantou, mas para fugir da presença do SENHOR, para Társis. Desceu a Jope, e encontrou um navio que ia para Társis. Pagou a passagem e embarcou no navio, para ir com eles para Társis, para longe da presença do SENHOR. Alguns dias depois, Paulo disse a Barnabé: — Vamos voltar e visitar os irmãos em todas as cidades nas quais anunciamos a palavra do Senhor, para ver como estão. Barnabé queria levar também João, chamado Marcos. Mas Paulo não achava justo levar aquele que tinha se afastado deles desde a Panfília, não os acompanhando no trabalho. Houve tal desavença entre eles, que vieram a separar-se. Então Barnabé, levando consigo Marcos, navegou para Chipre. Quando, porém, Cefas veio a Antioquia, resisti-lhe face a face, porque havia se tornado repreensível. De fato, antes de chegarem alguns da parte de Tiago, ele comia com os gentios; quando, porém, chegaram, começou a afastar-se e, por fim, separou-se, temendo os da circuncisão. E também os demais judeus se fizeram hipócritas juntamente com ele, a ponto de o próprio Barnabé ter-se deixado levar pela hipocrisia deles. Quando, porém, vi que não procediam corretamente segundo a verdade do evangelho, eu disse a Cefas, na presença de todos: “Se você, que é judeu, vive como gentio e não como judeu, por que quer obrigar os gentios a viverem como judeus?”", "ntlh": "Certo dia, o SENHOR Deus disse a Jonas, filho de Amitai: — Apronte-se, vá à grande cidade de Nínive e grite contra ela, porque a maldade daquela gente chegou aos meus ouvidos. Jonas se aprontou, mas fugiu do SENHOR, indo na direção contrária. Ele desceu a Jope e ali encontrou um navio que estava de saída para a Espanha. Pagou a passagem e embarcou a fim de viajar com os marinheiros para a Espanha, para longe do SENHOR. Algum tempo depois, Paulo disse a Barnabé: — Vamos voltar e visitar os irmãos em todas as cidades onde já anunciamos a palavra do Senhor. Vamos ver se eles estão bem. Barnabé queria levar João Marcos. Porém Paulo não queria, pois Marcos não tinha ficado com eles até o fim da primeira viagem missionária, mas os havia deixado na província da Panfília. Por isso eles tiveram uma discussão tão forte, que se separaram. Barnabé levou João Marcos consigo e embarcou para a ilha de Chipre, Porém, quando Pedro veio para Antioquia da Síria, eu fiquei contra ele em público porque ele estava completamente errado. De fato, antes de chegarem ali alguns homens mandados por Tiago, Pedro tomava refeições com os irmãos não judeus. Mas, depois que aqueles homens chegaram, ele não queria mais tomar refeições com os não judeus porque tinha medo dos que eram a favor de circuncidar os não judeus. E também os outros irmãos judeus começaram a agir como hipócritas, do mesmo modo que Pedro. E até Barnabé se deixou levar pela hipocrisia deles. Quando vi que eles não estavam agindo direito, de acordo com a verdade do evangelho, eu disse a Pedro na presença de todos: “Você é judeu, mas não está vivendo como judeu e sim como não judeu. Então, como é que você quer obrigar os não judeus a viverem como judeus?”", "nvi": "A palavra do SENHOR veio a Jonas, filho de Amitai, com esta ordem: “Vá depressa à grande cidade de Nínive e pregue contra ela, porque a sua maldade subiu até a minha presença”. Mas Jonas fugiu da presença do SENHOR, dirigindo-se para Társis. Desceu à cidade de Jope, onde encontrou um navio que se destinava àquele porto. Depois de pagar a passagem, embarcou para Társis, para fugir do SENHOR. Algum tempo depois, Paulo disse a Barnabé: “Voltemos para visitar os irmãos em todas as cidades onde pregamos a palavra do Senhor, para ver como estão indo”. Barnabé queria levar João, também chamado Marcos. Mas Paulo não achava prudente levá-lo, pois ele, abandonando-os na Panfília, não permanecera com eles no trabalho. Tiveram um desentendimento tão sério que se separaram. Barnabé, levando consigo Marcos, navegou para Chipre, Quando, porém, Pedro veio a Antioquia, enfrentei-o face a face, por sua atitude condenável. Pois, antes de chegarem alguns da parte de Tiago, ele comia com os gentios. Quando, porém, eles chegaram, afastou-se e separou-se dos gentios, temendo os que eram da circuncisão. Os demais judeus também se uniram a ele nessa hipocrisia, de modo que até Barnabé se deixou levar. Quando vi que não estavam andando de acordo com a verdade do evangelho, declarei a Pedro, diante de todos: “Você é judeu, mas vive como gentio e não como judeu. Portanto, como pode obrigar gentios a viverem como judeus?", "acf": "E VEIO a palavra do SENHOR a Jonas, filho de Amitai, dizendo: Levanta-te, vai à grande cidade de Nínive, e clama contra ela, porque a sua malícia subiu até à minha presença. Porém, Jonas se levantou para fugir da presença do SENHOR para Társis. E descendo a Jope, achou um navio que ia para Társis; pagou, pois, a sua passagem, e desceu para dentro dele, para ir com eles para Társis, para longe da presença do SENHOR. E alguns dias depois, disse Paulo a Barnabé: Tornemos a visitar nossos irmãos por todas as cidades em que já anunciamos a palavra do Senhor, para ver como estão. E Barnabé aconselhava que tomassem consigo a João, chamado Marcos. Mas a Paulo parecia razoável que não tomassem consigo aquele que desde a Panfília se tinha apartado deles e não os acompanhou naquela obra. E tal contenda houve entre eles, que se apartaram um do outro. Barnabé, levando consigo a Marcos, navegou para Chipre. E, chegando Pedro à Antioquia, lhe resisti na cara, porque era repreensível. Porque, antes que alguns tivessem chegado da parte de Tiago, comia com os gentios; mas, depois que chegaram, se foi retirando, e se apartou deles, temendo os que eram da circuncisão. E os outros judeus também dissimulavam com ele, de maneira que até Barnabé se deixou levar pela sua dissimulação. Mas, quando vi que não andavam bem e direitamente conforme a verdade do evangelho, disse a Pedro na presença de todos: Se tu, sendo judeu, vives como os gentios, e não como judeu, por que obrigas os gentios a viverem como judeus?"}
+          },
+        ]
+      },
+      {
+        dia: "Quinta-feira",
+        titulo: "Profecias cumpridas",
+        resumo: "Além de orientar o povo e adverti-lo quanto ao retorno à aliança divina, os profetas recebem a incumbência de predizer o futuro. O cumprimento fidedigno das predições atua como critério bíblico vital para comprovar a autoridade do mensageiro.\n\nContudo, a avaliação desse teste exige a compreensão das profecias condicionais, cujo desfecho depende da resposta dos seres humanos ao chamado de Deus. Quando há sincero arrependimento e conversão, os juízos anunciados podem ser suspensos pela misericórdia do Senhor.",
+        perguntas: [
+          {
+            pergunta: "Além de ajudar as pessoas a conhecerem e a se prepararem para eventos futuros, por que os profetas predizem o futuro?",
+            resposta: "Eles predizem o futuro para revelar a soberania de Deus e para que o cumprimento exato de suas palavras confirme que foram genuinamente enviados pelo Senhor.",
+            versoes: {"naa": "O profeta que profetizar paz será conhecido como profeta enviado pelo SENHOR apenas quando a sua palavra se cumprir. Então o profeta Jeremias disse ao profeta Hananias: — Escute bem, Hananias: O SENHOR não o enviou, mas você fez com que este povo confiasse em mentiras. Por isso, assim diz o SENHOR: “Eis que eu o expulsarei da face da terra. Você morrerá ainda este ano, porque pregou rebeldia contra o SENHOR.” E o profeta Hananias morreu naquele mesmo ano, no sétimo mês.", "ntlh": "Mas o profeta que profetiza a paz só pode ser aceito como profeta mandado por Deus quando as palavras dele se cumprem. E eu continuei: — Escute bem, Hananias! O SENHOR Deus não o enviou; você está fazendo esse povo acreditar em mentiras. Por isso, o SENHOR diz que vai se livrar de você. Você vai morrer ainda este ano, pois disse ao povo que se revoltasse contra o SENHOR. E o profeta Hananias morreu no sétimo mês daquele mesmo ano.", "nvi": "Mas o profeta que profetiza prosperidade será reconhecido como verdadeiro enviado do SENHOR se aquilo que profetizou se realizar”. Disse, pois, o profeta Jeremias ao profeta Hananias: “Escute, Hananias! O SENHOR não o enviou, mas assim mesmo você persuadiu esta nação a confiar em mentiras. Por isso, assim diz o SENHOR: ‘Vou tirá-lo da face da terra. Este ano você morrerá, porque pregou rebelião contra o SENHOR’ ”. E o profeta Hananias morreu no sétimo mês daquele mesmo ano.", "acf": "O profeta que profetizar de paz, quando se cumprir a palavra desse profeta, será conhecido como aquele a quem o SENHOR na verdade enviou. E disse o profeta Jeremias ao profeta Hananias: Ouve agora, Hananias: Não te enviou o SENHOR, mas tu fizeste que este povo confiasse em mentiras. Portanto, assim diz o SENHOR: Eis que te lançarei de sobre a face da terra; este ano morrerás, porque falaste em rebeldia contra o SENHOR. E morreu Hananias, o profeta, no mesmo ano, no sétimo mês."}
+          },
+          {
+            pergunta: "O que esse texto nos ensina sobre a natureza condicional de certas profecias?",
+            resposta: "Ensina que as advertências de castigo ou promessas de bênção divinas são condicionadas à atitude do ser humano em se arrepender do mal ou em desobedecer a Deus.",
+            versoes: {"naa": "No momento em que eu falar a respeito de uma nação ou de um reino para o arrancar, derrubar e destruir, se essa nação se converter da maldade contra a qual eu falei, também eu mudarei de ideia a respeito do mal que pensava fazer-lhe. E, no momento em que eu falar a respeito de uma nação ou de um reino, para o edificar e plantar, se ele fizer o que é mau aos meus olhos e não obedecer à minha voz, então eu mudarei de ideia quanto ao bem que havia prometido fazer.", "ntlh": "Em qualquer momento, posso dizer que vou arrancar, derrubar ou destruir qualquer nação ou reino. Mas, se essa nação ou esse reino abandonar a sua maldade, então eu mudarei de ideia a respeito daquilo que tinha prometido fazer. Mas eu também posso dizer que vou fundar ou construir qualquer nação ou reino. Mas, se essa nação fizer o que é mau e não me obedecer, então eu mudarei de ideia a respeito daquilo que tinha prometido fazer.", "nvi": "Se em algum momento eu decretar que uma nação ou um reino seja arrancado, despedaçado e arruinado, e se essa nação que eu adverti converter-se da sua perversidade, então eu me arrependerei e não trarei sobre ela a desgraça que eu tinha planejado. E, se noutra ocasião eu decretar que uma nação ou um reino seja edificado e plantado, e se ele fizer o que eu reprovo e não me obedecer, então me arrependerei do bem que eu pretendia fazer em favor dele.", "acf": "No momento em que falar contra uma nação, e contra um reino para arrancar, e para derrubar, e para destruir, Se a tal nação, porém, contra a qual falar se converter da sua maldade, também eu me arrependerei do mal que pensava fazer-lhe. No momento em que falar de uma nação e de um reino, para edificar e para plantar, Se fizer o mal diante dos meus olhos, não dando ouvidos à minha voz, então me arrependerei do bem que tinha falado que lhe faria."}
+          },
+        ]
+      },
+      {
+        dia: "Sexta-feira",
+        titulo: "“Provem e vejam”",
+        resumo: "Os adventistas do sétimo dia identificam a manifestação contemporânea do dom profético no ministério de Ellen G. White, fundamentando essa convicção nas Escrituras que apontam a continuidade desse dom nos últimos dias como marca da igreja remanescente.\n\nEssa autenticidade é respaldada pelos frutos de seu ministério, pelas manifestações sobrenaturais comprovadas e, acima de tudo, pela leitura atenta de seus escritos, que exaltam continuamente a autoridade da Bíblia e promovem o amor e a fidelidade a Cristo.",
+        perguntas: [
+        ]
+      },
+    ],
+    estudoProfessor: {
+      "titulo": "Critérios Bíblicos para Identificar Profetas Verdadeiros",
+      "subtitulo": "",
+      "versoChave": "Amados, não creiam em qualquer espírito, mas examinem os espíritos para ver se procedem de Deus, porque muitos falsos profetas têm saído pelo mundo. (1 João 4:1)",
+      "objetivo": "Capacitar os alunos a aplicarem os quatro testes bíblicos para identificar o verdadeiro dom profético, fortalecendo a fé nas Escrituras e no ministério profético.",
+      "slides": [
+        {
+          "numero": 1,
+          "rotulo": "Capa e Verso de Memorização",
+          "titulo": "Testando os Profetas",
+          "subtitulo": "Critérios Bíblicos de Discernimento entre o Verdadeiro e o Falso",
+          "topicos": [
+            "Verso-Chave: Amados, não creiam em qualquer espírito, mas examinem os espíritos para ver se procedem de Deus, porque muitos falsos profetas têm saído pelo mundo. (1 João 4:1)",
+            "Objetivo da Aula: Capacitar os alunos a aplicarem os quatro testes bíblicos para identificar o verdadeiro dom profético, fortalecendo a fé nas Escrituras e no ministério profético.",
+            "A urgência do discernimento nos últimos dias.",
+            "O perigo da credulidade ingênua frente a manifestações sobrenaturais.",
+            "A suficiência da Bíblia como norma suprema de julgamento."
+          ],
+          "nota": "Inicie a aula perguntando como identificar uma nota de dinheiro verdadeira frente a uma falsificação perfeita. Destaque que o conhecimento profundo do original é a melhor proteção contra o engano."
+        },
+        {
+          "numero": 2,
+          "rotulo": "Aprofundamento Introdutório",
+          "titulo": "A Necessidade de Testar as Reivindicações Proféticas",
+          "subtitulo": "Distinguindo a Inspiração Divina das Falsificações Espirituais",
+          "topicos": [
+            "O aumento das falsificações espirituais no tempo do fim.",
+            "A diferença entre discernimento bíblico e ceticismo cínico.",
+            "A responsabilidade individual e comunitária de examinar os espíritos."
+          ],
+          "nota": "Incentive os alunos a compreenderem que testar os profetas é uma ordem divina bíblica destinada a proteger a igreja, não um ato de desrespeito ao Espírito Santo."
+        },
+        {
+          "numero": 3,
+          "rotulo": "Fenômenos Físicos e Visões Proféticas",
+          "titulo": "Manifestações Físicas no Chamado Profético",
+          "subtitulo": "Evidências Secundárias e a Experiência dos Profetas Bíblicos",
+          "topicos": [
+            "Relatos bíblicos de reações físicas em Daniel, Ezequiel e João.",
+            "Perda temporária de forças e concessão de vigor sobre-humano.",
+            "Manutenção dos olhos abertos e ausência de respiração perceptível."
+          ],
+          "nota": "Explique que os fenômenos físicos acompanharam profetas bíblicos e Ellen White, mas servem como evidências secundárias, devendo ser submetidos aos testes primários."
+        },
+        {
+          "numero": 4,
+          "rotulo": "Os Limites do Sobrenatural e dos Milagres",
+          "titulo": "Por que os Milagres Não São Prova Suficiente",
+          "subtitulo": "O Perigo da Sedução por Prodígios Enganosos",
+          "topicos": [
+            "O poder de Satanás e seus agentes para operar prodígios impressionantes.",
+            "As advertências do Senhor Jesus sobre falsos milagres nos últimos dias.",
+            "A incapacidade dos sinais físicos de garantirem a pureza doutrinária."
+          ],
+          "nota": "Enfatize que prodígios extraordinários podem ser imitados pelo inimigo, razão pela qual o milagre isolado jamais deve ser o critério final de autenticidade."
+        },
+        {
+          "numero": 5,
+          "rotulo": "O Teste da Conformidade Escriturística",
+          "titulo": "À Lei e ao Testemunho",
+          "subtitulo": "O Primeiro e Fundamental Critério Bíblico",
+          "topicos": [
+            "A regra infalível declarada pelo profeta Isaías no Antigo Testamento.",
+            "A exigência de plena harmonia com as Escrituras anteriormente reveladas.",
+            "A rejeição imediata de qualquer ensino que contrarie o texto sagrado."
+          ],
+          "nota": "Apresente a Bíblia como a rocha inabalável pela qual todo novo escrito, visão ou revelação profética deve ser julgado rigorosamente."
+        },
+        {
+          "numero": 6,
+          "rotulo": "O Princípio da Revelação Progressiva",
+          "titulo": "Harmonia entre a Nova Luz e a Revelação Anterior",
+          "subtitulo": "O Desdobramento da Verdade Sem Contradição",
+          "topicos": [
+            "A natureza progressiva da revelação divina ao longo da história bíblica.",
+            "A expansão do conhecimento que edifica sobre a verdade já estabelecida.",
+            "A impossibilidade de a verdadeira inspiração revogar doutrinas bíblicas."
+          ],
+          "nota": "Mostre como a nova luz profética aprofunda e amplia o entendimento da Palavra, mas nunca colide com os fundamentos teológicos revelados no cânon."
+        },
+        {
+          "numero": 7,
+          "rotulo": "O Modelo dos Crentes de Bereia",
+          "titulo": "Exame Diário das Escrituras",
+          "subtitulo": "A Postura Elogiada pelo Novo Testamento",
+          "topicos": [
+            "A atitude dos bereanos descrita no livro de Atos dos Apóstolos.",
+            "A verificação constante das pregações apostólicas pelo texto bíblico.",
+            "O hábito de estudar diariamente para confirmar a veracidade do ensino."
+          ],
+          "nota": "Desafie a classe a adotar a postura bereana no cotidiano, examinando tudo o que ouvem pela leitura pessoal e diligente da Bíblia."
+        },
+        {
+          "numero": 8,
+          "rotulo": "O Teste Cristológico",
+          "titulo": "A Confissão da Encarnação de Jesus Cristo",
+          "subtitulo": "O Segundo Critério Bíblico de Discernimento",
+          "topicos": [
+            "O ensino solene do apóstolo João sobre examinar a mensagem cristológica.",
+            "A confissão de que Jesus Cristo veio em carne como Deus encarnado.",
+            "A identificação do espírito do anticristo na negação de Cristo."
+          ],
+          "nota": "Destaque que todo verdadeiro profeta reconhece a plena divindade e a real humanidade de Jesus Cristo, colocando o Salvador no centro da mensagem."
+        },
+        {
+          "numero": 9,
+          "rotulo": "A Extensão da Confissão Teológica sobre Cristo",
+          "titulo": "Abrangência do Reconhecimento de Jesus",
+          "subtitulo": "Divindade, Humanidade e Ministério de Salvação",
+          "topicos": [
+            "A aceitação da vida sem pecado e do sacrifício expiatório na cruz.",
+            "A centralidade da ressurreição e do sacerdócio celestial de Jesus.",
+            "A exaltação contínua da segunda vinda e da graça salvadora."
+          ],
+          "nota": "Mostre aos alunos que confessar a Cristo implica aceitar todo o plano da salvação revelado no Novo Testamento, sem mutilar a identidade do Senhor."
+        },
+        {
+          "numero": 10,
+          "rotulo": "A Atitude de Humildade do Verdadeiro Profeta",
+          "titulo": "O Foco no Salvador e Não no Mensageiro",
+          "subtitulo": "A Ocultação do Profeta para Exaltação de Cristo",
+          "topicos": [
+            "A postura de João Batista como modelo de ocultação pessoal.",
+            "A rejeição da autopromoção, da busca de fama ou de ganhos materiais.",
+            "O direcionamento de toda a glória e adoração somente a Deus."
+          ],
+          "nota": "Ressalte que o profeta autêntico opera como um holofote que ilumina a beleza de Cristo, sem atrair holofotes para si mesmo ou criar seitas pessoais."
+        },
+        {
+          "numero": 11,
+          "rotulo": "O Teste dos Frutos Morais e Espirituais",
+          "titulo": "Pelos Seus Frutos Os Conhecereis",
+          "subtitulo": "O Terceiro Critério Bíblico de Discernimento",
+          "topicos": [
+            "A ilustração de Jesus sobre a árvore boa e a árvore má no Sermão do Monte.",
+            "A análise do impacto moral da mensagem na vida do profeta e da igreja.",
+            "A promoção da santidade, da unidade e do amor prático ao próximo."
+          ],
+          "nota": "Explique que o tempo revela a qualidade dos frutos, demonstrando se um ministério profético edifica o povo de Deus ou produz divisão e mundanismo."
+        },
+        {
+          "numero": 12,
+          "rotulo": "Humanidade e Falibilidade do Mensageiro Profético",
+          "titulo": "Profetas Verdadeiros e a Natureza Humana",
+          "subtitulo": "Distinção entre Inspiração Inspirada e Perfeição Pessoal",
+          "topicos": [
+            "Exemplos bíblicos de falhas em profetas como Moisés, Jonas e Pedro.",
+            "A preservação da falibilidade humana sem anular a autoridade da mensagem.",
+            "A busca constante pelo arrependimento e pela submissão à graça."
+          ],
+          "nota": "Ajude a classe a compreender que a inspiração divina não transforma o profeta em um ser impecável, mas garante a integridade da mensagem revelada."
+        },
+        {
+          "numero": 13,
+          "rotulo": "O Teste do Cumprimento Profético",
+          "titulo": "A Verificação das Predições Proféticas",
+          "subtitulo": "O Quarto Critério Bíblico de Discernimento",
+          "topicos": [
+            "O princípio bíblico do cumprimento das palavras preditas pelo profeta.",
+            "A confirmação histórica dos anúncios de eventos futuros.",
+            "A demonstração da presciência divina revelada ao mensageiro."
+          ],
+          "nota": "Sublinhe que o cumprimento de previsões é um teste importante, devendo sempre trabalhar em conjunto com a fidelidade doutrinária e cristológica."
+        },
+        {
+          "numero": 14,
+          "rotulo": "O Princípio da Condicionalidade Profética",
+          "titulo": "Entendendo as Profecias Condicionais",
+          "subtitulo": "O Papel da Resposta Humana frente aos Anúncios Divinos",
+          "topicos": [
+            "A instrução divina sobre a condicionalidade de bênçãos e juízos.",
+            "O exemplo do profeta Jonas e o arrependimento da cidade de Nínive.",
+            "A alteração do desfecho anunciado em virtude da mudança de atitude."
+          ],
+          "nota": "Ilustre como o adiamento ou a não execução de um juízo anunciado pode refletir a misericórdia de Deus diante do arrepender-se humano, e não a falsidade do profeta."
+        },
+        {
+          "numero": 15,
+          "rotulo": "Ellen G. White e os Testes Bíblicos",
+          "titulo": "A Avaliação Histórica do Dom Profético Moderno",
+          "subtitulo": "A Aplicação dos Critérios Sagrados ao Ministério de Ellen White",
+          "topicos": [
+            "A submissão deliberada de seus escritos e visões ao julgamento da Bíblia.",
+            "A exaltação constante da pessoa, divindade e sacrifício de Jesus Cristo.",
+            "O cumprimento rigoroso dos quatro testes bíblicos ao longo de sua vida."
+          ],
+          "nota": "Destaque que os pioneiros adventistas testaram exaustivamente o ministério de Ellen White pelas Escrituras antes de reconhecerem a manifestação do dom profético."
+        },
+        {
+          "numero": 16,
+          "rotulo": "Os Frutos do Ministério de Ellen G. White",
+          "titulo": "O Impacto Institucional e Espiritual",
+          "subtitulo": "Edificação da Igreja, Saúde, Educação e Missão",
+          "topicos": [
+            "O desenvolvimento do sistema educacional e de saúde adventista no mundo.",
+            "A promoção do estilo de vida saudável e do compromisso evangelístico.",
+            "A produção de obras espirituais de profundo valor, como Caminho a Cristo."
+          ],
+          "nota": "Apresente os frutos duradouros do ministério de Ellen White na organização da igreja e no fortalecimento das famílias como evidência do teste dos frutos."
+        },
+        {
+          "numero": 17,
+          "rotulo": "Síntese dos Quatro Critérios Bíblicos",
+          "titulo": "O Escudo do Discernimento Espiritual",
+          "subtitulo": "A Ação Integrada dos Testes Bíblicos na Vida da Igreja",
+          "topicos": [
+            "A convergência da harmonia bíblica, confissão cristológica, frutos e predições.",
+            "A segurança de caminhar ancorado na Palavra de Deus contra os enganos.",
+            "A unidade da igreja protegida pelo uso equilibrado dos critérios sagrados."
+          ],
+          "nota": "Recapitule os quatro testes de forma integrada, mostrando que eles trabalham juntos como um sistema de proteção espiritual inseparável."
+        },
+        {
+          "numero": 18,
+          "rotulo": "Conclusão e Apelo Pessoal",
+          "titulo": "Ancorados na Verdade Revelada",
+          "subtitulo": "Uma Chamada ao Estudo Profundo e à Fidelidade",
+          "topicos": [
+            "A decisão de examinar todas as coisas e reter o que é bom.",
+            "A valorização da Bíblia como a luz maior e norma suprema de fé."
+          ],
+          "nota": ""
+        }
+      ],
+      "aprofundamentos": [
+        {
+          "titulo": "A Distinção entre Evidências Sobrenaturais e Critérios Doutrinários",
+          "texto": "A investigação teológica a respeito da identificação dos verdadeiros profetas exige uma compreensão precisa da hierarquia entre manifestações físicas e conformidade doutrinária. Na história da revelação divina, o chamado profético foi frequentemente acompanhado por fenômenos fisiológicos extraordinários no corpo do mensageiro durante o estado de visão. Relatos bíblicos encontrados nos livros de Daniel, Ezequiel e no Apocalipse documentam reações como a perda momentânea de forças físicas, a posterior concessão de um vigor sobrenatural, a manutenção dos olhos abertos e a ausência de respiração perceptível por períodos prolongados. Essas mesmas manifestações foram testemunhadas por centenas de pessoas no início do ministério de Ellen White, sendo documentadas por observadores e médicos da época.\nEntretanto, a teologia bíblica estabelece com clareza que o elemento sobrenatural não possui autoridade autônoma para validar uma reivindicação profética. O livro de Deuteronômio prevê expressamente a possibilidade de um falso profeta realizar sinais ou prodígios que venham a se cumprir. Se esse mensageiro usar o impacto do sinal extraordinário para convidar o povo a seguir outros deuses ou a transgredir os mandamentos bíblicos, a instrução divina determina a sua imediata rejeição. Da mesma forma, o Senhor Jesus advertiu em seu discurso profético que surgirão falsos cristos e falsos profetas operando grandes milagres capazes de enganar, se possível, os próprios escolhidos. O poder de realizar o extraordinário não é prerrogativa exclusiva de Deus no tempo do fim.\nPortanto, os comentadores e teólogos da lição da Escola Sabatina, como o pastor Hélio Carnassale, destacam que as manifestações físicas e os milagres pertencem à categoria de evidências secundárias. Elas cumprem o papel histórico de despertar a atenção da comunidade para a presença da mensagem divina, mas jamais podem substituir os critérios primários de avaliação. A igreja é orientada a não aceitar uma mensagem apenas pela imponência do sinal visível, mas a submeter rigorosamente o conteúdo transmitido ao exame das Escrituras Sagradas, que permanecem como o filtro inegociável da verdade."
+        },
+        {
+          "titulo": "A Supremacia das Escrituras e a Revelação Progressiva",
+          "texto": "O primeiro e mais decisivo teste de um mensageiro profético é a sua absoluta harmonia com o texto das Escrituras Sagradas. O profeta Isaías estabeleceu o padrão perene ao declarar que toda mensagem espiritual deve ser confrontada com a lei e o testemunho. No contexto do Antigo Testamento, a lei refere-se às instruções escritas por Moisés no Pentateuco, enquanto o testemunho abrange as revelações proféticas anteriormente aceitas pelo povo de Deus. Uma vez que Deus é imutável e a sua verdade permanece para sempre, o Espírito Santo jamais inspirará um mensageiro contemporâneo para ensinar algo que contradiga, altere ou desvalorize a revelação bíblica já consolidada.\nEste critério teológico fundamenta-se no princípio da revelação progressiva. Ao longo da história da salvação, Deus revelou os seus propósitos de maneira gradual, adaptando o ensino à capacidade de compreensão do seu povo em cada época. A promessa do Redentor anunciada no Éden desdobrou-se nos rituais do santuário israelita e alcançou o seu clímax histórico com a vida, morte e ressurreição de Jesus Cristo. Todavia, a revelação progressiva nunca representa contradição teológica. A nova luz trazida por um verdadeiro profeta amplia, aprofunda e aplica os princípios bíblicos aos novos desafios da igreja, mas permanece inteiramente ancorada nos fundamentos doutrinários estabelecidos no cânon sagrado.\nA centralidade da Bíblia como norma suprema de fé e prática orientou os pioneiros do movimento adventista ao examinarem as visões de Ellen White. Como destaca o pastor Renato Stêncio, os escritos proféticos modernos não foram dados para acrescentar algo ao cânon bíblico ou para substituir o estudo da Palavra de Deus. Em suas próprias palavras, Ellen White definiu seus escritos como uma luz menor destinada a guiar homens e mulheres à Luz Maior das Escrituras Sagradas. O modelo dos crentes de Bereia, que conferiam diariamente os ensinos apostólicos com os manuscritos do Antigo Testamento, continua sendo a postura exigida de cada cristão para garantir a preservação da pureza doutrinária."
+        },
+        {
+          "titulo": "O Critério Cristológico e a Exaltação da Graça",
+          "texto": "O segundo teste essencial para a avaliação profética é o critério cristológico formulado pelo apóstolo João em sua primeira epístola. Ao instruir a igreja a testar os espíritos, o apóstolo declarou que todo espírito que confessa que Jesus Cristo veio em carne procede de Deus, ao passo que todo espírito que nega essa verdade procede do anticristo. Na época do Novo Testamento, esse teste combatia heresias que tentavam desacreditar a real humanidade do Salvador. Na reflexão teológica da Escola Sabatina, reforçada por analistas do programa Lições da Bíblia como o pastor Alberto Tim, este teste abrange o reconhecimento pleno da identidade divino-humana de Cristo e de sua obra salvífica completa.\nA confissão autêntica de que Jesus veio em carne exige aceitar que o Filho de Deus assumiu a natureza humana, viveu uma vida imaculada sobre a terra, morreu na cruz do Calvário como o único sacrifício expiatório pelos pecados da humanidade, ressuscitou corporalmente, ascendeu aos céus e atua como nosso Grande Sumo Sacerdote no santuário celestial. Toda pretensão profética que minimize a divindade eterna de Jesus, negue a realidade de sua encarnação ou diminua a suficiência de sua graça redentora revela sua origem enganosa. O verdadeiro dom profético coloca o Senhor Jesus no centro absoluto de todo o ensino doutrinário e da experiência espiritual.\nAlém disso, a aplicação do teste cristológico manifesta-se na conduta do próprio profeta. O verdadeiro mensageiro profético atua com profunda humildade, rejeitando a exaltação pessoal, o acúmulo de riquezas e a constituição de seitas voltadas à sua própria figura. A exemplo de João Batista, o profeta autêntico busca diminuir para que Cristo cresça e seja glorificado. Os escritos inspirados atuam como instrumentos para revelar a beleza do caráter divino e conduzir os fiéis à adoração exclusiva ao Criador, fortalecendo a fé na segunda vinda do Salvador."
+        },
+        {
+          "titulo": "Os Frutos do Ministério e o Princípio da Condicionalidade",
+          "texto": "Os dois critérios finais apresentados pela Bíblia dizem respeito à avaliação dos frutos produzidos pelo ministério profético e ao exame minucioso de suas predições. No Sermão do Monte, Jesus ensinou que uma árvore boa não pode produzir frutos maus, nem uma árvore má pode produzir frutos bons, estabelecendo que a qualidade moral do ministério é revelada ao longo do tempo. O teste dos frutos examina a influência geral da mensagem sobre o próprio mensageiro e sobre a comunidade de fé, observando se ela promove o amor, a santidade, a unidade da igreja e o zelo pela salvação de almas.\nNa aplicação desse critério, a teologia adventista reconhece a distinção entre a inspiração da mensagem e a falibilidade pessoal do mensageiro. Os relatos bíblicos demonstram claramente que os profetas bíblicos continuaram sendo seres humanos pecadores sujeitos a erros e fraquezas. Moisés cometeu uma falta grave ao ferir a rocha em Meribá; Jonas tentou fugir da ordem divina; e o apóstolo Pedro precisou ser repreendido por Paulo devido a uma atitude de incoerência em Antioquia. Portanto, a integridade exigida de um profeta verdadeiro não significa perfeição absoluta inalcançável nesta vida, mas sim uma trajetória de vida submissa a Deus, caracterizada pelo arrependimento sincero e pelo desejo de servir ao Senhor.\nPor fim, o exame do cumprimento das profecias preditivas exige a compreensão do princípio bíblico da condicionalidade. Como revelado no livro de Jeremias, muitas declarações proféticas relativas a juízos ou bênçãos contêm cláusulas condicionais ligadas à resposta humana. O anúncio da destruição de Nínive feito pelo profeta Jonas não se cumpriu na data prevista porque a população da cidade se arrependeu profundamente de seus maus caminhos, levando Deus a sustar o juízo anunciado. Assim, o não cumprimento de uma predição em virtude do arrepender-se do povo não invalida o profeta, mas demonstra a atuação da misericórdia divina no contexto da aliança."
+        }
+      ],
+      "capa": "img/licoes/licao-2026-4t-9.png"
+    }
+
+  },
+  {
     id: 8,
     titulo: "Interpretando os escritos proféticos",
     data: "14 de Novembro de 2026",
