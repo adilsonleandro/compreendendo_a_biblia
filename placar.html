@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placar — Quiz da Escola Sabatina</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏆</text></svg>">
+<style>
+  :root{
+    --noite:#0f1c2e; --noite2:#172a44; --card:#1b2f4b;
+    --dourado:#e8b923; --prata:#b9c4d4; --bronze:#c07a3e;
+    --texto:#eaf1f9; --suave:#8ea6c0; --ok:#3ddc84;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh;
+    background:linear-gradient(160deg,var(--noite),var(--noite2) 60%,#0b1524);
+    color:var(--texto);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    padding:24px 18px 40px;
+  }
+  header{max-width:1100px; margin:0 auto 26px; text-align:center}
+  header h1{
+    margin:0; font-size:clamp(1.4rem,3vw,2.2rem); font-weight:800;
+    letter-spacing:-.5px;
+  }
+  header p{margin:6px 0 0; color:var(--suave); font-size:.95rem}
+  .topo{
+    display:flex; justify-content:center; align-items:center;
+    gap:14px; margin-top:14px; flex-wrap:wrap;
+  }
+  #status{font-size:.8rem; color:var(--suave)}
+  #status .ponto{
+    display:inline-block; width:8px; height:8px; border-radius:50%;
+    background:var(--ok); margin-right:6px; vertical-align:middle;
+    animation:piscar 2s infinite;
+  }
+  #status.erro .ponto{background:#e05252; animation:none}
+  @keyframes piscar{0%,100%{opacity:1}50%{opacity:.25}}
+  button{
+    font:inherit; cursor:pointer; border:1px solid #2e4767;
+    background:#20364f; color:var(--texto);
+    border-radius:9px; padding:8px 16px; font-size:.85rem; font-weight:600;
+  }
+  button:hover{background:#2a4566}
+  main{max-width:1100px; margin:0 auto}
+
+  .stats{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:12px; margin-bottom:28px;
+  }
+  .stat{
+    background:var(--card); border:1px solid #263d59;
+    border-radius:12px; padding:16px; text-align:center;
+  }
+  .stat .num{
+    font-size:clamp(1.5rem,3vw,2.1rem); font-weight:800;
+    color:var(--dourado); line-height:1;
+  }
+  .stat .lbl{
+    font-size:.72rem; color:var(--suave); text-transform:uppercase;
+    letter-spacing:.6px; margin-top:7px;
+  }
+
+  .podio{
+    display:grid; grid-template-columns:1fr 1.15fr 1fr;
+    align-items:end; gap:12px; margin-bottom:30px;
+  }
+  .lugar{
+    background:var(--card); border-radius:14px 14px 8px 8px;
+    padding:16px 12px; text-align:center;
+    border:2px solid transparent; position:relative;
+  }
+  .lugar .pos{
+    font-size:1.5rem; font-weight:800; line-height:1;
+    width:38px; height:38px; border-radius:50%;
+    display:grid; place-items:center; margin:0 auto 10px;
+  }
+  .lugar .nome{
+    font-weight:700; font-size:clamp(.85rem,1.6vw,1.05rem);
+    line-height:1.25; word-break:break-word;
+  }
+  .lugar .turma{font-size:.75rem; color:var(--suave); margin-top:3px}
+  .lugar .pts{
+    font-size:clamp(1.2rem,2.6vw,1.8rem); font-weight:800;
+    color:var(--dourado); margin-top:10px; line-height:1;
+  }
+  .lugar .pts small{font-size:.55em; color:var(--suave); font-weight:600}
+
+  .lugar.p1{border-color:var(--dourado); padding-top:26px; padding-bottom:26px}
+  .lugar.p1 .pos{background:var(--dourado); color:#20180a}
+  .lugar.p2{border-color:var(--prata)}
+  .lugar.p2 .pos{background:var(--prata); color:#1a2432}
+  .lugar.p3{border-color:var(--bronze)}
+  .lugar.p3 .pos{background:var(--bronze); color:#20140a}
+
+  h2.sec{
+    font-size:.78rem; text-transform:uppercase; letter-spacing:1.2px;
+    color:var(--suave); margin:0 0 12px; font-weight:700;
+  }
+  h2.grande{
+    font-size:1.15rem; letter-spacing:.2px; text-transform:none;
+    color:var(--texto); font-weight:800;
+  }
+  table{width:100%; border-collapse:collapse; font-size:.92rem}
+  thead th{
+    text-align:left; font-size:.7rem; text-transform:uppercase;
+    letter-spacing:.8px; color:var(--suave); font-weight:700;
+    padding:0 12px 8px; border-bottom:1px solid #263d59;
+  }
+  tbody tr{border-bottom:1px solid #1f3350}
+  tbody td{padding:12px}
+  tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+  .col-pos{width:52px; color:var(--suave); font-weight:700}
+  .col-nome{font-weight:600}
+  .col-pts{text-align:right; font-weight:800; color:var(--dourado); white-space:nowrap}
+  .col-ac{text-align:right; color:var(--suave); white-space:nowrap}
+  .col-turma{color:var(--suave); font-size:.85rem}
+
+  /* ---- RANKING DO TRIMESTRE ---- */
+  .divisor{
+    height:1px; background:linear-gradient(90deg,transparent,#2e4767,transparent);
+    margin:34px 0 28px;
+  }
+  #secao-trimestre{margin-top:8px}
+  .sub-trim{
+    color:var(--suave); font-size:.85rem; margin:6px 0 16px;
+  }
+  .trim-wrap{
+    background:var(--card); border:1px solid #263d59;
+    border-radius:14px; padding:14px 6px 6px; overflow-x:auto;
+  }
+  table.trim{font-size:.95rem}
+  table.trim thead th{padding:0 14px 10px}
+  table.trim tbody td{padding:13px 14px}
+  table.trim tbody tr:first-child td{font-weight:700}
+  .coroa{font-size:1rem; margin-right:6px}
+  .pos-medalha{
+    display:inline-grid; place-items:center;
+    width:28px; height:28px; border-radius:50%;
+    font-weight:800; font-size:.82rem; color:#20180a;
+  }
+  .m1{background:var(--dourado)}
+  .m2{background:var(--prata); color:#1a2432}
+  .m3{background:var(--bronze); color:#20140a}
+  .pos-comum{color:var(--suave); font-weight:700; padding-left:8px}
+  .tag-licoes{
+    display:inline-block; background:#12253c; color:var(--suave);
+    border-radius:99px; padding:2px 10px; font-size:.75rem; font-weight:600;
+  }
+  .vazio{
+    text-align:center; color:var(--suave); padding:50px 20px;
+    font-size:1rem;
+  }
+  .oculto{display:none !important}
+</style>
+</head>
+<body>
+
+<header>
+  <h1 id="titulo">Placar do Quiz</h1>
+  <p id="subtitulo">Compreendendo a Bíblia · Escola Sabatina</p>
+  <div class="topo">
+    <span id="status"><span class="ponto"></span><span id="status-txt">Carregando…</span></span>
+    <button id="btn-full">⛶ Tela cheia</button>
+  </div>
+</header>
+
+<main>
+  <section class="stats" id="stats"></section>
+  <section id="area-podio"></section>
+  <section id="area-tabela"></section>
+  <p class="vazio oculto" id="vazio">
+    Ninguém respondeu esta lição ainda. O placar se atualiza sozinho a cada 10 segundos.
+  </p>
+
+  <div class="divisor"></div>
+
+  <section id="secao-trimestre" class="oculto">
+    <h2 class="sec grande">Ranking do Trimestre</h2>
+    <p class="sub-trim" id="trim-sub"></p>
+    <div class="trim-wrap">
+      <table class="trim">
+        <thead>
+          <tr>
+            <th style="width:60px">#</th>
+            <th>Nome</th>
+            <th>Turma</th>
+            <th style="text-align:center">Lições</th>
+            <th style="text-align:right">Total de pontos</th>
+          </tr>
+        </thead>
+        <tbody id="trim-corpo"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script>
+/* ============ CONFIGURAÇÃO ============ */
+var URL_APPS = 'https://script.google.com/macros/s/AKfycbzJDDJdvVbWpzKBdzt8s2rKpF-gX7LLmAxnhK5zsL8SnKzhI4oNJrINWwrs5Ytw6Skw/exec';
+var SEGUNDOS_ATUALIZACAO = 10;
+
+var LICAO = new URLSearchParams(location.search).get('licao') || '';
+var contadorCb = 0;
+
+/* ============ UTIL ============ */
+function $(id) { return document.getElementById(id); }
+
+function esc(t) {
+  var d = document.createElement('div');
+  d.textContent = t == null ? '' : String(t);
+  return d.innerHTML;
+}
+
+function primeiroEUltimo(nome) {
+  var p = String(nome).trim().split(/\s+/);
+  if (p.length === 1) return p[0];
+  return p[0] + ' ' + p[p.length - 1].charAt(0) + '.';
+}
+
+/* ============ JSONP ============ */
+function jsonp(parametros, aoReceber) {
+  contadorCb++;
+  var cb = 'pl' + contadorCb + '_' + Date.now();
+
+  window[cb] = function (d) {
+    try { aoReceber(d); } catch (e) {}
+    try { delete window[cb]; } catch (e) { window[cb] = undefined; }
+  };
+
+  var s = document.createElement('script');
+  s.src = URL_APPS + '?' + parametros + '&callback=' + cb + '&t=' + Date.now();
+
+  s.onerror = function () {
+    try { delete window[cb]; } catch (e) { window[cb] = undefined; }
+    aoReceber(null);
+  };
+
+  document.body.appendChild(s);
+
+  setTimeout(function () {
+    if (s.parentNode) s.parentNode.removeChild(s);
+  }, 30000);
+}
+
+/* ============ CARREGAR ============ */
+function carregar() {
+  jsonp('acao=ranking&licao=' + encodeURIComponent(LICAO), function (d) {
+    if (!d || !d.ok) {
+      marcarStatus(false, 'Erro ao carregar o placar da lição.');
+      return;
+    }
+    desenharLicao(d);
+    marcarStatus(true, 'Ao vivo · atualiza a cada ' + SEGUNDOS_ATUALIZACAO + 's');
+  });
+
+  jsonp('acao=trimestre', function (d) {
+    if (!d || !d.ok) return;
+    desenharTrimestre(d);
+  });
+}
+
+function marcarStatus(ok, txt) {
+  var s = $('status');
+  s.className = ok ? '' : 'erro';
+  $('status-txt').textContent = txt;
+}
+
+/* ============ PLACAR DA LIÇÃO ============ */
+function desenharLicao(d) {
+  var ranking = d.ranking || [];
+  var est = d.estatisticas || {};
+
+  var numero = LICAO || (d.licoes_disponiveis && d.licoes_disponiveis.length
+    ? d.licoes_disponiveis[d.licoes_disponiveis.length - 1] : '');
+  $('titulo').textContent = numero ? 'Placar — Lição ' + numero : 'Placar do Quiz';
+
+  if (!ranking.length) {
+    $('stats').innerHTML = '';
+    $('area-podio').innerHTML = '';
+    $('area-tabela').innerHTML = '';
+    $('vazio').classList.remove('oculto');
+    return;
+  }
+  $('vazio').classList.add('oculto');
+
+  desenharStats(est);
+  desenharPodio(ranking.slice(0, 3));
+  desenharTabela(ranking.slice(3, 10));
+}
+
+function desenharStats(est) {
+  var itens = [
+    { num: est.participantes || 0, lbl: 'Participantes' },
+    { num: est.media_pontos || 0, lbl: 'Média de pontos' },
+    { num: est.melhor_pontos || 0, lbl: 'Maior pontuação' },
+    { num: (est.media_percentual || 0) + '%', lbl: 'Média de acertos' }
+  ];
+  $('stats').innerHTML = itens.map(function (i) {
+    return '<div class="stat"><div class="num">' + esc(i.num) +
+           '</div><div class="lbl">' + esc(i.lbl) + '</div></div>';
+  }).join('');
+}
+
+function desenharPodio(tres) {
+  var ordem = [1, 0, 2];
+  var html = '<h2 class="sec">Pódio da Lição</h2><div class="podio">';
+
+  ordem.forEach(function (idx) {
+    var p = tres[idx];
+    if (!p) { html += '<div></div>'; return; }
+
+    var lugar = idx + 1;
+    html +=
+      '<div class="lugar p' + lugar + '">' +
+        '<div class="pos">' + lugar + 'º</div>' +
+        '<div class="nome">' + esc(primeiroEUltimo(p.nome)) + '</div>' +
+        '<div class="turma">' + esc(p.turma) + '</div>' +
+        '<div class="pts">' + p.pontos + ' <small>pts</small></div>' +
+      '</div>';
+  });
+
+  html += '</div>';
+  $('area-podio').innerHTML = html;
+}
+
+function desenharTabela(resto) {
+  if (!resto.length) { $('area-tabela').innerHTML = ''; return; }
+
+  var linhas = resto.map(function (p, i) {
+    var pos = i + 4;
+    return '<tr>' +
+      '<td class="col-pos">' + pos + 'º</td>' +
+      '<td class="col-nome">' + esc(primeiroEUltimo(p.nome)) + '</td>' +
+      '<td class="col-turma">' + esc(p.turma) + '</td>' +
+      '<td class="col-ac">' + p.acertos + '/' + p.total + '</td>' +
+      '<td class="col-pts">' + p.pontos + '</td>' +
+      '</tr>';
+  }).join('');
+
+  $('area-tabela').innerHTML =
+    '<h2 class="sec">Do 4º ao 10º lugar</h2>' +
+    '<table><thead><tr>' +
+      '<th>#</th><th>Nome</th><th>Turma</th>' +
+      '<th style="text-align:right">Acertos</th>' +
+      '<th style="text-align:right">Pontos</th>' +
+    '</tr></thead><tbody>' + linhas + '</tbody></table>';
+}
+
+/* ============ RANKING DO TRIMESTRE ============ */
+function desenharTrimestre(d) {
+  var ranking = d.ranking || [];
+  var est = d.estatisticas || {};
+
+  if (!ranking.length) {
+    $('secao-trimestre').classList.add('oculto');
+    return;
+  }
+
+  var licoes = (d.licoes_disponiveis || []).join(', ');
+  $('trim-sub').textContent =
+    'Soma total de pontos · ' + (est.participantes || 0) + ' participantes · ' +
+    (est.licoes_contadas || 0) + ' lição(ões) respondida(s)' +
+    (licoes ? ': ' + licoes : '');
+
+  var medalhas = ['m1', 'm2', 'm3'];
+
+  $('trim-corpo').innerHTML = ranking.map(function (p, i) {
+    var pos = i + 1;
+    var celulaPos;
+    if (pos <= 3) {
+      celulaPos = '<span class="pos-medalha ' + medalhas[i] + '">' + pos + '</span>';
+    } else {
+      celulaPos = '<span class="pos-comum">' + pos + 'º</span>';
+    }
+
+    return '<tr>' +
+      '<td>' + celulaPos + '</td>' +
+      '<td>' + (pos === 1 ? '<span class="coroa">👑</span>' : '') +
+        esc(primeiroEUltimo(p.nome)) + '</td>' +
+      '<td class="col-turma">' + esc(p.turma) + '</td>' +
+      '<td style="text-align:center"><span class="tag-licoes">' + p.licoes + '</span></td>' +
+      '<td class="col-pts">' + p.pontos + '</td>' +
+      '</tr>';
+  }).join('');
+
+  $('secao-trimestre').classList.remove('oculto');
+}
+
+/* ============ CONTROLES ============ */
+$('btn-full').addEventListener('click', function () {
+  if (!document.fullscreenElement) {
+    document.documentElement.requestFullscreen();
+  } else {
+    document.exitFullscreen();
+  }
+});
+
+/* ============ INÍCIO ============ */
+carregar();
+setInterval(carregar, SEGUNDOS_ATUALIZACAO * 1000);
+</script>
+</body>
+</html>
+

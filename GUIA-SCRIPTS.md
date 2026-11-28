@@ -14,7 +14,7 @@ compreendendo_a_biblia/
 ├── estudo-detalhe.html     → Página de detalhe (lição ou estudo)
 ├── tema-biblia.html        → Tema "A Bíblia: Como estudá-la"
 ├── doutrinas.html          → Página de doutrinas
-├── quiz.html               → Quiz da semana
+├── quiz.html               → 
 ├── estudo-professor.html   → Material para professores
 ├── css/
 │   └── style.css           → Todos os estilos do site
@@ -165,7 +165,7 @@ compreendendo_a_biblia/
 ### 8. `js/dados/dados-quiz.js`
 
 **O que faz:**
-- Contém as perguntas e respostas do quiz da semana
+- Contém as perguntas e respostas do 
 - Estrutura: perguntas com alternativas e resposta correta
 
 **Quando modificar:**

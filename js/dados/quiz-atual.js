@@ -1,5 +1,5 @@
 // ============================================================
-// CONFIGURAÇÃO DO QUIZ ATIVO (quiz da semana)
+// CONFIGURAÇÃO DO QUIZ ATIVO ()
 // Atualizado automaticamente por novo_quiz.py
 // ============================================================
 const QUIZ_ID_ATUAL = 'licao-2026-4t-10';

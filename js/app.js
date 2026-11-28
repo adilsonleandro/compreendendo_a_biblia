@@ -434,7 +434,7 @@ function renderDetalhePage() {
           <a href="estudo-professor.html?id=${item.id}" class="btn btn-primary" style="font-size: 1.1rem; padding: 16px 32px;">
             Estudo para Professores
           </a>
-          <a href="quiz.html?licao=${item.id}" class="btn btn-outline">Quiz da Semana</a>
+          
         </div>
       ` : ''}
 
@@ -819,7 +819,7 @@ function renderEstudoProfessorPage() {
       <div class="navegacao-licoes">
         <a href="estudo-detalhe.html?tipo=licao&id=${licao.id}" class="nav-licao">← Voltar à Lição</a>
         <a href="licoes.html" class="btn btn-outline" style="color: var(--primary); border-color: var(--primary);">Todas as Lições</a>
-        <a href="quiz.html?licao=${licao.id}" class="btn btn-outline" style="color: var(--secondary); border-color: var(--secondary);">Quiz da Semana</a>
+        
       </div>
     </div>
   `;
@@ -1215,7 +1215,7 @@ function mostrarInicioQuiz() {
   if (!app) return;
   app.innerHTML = `
     <div class="quiz-inicio-card">
-      <span class="card-badge" style="background: var(--secondary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">Quiz da Semana</span>
+      <span class="card-badge" style="background: var(--secondary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 600;"></span>
       <h1>Quiz da Lição</h1>
       ${window.quizState && window.quizState.licaoTitulo ? `<p style="margin: 4px 0 0; font-weight: 600;">${window.quizState.licaoTitulo}</p>` : ''}
       <p style="margin-top: 10px; font-size: 1.05rem;">Teste seus conhecimentos sobre a lição da semana!</p>
@@ -1230,7 +1230,7 @@ function iniciarQuizVisual() {
   if (!app) return;
   app.innerHTML = `
     <div class="detalhe-header">
-      <span class="card-badge" style="background: var(--secondary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">Quiz da Semana</span>
+      <span class="card-badge" style="background: var(--secondary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 600;"></span>
       <h1>Quiz da Lição</h1>
       <p>Você tem ${QUIZ_TEMPO} segundos por pergunta. Boa prova! 🍀</p>
     </div>
