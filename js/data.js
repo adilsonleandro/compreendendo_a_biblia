@@ -6,6 +6,448 @@
 
 const LICOES = [
   {
+    id: 11,
+    titulo: "Manifestação profética em momentos decisivos",
+    data: "5 de Dezembro de 2026",
+    semana: "Lição 11 - 4º Trimestre 2026",
+    versiculo: "Am 3:7",
+    texto: "Certamente o Senhor Deus não fará coisa alguma, sem primeiro revelar o Seu segredo aos Seus servos, os profetas",
+    resumo: "Ao longo de toda a história bíblica, Deus manifestou o dom profético em momentos decisivos para orientar, advertir e confortar Seu povo. Diante do desvio moral e da apostasia, os profetas foram porta-vozes da justiça e do convite divino ao arrependimento. Do mesmo modo, no tempo do fim, o Senhor concedeu o espírito de profecia para guiar e estruturar a igreja remanescente em sua missão mundial.",
+    leituras: [{"ref": "2Pe 2:5", "versoes": {"naa": "E ele não poupou o mundo antigo, mas preservou Noé, pregador da justiça, e mais sete pessoas, quando fez vir o dilúvio sobre o mundo de ímpios.", "ntlh": "Deus não deixou escapar o mundo antigo, mas trouxe o dilúvio sobre o mundo dos que não queriam saber de Deus. A única pessoa que ele salvou foi Noé, que anunciou que todos deviam obedecer a Deus. E Deus também salvou mais outras sete pessoas.", "nvi": "Ele não poupou o mundo antigo quando trouxe o Dilúvio sobre aquele povo ímpio, mas preservou Noé, pregador da justiça, e mais sete pessoas.", "acf": "E não perdoou ao mundo antigo, mas guardou a Noé, pregoeiro da justiça, com mais sete pessoas, ao trazer o dilúvio sobre o mundo dos ímpios;"}}, {"ref": "Jz 4:4-16", "versoes": {"naa": "Débora, profetisa, esposa de Lapidote, julgava Israel naquele tempo. Ela atendia debaixo da palmeira de Débora, entre Ramá e Betel, na região montanhosa de Efraim; e os filhos de Israel vinham até ali para apresentar as suas questões. Débora mandou chamar Baraque, filho de Abinoão, de Quedes de Naftali, e lhe disse: — O SENHOR, Deus de Israel, deu a seguinte ordem: “Vá e reúna os seus homens no monte Tabor, escolhendo dez mil homens dos filhos de Naftali e dos filhos de Zebulom. Eu farei com que Sísera, comandante do exército de Jabim, se dirija até você junto ao ribeiro de Quisom, com os seus carros de guerra e as suas tropas; e eu o entregarei nas suas mãos.” Então Baraque disse a Débora: — Se você for comigo, irei; mas, se você não for comigo, não irei. Ela respondeu: — Certamente irei com você, mas a honra da investida que você está empreendendo não será sua, porque o SENHOR entregará Sísera nas mãos de uma mulher. E Débora foi com Baraque até Quedes. Então Baraque convocou as tribos de Zebulom e Naftali em Quedes. Dez mil homens o seguiram, e Débora também foi com ele. Ora, Héber, o queneu, tinha se afastado dos queneus, dos filhos de Hobabe, sogro de Moisés, e havia armado as suas tendas até o carvalho de Zaananim, que fica perto de Quedes. Anunciaram a Sísera que Baraque, filho de Abinoão, tinha subido ao monte Tabor. Sísera convocou todos os seus carros de guerra, novecentos carros de ferro, e todo o povo que estava com ele, de Harosete-Hagoim para o ribeiro de Quisom. Então Débora disse a Baraque: — Prepare-se, porque este é o dia em que o SENHOR entregou Sísera em suas mãos. Não é verdade que o SENHOR está indo à sua frente? Então Baraque desceu do monte Tabor, e dez mil homens o seguiram. E o SENHOR derrotou Sísera, todos os seus carros de guerra e todo o seu exército a fio de espada, diante de Baraque; e Sísera saltou do seu carro e fugiu a pé. Mas Baraque perseguiu os carros e os exércitos até Harosete-Hagoim. Todo o exército de Sísera caiu a fio de espada, sem escapar nem sequer um.", "ntlh": "Débora, mulher de Lapidote, era profetisa. Era também juíza dos israelitas naquele tempo. Havia uma palmeira entre Ramá e Betel, na região montanhosa de Efraim. Débora sentava-se debaixo dela, e os israelitas vinham até ali para que ela julgasse as questões que eles traziam. Ela mandou chamar Baraque, filho de Abinoão, que estava na cidade de Quedes, no território da tribo de Naftali, e lhe disse: — O SENHOR, o Deus de Israel, está lhe dando esta ordem: “Escolha dez mil homens das tribos de Naftali e Zebulom e os leve ao monte Tabor. Eu vou trazer Sísera, o comandante do exército de Jabim, até o rio Quisom para lutar contra você. Ele virá com seus carros de ferro e soldados, mas eu farei com que você o vença.” Então Baraque disse a Débora: — Só irei se você for comigo. Se você não for, eu também não irei. Ela respondeu: — Está bem! Eu vou com você. Mas você não ficará com as honras da vitória, pois o SENHOR Deus entregará Sísera nas mãos de uma mulher. E Débora foi com Baraque para Quedes. Baraque convocou as tribos de Zebulom e Naftali para a cidade de Quedes, e dez mil homens o seguiram. E Débora foi com ele. Acontece que Héber, o queneu, havia se separado dos outros queneus, os descendentes de Hobabe, cunhado de Moisés. Ele havia armado as suas barracas perto do carvalho de Zaananim, que não ficava longe de Quedes. Avisaram Sísera que Baraque, filho de Abinoão, havia subido ao monte Tabor. Então ele mandou vir os seus novecentos carros de ferro e todos os seus homens e os fez ir de Harosete-Hagojim até o rio Quisom. Então Débora disse a Baraque: — Vá agora porque é hoje que o SENHOR lhe dará a vitória sobre Sísera. O SENHOR está com você! Então Baraque desceu do monte Tabor com os seus dez mil homens. Quando Baraque apareceu com o seu exército, o SENHOR fez com que houvesse uma grande confusão no meio dos soldados e dos carros de Sísera. Aí Sísera desceu do seu carro e fugiu a pé. Mas Baraque perseguiu os carros e o exército até Harosete-Hagojim. Todo o exército de Sísera foi destruído; ninguém escapou.", "nvi": "Débora, uma profetisa, mulher de Lapidote, liderava Israel naquela época. Ela se sentava debaixo da tamareira de Débora, entre Ramá e Betel, nos montes de Efraim, e os israelitas a procuravam, para que ela decidisse as suas questões. Débora mandou chamar Baraque, filho de Abinoão, de Quedes, em Naftali, e lhe disse: “O SENHOR, o Deus de Israel, ordena a você que reúna dez mil homens de Naftali e Zebulom e vá ao monte Tabor. Ele fará que Sísera, o comandante do exército de Jabim, vá atacá-lo, com seus carros de guerra e tropas, junto ao rio Quisom, e os entregará em suas mãos”. Baraque disse a ela: “Se você for comigo, irei; mas, se não for, não irei”. Respondeu Débora: “Está bem, irei com você. Mas saiba que, por causa do seu modo de agir , a honra não será sua; porque o SENHOR entregará Sísera nas mãos de uma mulher”. Então Débora foi a Quedes com Baraque, onde ele convocou Zebulom e Naftali. Dez mil homens o seguiram, e Débora também foi com ele. Ora, o queneu Héber se havia separado dos outros queneus, descendentes de Hobabe, sogro de Moisés, e tinha armado sua tenda junto ao carvalho de Zaanim, perto de Quedes. Quando disseram a Sísera que Baraque, filho de Abinoão, tinha subido o monte Tabor, Sísera reuniu seus novecentos carros de ferro e todos os seus soldados, de Harosete-Hagoim ao rio Quisom. E Débora disse também a Baraque: “Vá! Este é o dia em que o SENHOR entregou Sísera em suas mãos. O SENHOR está indo à sua frente!” Então Baraque desceu o monte Tabor, seguido por dez mil homens. Diante do avanço de Baraque, o SENHOR derrotou Sísera e todos os seus carros de guerra e o seu exército ao fio da espada, e Sísera desceu do seu carro e fugiu a pé. Baraque perseguiu os carros de guerra e o exército até Harosete-Hagoim. Todo o exército de Sísera caiu ao fio da espada; não sobrou um só homem.", "acf": "E Débora, mulher profetisa, mulher de Lapidote, julgava a Israel naquele tempo. Ela assentava-se debaixo das palmeiras de Débora, entre Ramá e Betel, nas montanhas de Efraim; e os filhos de Israel subiam a ela a juízo. E mandou chamar a Baraque, filho de Abinoão de Quedes de Naftali, e disse-lhe: Porventura o SENHOR Deus de Israel não deu ordem, dizendo: Vai, e atrai gente ao monte Tabor, e toma contigo dez mil homens dos filhos de Naftali e dos filhos de Zebulom? E atrairei a ti para o ribeiro de Quisom, a Sísera, capitão do exército de Jabim, com os seus carros, e com a sua multidão; e o darei na tua mão. Então lhe disse Baraque: Se fores comigo, irei; porém, se não fores comigo, não irei. E disse ela: Certamente irei contigo, porém não será tua a honra da jornada que empreenderes; pois à mão de uma mulher o SENHOR venderá a Sísera. E Débora se levantou, e partiu com Baraque para Quedes. Então Baraque convocou a Zebulom e a Naftali em Quedes, e subiu com dez mil homens após ele; e Débora subiu com ele. E Héber, queneu, se tinha apartado dos queneus, dos filhos de Hobabe, sogro de Moisés; e tinha estendido as suas tendas até ao carvalho de Zaanaim, que está junto a Quedes, E anunciaram a Sísera que Baraque, filho de Abinoão, tinha subido ao monte Tabor. E Sísera convocou todos os seus carros, novecentos carros de ferro, e todo o povo que estava com ele, desde Harosete dos gentios até ao ribeiro de Quisom. Então disse Débora a Baraque: Levanta-te, porque este é o dia em que o SENHOR tem dado a Sísera na tua mão; porventura o SENHOR não saiu adiante de ti? Baraque, pois, desceu do monte Tabor, e dez mil homens após ele. E o SENHOR derrotou a Sísera, e a todos os seus carros, e a todo o seu exército ao fio da espada, diante de Baraque; e Sísera desceu do carro, e fugiu a pé. E Baraque perseguiu os carros, e o exército, até Harosete dos gentios; e todo o exército de Sísera caiu ao fio da espada, até não ficar um só."}}, {"ref": "1Rs 18:21, 38, 39", "versoes": {"naa": "Depois, Elias se aproximou de todo o povo e disse: — Até quando vocês ficarão pulando de um lado para outro? Se o SENHOR é Deus, sigam-no; se é Baal, sigam-no. Porém o povo não disse uma só palavra. Então caiu fogo do SENHOR e consumiu o holocausto, a lenha, as pedras e a terra, e ainda lambeu a água que estava na vala. Quando o povo viu isso, todos se prostraram com o rosto em terra e disseram: — O SENHOR é Deus! Só o SENHOR é Deus!", "ntlh": "Elias chegou perto do povo e disse: — Até quando vocês vão ficar em dúvida sobre o que vão fazer? Se o SENHOR é Deus, adorem o SENHOR; mas, se Baal é Deus, adorem Baal! Porém o povo não respondeu nada. Então o SENHOR mandou fogo. E o fogo queimou o sacrifício, a lenha, as pedras, a terra e ainda secou a água que estava na valeta. Quando viram isso, os israelitas se ajoelharam, encostaram o rosto no chão e gritaram: — O SENHOR é Deus! Só o SENHOR é Deus!", "nvi": "Elias dirigiu-se ao povo e disse: “Até quando vocês vão oscilar para um lado e para o outro? Se o SENHOR é Deus, sigam-no; mas, se Baal é Deus, sigam-no”. O povo, porém, nada respondeu. Então o fogo do SENHOR caiu e queimou completamente o holocausto, a lenha, as pedras e o chão, e também secou totalmente a água na valeta. Quando o povo viu isso, todos caíram prostrados e gritaram: “O SENHOR é Deus! O SENHOR é Deus!”", "acf": "Então Elias se chegou a todo o povo, e disse: Até quando coxeareis entre dois pensamentos? Se o SENHOR é Deus, segui-o, e se Baal, segui-o. Porém o povo nada lhe respondeu. Então caiu fogo do SENHOR, e consumiu o holocausto, e a lenha, e as pedras, e o pó, e ainda lambeu a água que estava no rego. O que vendo todo o povo, caíram sobre os seus rostos, e disseram: Só o SENHOR é Deus! Só o SENHOR é Deus!"}}, {"ref": "Is 59:1-4", "versoes": {"naa": "Eis que a mão do SENHOR não está encolhida, para que não possa salvar; e o seu ouvido não está surdo, para não poder ouvir. Mas as iniquidades de vocês fazem separação entre vocês e o seu Deus; e os pecados que vocês cometem o levam a esconder o seu rosto de vocês, para não ouvir os seus pedidos. Porque as mãos de vocês estão manchadas de sangue, e os seus dedos, de iniquidade; os lábios de vocês falam mentiras, e a sua língua profere maldade. Não há ninguém que clame pela justiça, ninguém que compareça em juízo pela verdade; confiam no que é nulo e andam falando mentiras; concebem o mal e dão à luz a iniquidade.", "ntlh": "Vocês estão pensando que o SENHOR perdeu a força e não pode nos salvar? Ou pensam que ele está surdo e não pode nos ouvir? Pois são os pecados de vocês que os separam do seu Deus, são as suas maldades que fazem com que ele se esconda de vocês e não atenda as suas orações. Vocês têm as mãos manchadas de sangue e os dedos sujos de crimes; vocês só sabem contar mentiras, e os seus lábios estão sempre dizendo coisas que não prestam. Não é para procurar a justiça que vão ao tribunal, e ninguém diz a verdade ao juiz. Todos confiam em mentiras e falsidades; inventam maldades e praticam crimes.", "nvi": "Vejam! O braço do SENHOR não está tão encolhido que não possa salvar, e o seu ouvido tão surdo que não possa ouvir. Mas as suas maldades separaram vocês do seu Deus; os seus pecados esconderam de vocês o rosto dele, e por isso ele não os ouvirá. Pois as suas mãos estão manchadas de sangue, e os seus dedos, de culpa. Os seus lábios falam mentiras, e a sua língua murmura palavras ímpias. Ninguém pleiteia sua causa com justiça, ninguém faz defesa com integridade. Apoiam-se em argumentos vazios e falam mentiras; concebem maldade e geram iniquidade.", "acf": "EIS que a mão do SENHOR não está encolhida, para que não possa salvar; nem agravado o seu ouvido, para não poder ouvir. Mas as vossas iniqüidades fazem separação entre vós e o vosso Deus; e os vossos pecados encobrem o seu rosto de vós, para que não vos ouça. Porque as vossas mãos estão contaminadas de sangue, e os vossos dedos de iniqüidade; os vossos lábios falam falsidade, a vossa língua pronuncia perversidade. Ninguém há que clame pela justiça, nem ninguém que compareça em juízo pela verdade; confiam na vaidade, e falam mentiras; concebem o mal, e dão à luz a iniqüidade."}}, {"ref": "Ne 9:30", "versoes": {"naa": "No entanto, tu os aturaste durante muitos anos e testemunhaste contra eles pelo teu Espírito, por meio dos teus profetas. Porém eles não quiseram ouvir e por isso os entregaste nas mãos dos povos de outras terras.", "ntlh": "Ano após ano tu os avisaste, com paciência. Pelo teu Espírito, por meio dos profetas, falaste contra eles, mas o teu povo ficou surdo. Por isso, deixaste que fossem dominados por outras nações.", "nvi": "E durante muitos anos foste paciente com eles. Por teu Espírito, por meio dos profetas, os advertiste. Contudo, não te deram atenção, de modo que os entregaste nas mãos dos povos vizinhos.", "acf": "Porém estendeste a tua benignidade sobre eles por muitos anos, e testificaste contra eles pelo teu Espírito, pelo ministério dos teus profetas; porém eles não deram ouvidos; por isso os entregaste nas mãos dos povos das terras."}}, {"ref": "Ap 1:1-3", "versoes": {"naa": "Revelação de Jesus Cristo, a qual Deus lhe deu para mostrar aos seus servos as coisas que em breve devem acontecer e que ele, enviando o seu anjo, deu a conhecer ao seu servo João, que atestou a palavra de Deus e o testemunho de Jesus Cristo, quanto a tudo o que viu. Bem-aventurado aquele que lê, e bem-aventurados aqueles que ouvem as palavras da profecia e guardam as coisas nela escritas, pois o tempo está próximo.", "ntlh": "Neste livro estão escritas as coisas que Jesus Cristo revelou. Deus lhe deu esta revelação para mostrar aos seus servos o que precisa acontecer logo. Cristo enviou o seu anjo para que, por meio dele, o seu servo João soubesse dessas coisas. João contou tudo o que viu, e aqui está o que ele contou a respeito da mensagem de Deus e da verdade revelada por Jesus Cristo. Feliz quem lê este livro, e felizes aqueles que ouvem as palavras desta mensagem profética e obedecem ao que está escrito neste livro! Pois está perto o tempo em que todas essas coisas acontecerão.", "nvi": "Revelação de Jesus Cristo, que Deus lhe deu para mostrar aos seus servos o que em breve há de acontecer. Ele enviou o seu anjo para torná-la conhecida ao seu servo João, que dá testemunho de tudo o que viu, isto é, a palavra de Deus e o testemunho de Jesus Cristo. Feliz aquele que lê as palavras desta profecia e felizes aqueles que ouvem e guardam o que nela está escrito, porque o tempo está próximo.", "acf": "REVELAÇÃO de Jesus Cristo, a qual Deus lhe deu, para mostrar aos seus servos as coisas que brevemente devem acontecer; e pelo seu anjo as enviou, e as notificou a João seu servo; O qual testificou da palavra de Deus, e do testemunho de Jesus Cristo, e de tudo o que tem visto. Bem-aventurado aquele que lê, e os que ouvem as palavras desta profecia, e guardam as coisas que nela estão escritas; porque o tempo está próximo."}}],
+    abertura: {
+      versiculo: "Certamente o Senhor Deus não fará coisa alguma, sem primeiro revelar o Seu segredo aos Seus servos, os profetas",
+      periodo: "5 de dezembro a 11 de dezembro de 2026",
+      resumo: "Verso para memorizar:\n\n“Certamente o Senhor Deus não fará coisa alguma, sem primeiro revelar o Seu segredo aos Seus servos, os profetas” (Am 3:7).\n\nLeituras da semana:\n\n2Pe 2:5; Jz 4:4-16; 1Rs 18:21, 38, 39; Is 59:1-4; Ne 9:30; Ap 1:1-3\n\nDesde a queda, os seres humanos tendem a escolher os prazeres do pecado em vez da vida eterna em Jesus. Deus conhece essa triste realidade e, ainda assim, nos ama e continua atuando em favor de nossa salvação. Em momentos decisivos da história, Ele interveio de maneira especial, por meio do ministério profético, para o bem de Seu povo. No entanto, quando Suas iniciativas são repetidamente rejeitadas, Ele anuncia juízo.\n\nPor meio de Seus profetas, o Senhor sempre comunica de antemão o que pretende fazer (Am 3:7). E, quando as pessoas se arrependem, Ele Se mostra pronto a perdoar.\n\nAinda hoje, Deus continua Se comunicando conosco da mesma forma. Por isso, é perfeitamente razoável crer que Ele fale ao Seu povo nos últimos dias da história da Terra, assim como falou ao Seu povo ao longo dos séculos passados.\n\nO estudo desta semana relembrará alguns momentos cruciais da história da salvação em que Deus usou profetas para tornar clara Sua vontade ao Seu povo e ao mundo. Também veremos como o ministério inspirado de Ellen White teve um papel decisivo em fases importantes do desenvolvimento do movimento adventista.",
+      reflexao: "Que Deus nos fale por meio desta lição."
+    },
+    perguntas: [
+      {
+        pergunta: "De que maneiras Noé foi um pregador da justiça?",
+        resposta: "Noé pregou a justiça vivendo em comunhão íntegra com Deus, advertindo a sociedade corrompida sobre o juízo iminente e demonstrando sua fé por meio da construção obediente da arca.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Juízes 4:4-16 e 5:1-5. O que Débora fez por Israel?",
+        resposta: "Débora exerceu o ministério profético e a liderança como juíza, transmitindo as estratégias do Senhor a Baraque, encorajando o povo à batalha e liderando cânticos de louvor pela libertação concedida por Deus.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Juízes 2:16-19. Que padrão você percebe nesses versos?",
+        resposta: "Percebe-se um ciclo contínuo em que o povo apostatava, sofria opressão dos inimigos, recebia livramento misericordioso por meio de um juiz enviado por Deus e, após a morte deste, voltava a praticar pecados ainda piores.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia a proclamação de Elias a Israel e a resposta do povo em 1 Reis 18:21, 38, 39. O que aconteceu?",
+        resposta: "Elias desafiou o povo a abandonar a hesitação e escolher servir ao verdadeiro Deus; após o fogo do céu consumir o sacrifício, o povo prostrou-se em arrependimento proclamando que o Senhor é Deus.",
+        versoes: {}
+      },
+      {
+        pergunta: "Que verdades bíblicas se aplicam a todas as épocas?",
+        resposta: "O pecado separa o ser humano de Deus e bloqueia Suas bênçãos, mas o Senhor, em Sua paciência inesgotável, adverte continuamente a humanidade por meio de Seu Espírito e Seus mensageiros proféticos.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Apocalipse 1:1-3. Para que João foi chamado?",
+        resposta: "João foi chamado para testemunhar, registrar e transmitir à igreja a revelação de Jesus Cristo concernente às coisas que em breve devem acontecer, abençoando aqueles que leem e guardam essas profecias.",
+        versoes: {}
+      },
+    ],
+    dias: [
+      {
+        dia: "Sábado",
+        titulo: "Manifestação profética em momentos decisivos",
+        resumo: "Desde a queda no Éden, a humanidade tem demonstrado inclinação para o pecado e para o afastamento do Criador. Mesmo assim, Deus intervém graciosamente na história por meio de Seus profetas, revelando com antecedência Seus planos e Seus juízos para preservar a vida e promover a salvação.\n\nQuando Suas advertências são acolhidas com arrependimento, o Senhor Se apressa em conceder perdão e restauração. É coerente com o caráter imutável de Deus crer que Ele continuaria Se comunicando com Seu povo nos momentos cruciais dos últimos dias, assim como fez no passado.",
+        perguntas: [
+        ]
+      },
+      {
+        dia: "Domingo",
+        titulo: "Advertência de desastre",
+        resumo: "À medida que a corrupção e a violência se alastravam na Terra antediluviana, Deus chamou Noé para atuar como profeta e mensageiro da justiça. Durante cento e vinte anos, Noé proclamou o juízo vindouro e construiu a arca, oferecendo um meio prático de salvação a todos os que decidissem crer e se arrepender.\n\nO relato do dilúvio ilustra o equilíbrio entre a santidade da justiça divina contra o pecado impenitente e a amplidão de Sua misericórdia para com os fiéis. Após o cataclismo, Deus formalizou uma aliança perpétua com a criação, tendo o arco-íris como penhor visível de Sua fidelidade e promessa redentora.",
+        perguntas: [
+          {
+            pergunta: "De que maneiras Noé foi um pregador da justiça?",
+            resposta: "Noé pregou a justiça vivendo em comunhão íntegra com Deus, advertindo a sociedade corrompida sobre o juízo iminente e demonstrando sua fé por meio da construção obediente da arca.",
+            versoes: {"naa": "Pela fé, Noé, divinamente instruído a respeito de acontecimentos que ainda não se viam e sendo temente a Deus, construiu uma arca para a salvação de sua família. Assim, ele condenou o mundo e se tornou herdeiro da justiça que vem da fé. E ele não poupou o mundo antigo, mas preservou Noé, pregador da justiça, e mais sete pessoas, quando fez vir o dilúvio sobre o mundo de ímpios. São estas as gerações de Noé. Noé era homem justo e íntegro entre os seus contemporâneos; Noé andava com Deus.", "ntlh": "Foi pela fé que Noé ouviu os avisos de Deus sobre as coisas que iam acontecer e que não podiam ser vistas. Noé obedeceu a Deus e construiu uma barca em que ele e a sua família foram salvos. Assim Noé condenou o mundo e recebeu de Deus a aprovação que vem por meio da fé. Deus não deixou escapar o mundo antigo, mas trouxe o dilúvio sobre o mundo dos que não queriam saber de Deus. A única pessoa que ele salvou foi Noé, que anunciou que todos deviam obedecer a Deus. E Deus também salvou mais outras sete pessoas. [9-10] Esta é a história de Noé. Ele foi pai de três filhos: Sem, Cam e Jafé. Noé era um homem direito e sempre obedecia a Deus. Entre os homens do seu tempo, Noé vivia em comunhão com Deus.", "nvi": "Pela fé Noé, quando avisado a respeito de coisas que ainda não se viam, movido por santo temor, construiu uma arca para salvar sua família. Por meio da fé ele condenou o mundo e tornou-se herdeiro da justiça que é segundo a fé. Ele não poupou o mundo antigo quando trouxe o Dilúvio sobre aquele povo ímpio, mas preservou Noé, pregador da justiça, e mais sete pessoas. Esta é a história da família de Noé: Noé era homem justo, íntegro entre o povo da sua época; ele andava com Deus.", "acf": "Pela fé Noé, divinamente avisado das coisas que ainda não se viam, temeu e, para salvação da sua família, preparou a arca, pela qual condenou o mundo, e foi feito herdeiro da justiça que é segundo a fé. E não perdoou ao mundo antigo, mas guardou a Noé, pregoeiro da justiça, com mais sete pessoas, ao trazer o dilúvio sobre o mundo dos ímpios; Estas são as gerações de Noé. Noé era homem justo e perfeito em suas gerações; Noé andava com Deus."}
+          },
+        ]
+      },
+      {
+        dia: "Segunda-feira",
+        titulo: "Uma mãe em Israel",
+        resumo: "Após a morte de Josué, Israel negligenciou a aliança divina e caiu sob pesada opressão de povos estrangeiros. Diante do clamor angustiado do povo arrependido, Deus levantou juízes e profetas para restaurar a fidelidade nacional e livrar os israelitas do cativeiro.\n\nDébora exerceu liderança espiritual e civil exemplar, transmitindo com firmeza os comandos do Senhor a Baraque e fortalecendo a fé do exército. Sua atuação mostrou que a verdadeira vitória não procede do poderio humano, mas da confiança incondicional na providência de Deus, conduzindo toda a nação a glorificar ao Altíssimo.",
+        perguntas: [
+          {
+            pergunta: "Leia Juízes 4:4-16 e 5:1-5. O que Débora fez por Israel?",
+            resposta: "Débora exerceu o ministério profético e a liderança como juíza, transmitindo as estratégias do Senhor a Baraque, encorajando o povo à batalha e liderando cânticos de louvor pela libertação concedida por Deus.",
+            versoes: {"naa": "Débora, profetisa, esposa de Lapidote, julgava Israel naquele tempo. Ela atendia debaixo da palmeira de Débora, entre Ramá e Betel, na região montanhosa de Efraim; e os filhos de Israel vinham até ali para apresentar as suas questões. Débora mandou chamar Baraque, filho de Abinoão, de Quedes de Naftali, e lhe disse: — O SENHOR, Deus de Israel, deu a seguinte ordem: “Vá e reúna os seus homens no monte Tabor, escolhendo dez mil homens dos filhos de Naftali e dos filhos de Zebulom. Eu farei com que Sísera, comandante do exército de Jabim, se dirija até você junto ao ribeiro de Quisom, com os seus carros de guerra e as suas tropas; e eu o entregarei nas suas mãos.” Então Baraque disse a Débora: — Se você for comigo, irei; mas, se você não for comigo, não irei. Ela respondeu: — Certamente irei com você, mas a honra da investida que você está empreendendo não será sua, porque o SENHOR entregará Sísera nas mãos de uma mulher. E Débora foi com Baraque até Quedes. Então Baraque convocou as tribos de Zebulom e Naftali em Quedes. Dez mil homens o seguiram, e Débora também foi com ele. Ora, Héber, o queneu, tinha se afastado dos queneus, dos filhos de Hobabe, sogro de Moisés, e havia armado as suas tendas até o carvalho de Zaananim, que fica perto de Quedes. Anunciaram a Sísera que Baraque, filho de Abinoão, tinha subido ao monte Tabor. Sísera convocou todos os seus carros de guerra, novecentos carros de ferro, e todo o povo que estava com ele, de Harosete-Hagoim para o ribeiro de Quisom. Então Débora disse a Baraque: — Prepare-se, porque este é o dia em que o SENHOR entregou Sísera em suas mãos. Não é verdade que o SENHOR está indo à sua frente? Então Baraque desceu do monte Tabor, e dez mil homens o seguiram. E o SENHOR derrotou Sísera, todos os seus carros de guerra e todo o seu exército a fio de espada, diante de Baraque; e Sísera saltou do seu carro e fugiu a pé. Mas Baraque perseguiu os carros e os exércitos até Harosete-Hagoim. Todo o exército de Sísera caiu a fio de espada, sem escapar nem sequer um. Naquele dia Débora e Baraque, filho de Abinoão, cantaram assim: Porque os chefes se puseram à frente de Israel, e o povo se ofereceu voluntariamente, bendigam o SENHOR! Escutem, ó reis! Ouçam, ó príncipes! Eu, eu mesma cantarei ao SENHOR; salmodiarei ao SENHOR, Deus de Israel. Quando tu, ó SENHOR, saíste de Seir, marchando desde o campo de Edom, a terra estremeceu; os céus gotejaram, sim, até as nuvens gotejaram água. Os montes tremeram diante do SENHOR, e até o Sinai, diante do SENHOR, Deus de Israel.", "ntlh": "Débora, mulher de Lapidote, era profetisa. Era também juíza dos israelitas naquele tempo. Havia uma palmeira entre Ramá e Betel, na região montanhosa de Efraim. Débora sentava-se debaixo dela, e os israelitas vinham até ali para que ela julgasse as questões que eles traziam. Ela mandou chamar Baraque, filho de Abinoão, que estava na cidade de Quedes, no território da tribo de Naftali, e lhe disse: — O SENHOR, o Deus de Israel, está lhe dando esta ordem: “Escolha dez mil homens das tribos de Naftali e Zebulom e os leve ao monte Tabor. Eu vou trazer Sísera, o comandante do exército de Jabim, até o rio Quisom para lutar contra você. Ele virá com seus carros de ferro e soldados, mas eu farei com que você o vença.” Então Baraque disse a Débora: — Só irei se você for comigo. Se você não for, eu também não irei. Ela respondeu: — Está bem! Eu vou com você. Mas você não ficará com as honras da vitória, pois o SENHOR Deus entregará Sísera nas mãos de uma mulher. E Débora foi com Baraque para Quedes. Baraque convocou as tribos de Zebulom e Naftali para a cidade de Quedes, e dez mil homens o seguiram. E Débora foi com ele. Acontece que Héber, o queneu, havia se separado dos outros queneus, os descendentes de Hobabe, cunhado de Moisés. Ele havia armado as suas barracas perto do carvalho de Zaananim, que não ficava longe de Quedes. Avisaram Sísera que Baraque, filho de Abinoão, havia subido ao monte Tabor. Então ele mandou vir os seus novecentos carros de ferro e todos os seus homens e os fez ir de Harosete-Hagojim até o rio Quisom. Então Débora disse a Baraque: — Vá agora porque é hoje que o SENHOR lhe dará a vitória sobre Sísera. O SENHOR está com você! Então Baraque desceu do monte Tabor com os seus dez mil homens. Quando Baraque apareceu com o seu exército, o SENHOR fez com que houvesse uma grande confusão no meio dos soldados e dos carros de Sísera. Aí Sísera desceu do seu carro e fugiu a pé. Mas Baraque perseguiu os carros e o exército até Harosete-Hagojim. Todo o exército de Sísera foi destruído; ninguém escapou. Naquele dia Débora e Baraque, filho de Abinoão, cantaram assim: Louvem a Deus, o SENHOR! Os israelitas resolveram lutar, e o povo se apresentou alegremente! Ouçam, reis! Prestem atenção, governadores! Eu tocarei música e cantarei ao SENHOR, o Deus de Israel! Ó SENHOR Deus, quando saíste das montanhas de Seir, quando vieste da região de Edom, a terra tremeu, e as chuvas caíram do céu. Sim, caiu muita água das nuvens. As montanhas tremeram diante do SENHOR, o Deus do monte Sinai, diante do SENHOR, o Deus de Israel.", "nvi": "Débora, uma profetisa, mulher de Lapidote, liderava Israel naquela época. Ela se sentava debaixo da tamareira de Débora, entre Ramá e Betel, nos montes de Efraim, e os israelitas a procuravam, para que ela decidisse as suas questões. Débora mandou chamar Baraque, filho de Abinoão, de Quedes, em Naftali, e lhe disse: “O SENHOR, o Deus de Israel, ordena a você que reúna dez mil homens de Naftali e Zebulom e vá ao monte Tabor. Ele fará que Sísera, o comandante do exército de Jabim, vá atacá-lo, com seus carros de guerra e tropas, junto ao rio Quisom, e os entregará em suas mãos”. Baraque disse a ela: “Se você for comigo, irei; mas, se não for, não irei”. Respondeu Débora: “Está bem, irei com você. Mas saiba que, por causa do seu modo de agir , a honra não será sua; porque o SENHOR entregará Sísera nas mãos de uma mulher”. Então Débora foi a Quedes com Baraque, onde ele convocou Zebulom e Naftali. Dez mil homens o seguiram, e Débora também foi com ele. Ora, o queneu Héber se havia separado dos outros queneus, descendentes de Hobabe, sogro de Moisés, e tinha armado sua tenda junto ao carvalho de Zaanim, perto de Quedes. Quando disseram a Sísera que Baraque, filho de Abinoão, tinha subido o monte Tabor, Sísera reuniu seus novecentos carros de ferro e todos os seus soldados, de Harosete-Hagoim ao rio Quisom. E Débora disse também a Baraque: “Vá! Este é o dia em que o SENHOR entregou Sísera em suas mãos. O SENHOR está indo à sua frente!” Então Baraque desceu o monte Tabor, seguido por dez mil homens. Diante do avanço de Baraque, o SENHOR derrotou Sísera e todos os seus carros de guerra e o seu exército ao fio da espada, e Sísera desceu do seu carro e fugiu a pé. Baraque perseguiu os carros de guerra e o exército até Harosete-Hagoim. Todo o exército de Sísera caiu ao fio da espada; não sobrou um só homem. Naquele dia, Débora e Baraque, filho de Abinoão, entoaram este cântico: “Consagrem-se para a guerra os chefes de Israel. Voluntariamente o povo se apresenta. Louvem o SENHOR! “Ouçam, ó reis! Governantes, escutem! Cantarei ao SENHOR, cantarei; comporei músicas ao SENHOR, o Deus de Israel. “Ó SENHOR, quando saíste de Seir, quando marchaste desde os campos de Edom, a terra estremeceu, os céus gotejaram, as nuvens despejaram água! Os montes tremeram perante o SENHOR, o Deus do Sinai, perante o SENHOR, o Deus de Israel.", "acf": "E Débora, mulher profetisa, mulher de Lapidote, julgava a Israel naquele tempo. Ela assentava-se debaixo das palmeiras de Débora, entre Ramá e Betel, nas montanhas de Efraim; e os filhos de Israel subiam a ela a juízo. E mandou chamar a Baraque, filho de Abinoão de Quedes de Naftali, e disse-lhe: Porventura o SENHOR Deus de Israel não deu ordem, dizendo: Vai, e atrai gente ao monte Tabor, e toma contigo dez mil homens dos filhos de Naftali e dos filhos de Zebulom? E atrairei a ti para o ribeiro de Quisom, a Sísera, capitão do exército de Jabim, com os seus carros, e com a sua multidão; e o darei na tua mão. Então lhe disse Baraque: Se fores comigo, irei; porém, se não fores comigo, não irei. E disse ela: Certamente irei contigo, porém não será tua a honra da jornada que empreenderes; pois à mão de uma mulher o SENHOR venderá a Sísera. E Débora se levantou, e partiu com Baraque para Quedes. Então Baraque convocou a Zebulom e a Naftali em Quedes, e subiu com dez mil homens após ele; e Débora subiu com ele. E Héber, queneu, se tinha apartado dos queneus, dos filhos de Hobabe, sogro de Moisés; e tinha estendido as suas tendas até ao carvalho de Zaanaim, que está junto a Quedes, E anunciaram a Sísera que Baraque, filho de Abinoão, tinha subido ao monte Tabor. E Sísera convocou todos os seus carros, novecentos carros de ferro, e todo o povo que estava com ele, desde Harosete dos gentios até ao ribeiro de Quisom. Então disse Débora a Baraque: Levanta-te, porque este é o dia em que o SENHOR tem dado a Sísera na tua mão; porventura o SENHOR não saiu adiante de ti? Baraque, pois, desceu do monte Tabor, e dez mil homens após ele. E o SENHOR derrotou a Sísera, e a todos os seus carros, e a todo o seu exército ao fio da espada, diante de Baraque; e Sísera desceu do carro, e fugiu a pé. E Baraque perseguiu os carros, e o exército, até Harosete dos gentios; e todo o exército de Sísera caiu ao fio da espada, até não ficar um só. E CANTOU Débora e Baraque, filho de Abinoão, naquele mesmo dia, dizendo: Louvai ao SENHOR pela vingança de Israel, quando o povo se ofereceu voluntariamente. Ouvi, reis; dai ouvidos, príncipes; eu, eu cantarei ao SENHOR; salmodiarei ao SENHOR Deus de Israel. Ó SENHOR, saindo tu de Seir, caminhando tu desde o campo de Edom, a terra estremeceu; até os céus gotejaram; até as nuvens gotejaram águas. Os montes se derreteram diante do SENHOR, e até Sinai diante do SENHOR Deus de Israel."}
+          },
+        ]
+      },
+      {
+        dia: "Terça-feira",
+        titulo: "Chamado ao arrependimento",
+        resumo: "A transição de Israel para a monarquia intensificou a necessidade do ministério profético para aconselhar e repreender reis e governantes. Nos dias sombrios do rei Acabe, a idolatria a Baal alcançou proporções extremas, levando Deus a enviar o profeta Elias com uma mensagem urgente de juízo e seca prolongada.\n\nNo Monte Carmelo, o Senhor respondeu à oração de Elias com fogo do céu, expondo a falsidade dos ídolos pagãos e chamando o povo a uma decisão firme de arrependimento. Essa história adverte contra a conformidade com as práticas mundanas e lembra que a fidelidade exclusiva a Deus é o único caminho para a verdadeira restauração.",
+        perguntas: [
+          {
+            pergunta: "Leia Juízes 2:16-19. Que padrão você percebe nesses versos?",
+            resposta: "Percebe-se um ciclo contínuo em que o povo apostatava, sofria opressão dos inimigos, recebia livramento misericordioso por meio de um juiz enviado por Deus e, após a morte deste, voltava a praticar pecados ainda piores.",
+            versoes: {"naa": "Então o SENHOR suscitou juízes, que os livraram das mãos dos que os atacavam e roubavam. Mas eles não obedeceram aos seus juízes; pelo contrário, se prostituíram com outros deuses e os adoraram. Depressa se desviaram do caminho por onde andaram seus pais na obediência aos mandamentos do SENHOR; e não fizeram como eles. Quando o SENHOR lhes suscitava juízes, o SENHOR estava com o juiz e os livrava das mãos dos seus inimigos, todos os dias daquele juiz; porque o SENHOR se compadecia deles ante os seus gemidos, por causa dos que os afligiam e oprimiam. Mas, quando o juiz morria, eles voltavam a viver como antes e se tornavam piores do que os seus pais, seguindo outros deuses, servindo-os e adorando-os. Não abandonavam nenhuma das suas práticas, nem a sua obstinação.", "ntlh": "Então o SENHOR Deus deu ao povo de Israel líderes fortes, chamados juízes, que os salvaram dos que os atacavam e roubavam. Mas eles não deram atenção a esses líderes. Continuaram a desprezar a Deus e a adorar outros deuses. Os pais deles haviam obedecido aos mandamentos do SENHOR, mas eles não obedeceram. O SENHOR lhes dava um líder e o ajudava. Enquanto esse líder vivia, o SENHOR salvava o povo dos seus inimigos. Ele tinha pena dos israelitas porque eles sofriam na escravidão. Mas, quando o líder morria, eles voltavam a viver como antes e se tornavam ainda piores do que os seus pais. Iam atrás de outros deuses, e os serviam, e adoravam. Teimavam em continuar nos seus maus caminhos.", "nvi": "Então o SENHOR levantou juízes , que os libertaram das mãos daqueles que os atacavam. Mesmo assim eles não quiseram ouvir os juízes, antes se prostituíram com outros deuses e os adoraram. Ao contrário dos seus antepassados, logo se desviaram do caminho pelo qual os seus antepassados tinham andado, o caminho da obediência aos mandamentos do SENHOR. Sempre que o SENHOR lhes levantava um juiz, ele estava com o juiz e os salvava das mãos de seus inimigos enquanto o juiz vivia; pois o SENHOR tinha misericórdia por causa dos gemidos deles diante daqueles que os oprimiam e os afligiam. Mas, quando o juiz morria, o povo voltava a caminhos ainda piores do que os caminhos dos seus antepassados, seguindo outros deuses, prestando-lhes culto e adorando-os. Recusavam-se a abandonar suas práticas e seu caminho obstinado.", "acf": "E levantou o SENHOR juízes, que os livraram da mão dos que os despojaram. Porém tampouco ouviram aos juízes, antes prostituíram-se após outros deuses, e adoraram a eles; depressa se desviaram do caminho, por onde andaram seus pais, obedecendo os mandamentos do SENHOR; mas eles assim não fizeram. E, quando o SENHOR lhes levantava juízes, o SENHOR era com o juiz, e os livrava da mão dos seus inimigos, todos os dias daquele juiz; porquanto o SENHOR se compadecia deles pelo seu gemido, por causa dos que os oprimiam e afligiam. Porém sucedia que, falecendo o juiz, reincidiam e se corrompiam mais do que seus pais, andando após outros deuses, servindo-os, e adorando-os; nada deixavam das suas obras, nem do seu obstinado caminho."}
+          },
+          {
+            pergunta: "Leia a proclamação de Elias a Israel e a resposta do povo em 1 Reis 18:21, 38, 39. O que aconteceu?",
+            resposta: "Elias desafiou o povo a abandonar a hesitação e escolher servir ao verdadeiro Deus; após o fogo do céu consumir o sacrifício, o povo prostrou-se em arrependimento proclamando que o Senhor é Deus.",
+            versoes: {"naa": "Depois, Elias se aproximou de todo o povo e disse: — Até quando vocês ficarão pulando de um lado para outro? Se o SENHOR é Deus, sigam-no; se é Baal, sigam-no. Porém o povo não disse uma só palavra. Então caiu fogo do SENHOR e consumiu o holocausto, a lenha, as pedras e a terra, e ainda lambeu a água que estava na vala. Quando o povo viu isso, todos se prostraram com o rosto em terra e disseram: — O SENHOR é Deus! Só o SENHOR é Deus!", "ntlh": "Elias chegou perto do povo e disse: — Até quando vocês vão ficar em dúvida sobre o que vão fazer? Se o SENHOR é Deus, adorem o SENHOR; mas, se Baal é Deus, adorem Baal! Porém o povo não respondeu nada. Então o SENHOR mandou fogo. E o fogo queimou o sacrifício, a lenha, as pedras, a terra e ainda secou a água que estava na valeta. Quando viram isso, os israelitas se ajoelharam, encostaram o rosto no chão e gritaram: — O SENHOR é Deus! Só o SENHOR é Deus!", "nvi": "Elias dirigiu-se ao povo e disse: “Até quando vocês vão oscilar para um lado e para o outro? Se o SENHOR é Deus, sigam-no; mas, se Baal é Deus, sigam-no”. O povo, porém, nada respondeu. Então o fogo do SENHOR caiu e queimou completamente o holocausto, a lenha, as pedras e o chão, e também secou totalmente a água na valeta. Quando o povo viu isso, todos caíram prostrados e gritaram: “O SENHOR é Deus! O SENHOR é Deus!”", "acf": "Então Elias se chegou a todo o povo, e disse: Até quando coxeareis entre dois pensamentos? Se o SENHOR é Deus, segui-o, e se Baal, segui-o. Porém o povo nada lhe respondeu. Então caiu fogo do SENHOR, e consumiu o holocausto, e a lenha, e as pedras, e o pó, e ainda lambeu a água que estava no rego. O que vendo todo o povo, caíram sobre os seus rostos, e disseram: Só o SENHOR é Deus! Só o SENHOR é Deus!"}
+          },
+        ]
+      },
+      {
+        dia: "Quarta-feira",
+        titulo: "Esperança no exílio",
+        resumo: "A persistente rebelião, injustiça social e apostasia moral de Israel e Judá resultaram no exílio de ambas as nações. Deus exerceu profunda paciência ao longo de séculos, enviando mensageiro após mensageiro na tentativa amorosa de deter a apostasia antes que a ruína se consumasse.\n\nMesmo sob a dura disciplina do cativeiro assírio e babilônico, o Senhor jamais desamparou Seu povo. Ele suscitou profetas fiéis no próprio exílio, como Daniel e Ezequiel, trazendo consolo, renovação de esperança e a certeza irrevogável de que o Redentor viria para restaurar os corações arrependidos.",
+        perguntas: [
+          {
+            pergunta: "Que verdades bíblicas se aplicam a todas as épocas?",
+            resposta: "O pecado separa o ser humano de Deus e bloqueia Suas bênçãos, mas o Senhor, em Sua paciência inesgotável, adverte continuamente a humanidade por meio de Seu Espírito e Seus mensageiros proféticos.",
+            versoes: {"naa": "Eis que a mão do SENHOR não está encolhida, para que não possa salvar; e o seu ouvido não está surdo, para não poder ouvir. Mas as iniquidades de vocês fazem separação entre vocês e o seu Deus; e os pecados que vocês cometem o levam a esconder o seu rosto de vocês, para não ouvir os seus pedidos. Porque as mãos de vocês estão manchadas de sangue, e os seus dedos, de iniquidade; os lábios de vocês falam mentiras, e a sua língua profere maldade. Não há ninguém que clame pela justiça, ninguém que compareça em juízo pela verdade; confiam no que é nulo e andam falando mentiras; concebem o mal e dão à luz a iniquidade. No entanto, tu os aturaste durante muitos anos e testemunhaste contra eles pelo teu Espírito, por meio dos teus profetas. Porém eles não quiseram ouvir e por isso os entregaste nas mãos dos povos de outras terras.", "ntlh": "Vocês estão pensando que o SENHOR perdeu a força e não pode nos salvar? Ou pensam que ele está surdo e não pode nos ouvir? Pois são os pecados de vocês que os separam do seu Deus, são as suas maldades que fazem com que ele se esconda de vocês e não atenda as suas orações. Vocês têm as mãos manchadas de sangue e os dedos sujos de crimes; vocês só sabem contar mentiras, e os seus lábios estão sempre dizendo coisas que não prestam. Não é para procurar a justiça que vão ao tribunal, e ninguém diz a verdade ao juiz. Todos confiam em mentiras e falsidades; inventam maldades e praticam crimes. Ano após ano tu os avisaste, com paciência. Pelo teu Espírito, por meio dos profetas, falaste contra eles, mas o teu povo ficou surdo. Por isso, deixaste que fossem dominados por outras nações.", "nvi": "Vejam! O braço do SENHOR não está tão encolhido que não possa salvar, e o seu ouvido tão surdo que não possa ouvir. Mas as suas maldades separaram vocês do seu Deus; os seus pecados esconderam de vocês o rosto dele, e por isso ele não os ouvirá. Pois as suas mãos estão manchadas de sangue, e os seus dedos, de culpa. Os seus lábios falam mentiras, e a sua língua murmura palavras ímpias. Ninguém pleiteia sua causa com justiça, ninguém faz defesa com integridade. Apoiam-se em argumentos vazios e falam mentiras; concebem maldade e geram iniquidade. E durante muitos anos foste paciente com eles. Por teu Espírito, por meio dos profetas, os advertiste. Contudo, não te deram atenção, de modo que os entregaste nas mãos dos povos vizinhos.", "acf": "EIS que a mão do SENHOR não está encolhida, para que não possa salvar; nem agravado o seu ouvido, para não poder ouvir. Mas as vossas iniqüidades fazem separação entre vós e o vosso Deus; e os vossos pecados encobrem o seu rosto de vós, para que não vos ouça. Porque as vossas mãos estão contaminadas de sangue, e os vossos dedos de iniqüidade; os vossos lábios falam falsidade, a vossa língua pronuncia perversidade. Ninguém há que clame pela justiça, nem ninguém que compareça em juízo pela verdade; confiam na vaidade, e falam mentiras; concebem o mal, e dão à luz a iniqüidade. Porém estendeste a tua benignidade sobre eles por muitos anos, e testificaste contra eles pelo teu Espírito, pelo ministério dos teus profetas; porém eles não deram ouvidos; por isso os entregaste nas mãos dos povos das terras."}
+          },
+        ]
+      },
+      {
+        dia: "Quinta-feira",
+        titulo: "Um profeta para o tempo de espera",
+        resumo: "Enfrentando severa perseguição e a incerteza do tempo da volta de Jesus, a igreja cristã primitiva carecia de encorajamento para permanecer firme. O apóstolo João, banido na ilha de Patmos, foi chamado para receber visões abrangentes que descortinavam o grande conflito e o triunfo final de Cristo.\n\nO livro do Apocalipse apresenta profecias decisivas sobre o juízo, a derrocada dos poderes opressores e a recriação da Terra, garantindo aos fiéis a vitória prometida. Os cristãos de hoje são chamados a perseverar no testemunho de Jesus, proclamando a verdade com a mesma fidelidade demonstrada pelos profetas do passado.",
+        perguntas: [
+          {
+            pergunta: "Leia Apocalipse 1:1-3. Para que João foi chamado?",
+            resposta: "João foi chamado para testemunhar, registrar e transmitir à igreja a revelação de Jesus Cristo concernente às coisas que em breve devem acontecer, abençoando aqueles que leem e guardam essas profecias.",
+            versoes: {"naa": "Revelação de Jesus Cristo, a qual Deus lhe deu para mostrar aos seus servos as coisas que em breve devem acontecer e que ele, enviando o seu anjo, deu a conhecer ao seu servo João, que atestou a palavra de Deus e o testemunho de Jesus Cristo, quanto a tudo o que viu. Bem-aventurado aquele que lê, e bem-aventurados aqueles que ouvem as palavras da profecia e guardam as coisas nela escritas, pois o tempo está próximo.", "ntlh": "Neste livro estão escritas as coisas que Jesus Cristo revelou. Deus lhe deu esta revelação para mostrar aos seus servos o que precisa acontecer logo. Cristo enviou o seu anjo para que, por meio dele, o seu servo João soubesse dessas coisas. João contou tudo o que viu, e aqui está o que ele contou a respeito da mensagem de Deus e da verdade revelada por Jesus Cristo. Feliz quem lê este livro, e felizes aqueles que ouvem as palavras desta mensagem profética e obedecem ao que está escrito neste livro! Pois está perto o tempo em que todas essas coisas acontecerão.", "nvi": "Revelação de Jesus Cristo, que Deus lhe deu para mostrar aos seus servos o que em breve há de acontecer. Ele enviou o seu anjo para torná-la conhecida ao seu servo João, que dá testemunho de tudo o que viu, isto é, a palavra de Deus e o testemunho de Jesus Cristo. Feliz aquele que lê as palavras desta profecia e felizes aqueles que ouvem e guardam o que nela está escrito, porque o tempo está próximo.", "acf": "REVELAÇÃO de Jesus Cristo, a qual Deus lhe deu, para mostrar aos seus servos as coisas que brevemente devem acontecer; e pelo seu anjo as enviou, e as notificou a João seu servo; O qual testificou da palavra de Deus, e do testemunho de Jesus Cristo, e de tudo o que tem visto. Bem-aventurado aquele que lê, e os que ouvem as palavras desta profecia, e guardam as coisas que nela estão escritas; porque o tempo está próximo."}
+          },
+        ]
+      },
+      {
+        dia: "Sexta-feira",
+        titulo: "A voz profética",
+        resumo: "Seguindo o princípio bíblico de conceder orientação profética em crises cruciais, Deus chamou Ellen G. White logo após a dor do desapontamento de 1844. Suas primeiras visões confortaram o pequeno grupo de crentes e lançaram as bases espirituais para o surgimento do movimento adventista.\n\nO ministério inspirado de Ellen White exerceu papel determinante na organização eclesiástica da igreja em 1863, no avanço das publicações, na reforma de saúde e na consolidação do sistema educacional. Ela também foi instrumento fundamental para restabelecer a centralidade da justificação pela fé em Cristo, assegurando o cumprimento eficaz da missão profética remanescente.",
+        perguntas: [
+        ]
+      },
+    ],
+    estudoProfessor: {
+      "titulo": "Manifestação profética em momentos decisivos",
+      "subtitulo": "",
+      "versoChave": "Certamente o Senhor Deus não fará coisa alguma sem primeiro revelar o seu segredo aos seus servos os profetas (Amós 3:7)",
+      "objetivo": "Compreender como Deus levanta profetas em momentos de crise histórica para advertir, orientar e trazer esperança ao Seu povo.",
+      "slides": [
+        {
+          "numero": 1,
+          "rotulo": "Capa: Manifestação Profética em Momentos Decisivos",
+          "titulo": "Introdução à Revelação Divina na História — Amós 3:7",
+          "subtitulo": "",
+          "topicos": [
+            "Verso-Chave: Certamente o Senhor Deus não fará coisa alguma sem primeiro revelar o seu segredo aos seus servos os profetas (Amós 3:7)",
+            "Objetivo da Aula: Compreender como Deus levanta profetas em momentos de crise histórica para advertir, orientar e trazer esperança ao Seu povo.",
+            "Deus revela antecipadamente Seus planos de salvação e juízo por meio de Seus profetas para preparar a humanidade com profundo amor.",
+            "A manifestação profética atua como um farol de orientação espiritual que guia a igreja em épocas de crise moral e apostasia generalizada.",
+            "O chamado profético não busca produzir pavor no coração humano, mas desperta a consciência para a necessidade urgente de conversão.",
+            "Estudar as intervenções divinas no passado fortalece a nossa confiança nas promessas para os eventos finais da história da salvação."
+          ],
+          "nota": "Apresente o tema enfatizando que a profecia é uma expressão da graça de Deus para salvar o ser humano."
+        },
+        {
+          "numero": 2,
+          "rotulo": "Aprofundamento Introdutório: O Propósito das Advertências",
+          "titulo": "O Princípio da Misericórdia Antes do Juízo — Gênesis 6:13",
+          "subtitulo": "",
+          "topicos": [
+            "As advertências divinas enviadas ao povo jamais constituem ameaças vazias, mas oportunidades preciosas para buscar o arrependimento.",
+            "Ignorar a mensagem profética não impede a chegada da tempestade, mas deixa a vida vulnerável diante dos perigos iminentes do mal.",
+            "Deus revela o perigo futuro enquanto ainda subsiste o tempo de salvação, demonstrando Sua paciência incondicional para com o pecador.",
+            "A voz profética chama o povo a abandonar a indiferença espiritual e a retornar à aliança sagrada estabelecida com o Criador dos céus."
+          ],
+          "nota": "Explique aos alunos que o aviso prévio de Deus reflete Seu amor e desejo supremo de redimir e proteger."
+        },
+        {
+          "numero": 3,
+          "rotulo": "Noé e a Advertência do Dilúvio",
+          "titulo": "Pregação de Justiça em Tempos de Corrupção — 2 Pedro 2:5",
+          "subtitulo": "",
+          "topicos": [
+            "Diante da degradação moral da sociedade antediluviana, Deus levantou Noé como um pregoeiro fiel da justiça para anunciar o juízo.",
+            "A construção da arca serviu como um sermão visível e contínuo que demonstrava a fé prática e a certeza na palavra revelada por Deus.",
+            "Durante cento e vinte anos a graça divina foi oferecida a toda aquela geração corrompida, mas a grande maioria rejeitou o apelo.",
+            "A história do dilúvio une juízo e misericórdia, comprovando que o Criador leva o pecado a sério e providencia um caminho de salvação."
+          ],
+          "nota": "Destaque como a mensagem de Noé era uma oferta de salvação acessível a todos os contemporâneos."
+        },
+        {
+          "numero": 4,
+          "rotulo": "A Fé Prática e a Obediência de Noé",
+          "titulo": "A Construção da Arca pela Fé Reverente — Hebreus 11:7",
+          "subtitulo": "",
+          "topicos": [
+            "Movido por santo temor, Noé executou minuciosamente todas as ordens divinas, preparando a arca para a preservação de sua família.",
+            "A fidelidade de Noé em meio ao escárnio demonstra que a fé verdadeira não se limita ao discurso, mas se traduz em ações obedientes.",
+            "Embora apenas oito pessoas tenham entrado na embarcação, o testemunho profético de Noé garantiu a continuidade da raça humana.",
+            "O exemplo antediluviano antecipa o tempo do fim, em que a igreja deve anunciar o juízo final e convidar o mundo ao refúgio seguro."
+          ],
+          "nota": "Ressalte a importância da obediência estrita às instruções de Deus como demonstração de fé autêntica."
+        },
+        {
+          "numero": 5,
+          "rotulo": "Débora e a Liderança em Tempos de Opressão",
+          "titulo": "Uma Profetisa e Juíza Levanta-se em Israel — Juízes 4:4",
+          "subtitulo": "",
+          "topicos": [
+            "No conturbado período dos juízes, marcado pela apostasia e opressão cananeia, Deus escolheu Débora para liderar e julgar o povo.",
+            "A liderança de Débora caracterizou-se pelo encorajamento espiritual, transmitindo a mensagem divina com coragem e convicção firme.",
+            "Ao chamar Baraque para o combate, a profetisa fortaleceu a confiança da nação na promessa de que o Senhor pelejaria por Israel.",
+            "A atuação de Débora comprova que Deus capacita Seus mensageiros para trazer direção estratégica e renovar a esperança nas crises."
+          ],
+          "nota": "Sublinhe como a autoridade profética de Débora despertou a coragem e a unidade do povo de Deus."
+        },
+        {
+          "numero": 6,
+          "rotulo": "A Vitória Espiritual e o Cântico de Débora",
+          "titulo": "A Glória do Livramento Pertence ao Senhor — Juízes 4:14",
+          "subtitulo": "",
+          "topicos": [
+            "Ao declarar que o Senhor ia à frente de Baraque, Débora inspirou o exército a marchar com fé contra os novecentos carros de ferro.",
+            "A vitória militar sobre as forças opressoras de Sísera foi reconhecida como um ato soberano do poder e da intervenção de Deus.",
+            "Proclamando-se mãe em Israel, Débora demonstrou cuidado maternal e zelo pela proteção espiritual e física de sua comunidade.",
+            "O cântico de vitória de Débora atribui toda a honra e o louvor ao Senhor, ensinando a igreja a reconhecer a libertação divina."
+          ],
+          "nota": "Mostre aos participantes a diferença entre a liderança que busca prestígio e a liderança que exalta a Deus."
+        },
+        {
+          "numero": 7,
+          "rotulo": "O Ciclo Repetitivo da Apostasia nos Juízes",
+          "titulo": "A Infidelidade Humana e a Compaixão Divina — Juízes 2:16",
+          "subtitulo": "",
+          "topicos": [
+            "A história dos juízes revela um padrão doloroso: o povo abandonava a Deus, sofria opressão inimiga e clamava por libertação.",
+            "Deus em Sua infinita misericórdia suscitava libertadores para socorrer Israel, mas após a morte do juiz a nação reincidia no erro.",
+            "O problema central das crises de Israel não era político ou militar, mas uma decadência espiritual provocada pela idolatria.",
+            "Os profetas atuavam para diagnosticar a causa do pecado, conclamando o povo a romper o ciclo da infidelidade de forma duradoura."
+          ],
+          "nota": "Analise com a classe as etapas do ciclo de juízes e a necessidade de uma transformação interior genuína."
+        },
+        {
+          "numero": 8,
+          "rotulo": "Elias e o Confronto com a Idolatria",
+          "titulo": "O Desafio à Consciência e Lealdade Dividida — 1 Reis 18:21",
+          "subtitulo": "",
+          "topicos": [
+            "Durante o reinado de Acabe e Jezabel, a adoração ao falso deus Baal foi promovida, gerando uma crise espiritual sem precedentes.",
+            "Elias confrontou a indecisão do povo no Monte Carmelo, questionando até quando oscilariam entre duas opiniões antagônicas.",
+            "A seca prolongada anunciada por Elias demonstrou que Baal era impotente e que somente o Senhor governa as forças da natureza.",
+            "A voz profética de Elias convocou a nação a uma escolha radical, revelando que Deus não aceita uma adoração dividida ou morna."
+          ],
+          "nota": "Discuta os perigos da neutralidade espiritual em momentos em que a verdade de Deus é desafiada."
+        },
+        {
+          "numero": 9,
+          "rotulo": "O Fogo do Céu e o Arrependimento Nacional",
+          "titulo": "A Manifestação do Poder do Deus Verdadeiro — 1 Reis 18:39",
+          "subtitulo": "",
+          "topicos": [
+            "Após a oração fervorosa do profeta Elias, o fogo divino desceu dos céus e consumiu completamente o sacrifício e a água do altar.",
+            "Diante desse milagre inquestionável, o povo prostrou-se em terra e confessou com júbilo que somente o Senhor é o Deus verdadeiro.",
+            "A manifestação no Monte Carmelo não visava exaltar a pessoa de Elias, mas conduzir a nação ao sincero arrependimento e fé.",
+            "O exemplo de Elias inspira a igreja a restaurar a verdadeira adoração e a proclamar a mensagem de Deus sem temer oposições."
+          ],
+          "nota": "Enfatize que a intervenção profética busca restaurar o relacionamento correto entre Deus e Seu povo."
+        },
+        {
+          "numero": 10,
+          "rotulo": "Profetas no Exílio e a Iniquidade do Povo",
+          "titulo": "As Iniquidades Separavam a Nação de Deus — Isaías 59:2",
+          "subtitulo": "",
+          "topicos": [
+            "O profeta Isaías explicou que a mão de Deus não estava encolhida para salvar, mas os pecados do povo criavam profunda separação.",
+            "A exploração dos pobres, a violência e a religiosidade superficial provocaram a ruína nacional e a perda da proteção divina.",
+            "Mesmo diante das advertências persistentes de múltiplos profetas, o povo recusou-se a ouvir e acabou colhendo o cativeiro.",
+            "A mensagem profética expõe a crise espiritual com transparência, ao mesmo tempo em que oferece o caminho da restauração."
+          ],
+          "nota": "Esclareça que o cativeiro não foi ausência de aviso, mas fruto da rejeição obstinada da Palavra."
+        },
+        {
+          "numero": 11,
+          "rotulo": "A Paciência Divina e a Esperança na Restauração",
+          "titulo": "Advertências pelo Espírito Mediante os Profetas — Neemias 9:30",
+          "subtitulo": "",
+          "topicos": [
+            "Neemias recordou que o Senhor suportou pacientemente Israel por muitos anos, enviando mensageiros para guiar o povo de volta.",
+            "No cativeiro babilônico, profetas como Ezequiel e Daniel continuaram transmitindo visões de esperança e renovação espiritual.",
+            "A visão dos ossos secos revelou a capacidade de Deus para ressuscitar uma nação desamparada e devolver-lhe a vida e a missão.",
+            "A história do exílio comprova que a disciplina de Deus visa à restauração e que Sua graça permanece ativa para os arrependidos."
+          ],
+          "nota": "Mostre como as profecias do exílio confortaram o povo e garantiram o cumprimento dos planos divinos."
+        },
+        {
+          "numero": 12,
+          "rotulo": "João e as Visões Apocalípticas em Patmos",
+          "titulo": "A Revelação de Jesus Cristo para o Povo — Apocalipse 1:1",
+          "subtitulo": "",
+          "topicos": [
+            "Exilado na ilha de Patmos por causa de sua fidelidade, o apóstolo João recebeu visões proféticas sobre o desfecho da história.",
+            "O livro do Apocalipse foi concedido para revelar a soberania de Cristo e encorajar a igreja perseguida do primeiro século.",
+            "As visões de João confirmaram que o Senhor dirige os eventos mundiais e assegura a vitória final do Seu povo remanescente.",
+            "A voz profética no tempo de espera consola os fiéis, garantindo que as tribulações presentes não anulam as promessas eternas."
+          ],
+          "nota": "Explique que as visões apocalípticas fortaleceram a esperança dos cristãos sob intensa perseguição."
+        },
+        {
+          "numero": 13,
+          "rotulo": "A Bem-Aventurança e a Esperança da Segunda Vinda",
+          "titulo": "Guarda da Palavra e a Segunda Vinda de Cristo — Apocalipse 1:3",
+          "subtitulo": "",
+          "topicos": [
+            "O texto apocalíptico declara bem-aventurados aqueles que leem, ouvem e guardam as orientações da mensagem profética divina.",
+            "A profecia não foi dada para alimentar especulações estéreis, mas para moldar a conduta e o testemunho diário dos cristãos.",
+            "A promessa de que Cristo retornará sobre as nuvens constitui o alicerce da esperança que sustenta a igreja nas provações.",
+            "Enquanto aguarda a vinda gloriosa do Rei, o povo de Deus exerce sua vocação sacerdotal, compartilhando a verdade com o mundo."
+          ],
+          "nota": "Incentive os alunos a buscarem o cumprimento prático das profecias em sua vida devocional e comunitária."
+        },
+        {
+          "numero": 14,
+          "rotulo": "O Desapontamento de 1844 e a Voz de Ellen White",
+          "titulo": "A Necessidade de Profetizar Novamente — Apocalipse 10:11",
+          "subtitulo": "",
+          "topicos": [
+            "Após o grande desapontamento de 1844, os crentes enfrentaram profunda perplexidade quanto à interpretação profética de Daniel.",
+            "Deus chamou a jovem mensageira Ellen White para confortar o grupo desapontado e esclarecer a purificação do santuário celestial.",
+            "A primeira visão da mensageira trouxe luz e consolo, mostrando que o caminho dos pioneiros estava guiado pela providência.",
+            "O ministério profético no movimento adventista reafirmou os pilares doutrinários e direcionou a igreja à missão global."
+          ],
+          "nota": "Apresente o surgimento do dom profético moderno como resposta graciosa de Deus para guiar o remanescente."
+        },
+        {
+          "numero": 15,
+          "rotulo": "Publicações e Organização na Igreja Adventista",
+          "titulo": "A Ordem e a Difusão da Mensagem de Saúde — 1 Coríntios 14:40",
+          "subtitulo": "",
+          "topicos": [
+            "Orientada por visões proféticas, a igreja iniciou a obra de publicações, transformando pequenos panfletos em missão mundial.",
+            "Ellen White atuou firmemente para que o movimento se organizasse de forma sólida, evitando a desordem e o individualismo.",
+            "A importante visão sobre a reforma de saúde em 1863 estabeleceu o estilo de vida saudável como parte integrante da mensagem adventista.",
+            "A estrutura organizacional e as instituições de saúde surgiram como frutos diretos da orientação do espírito de profecia."
+          ],
+          "nota": "Destaque o impacto transformador das visões de Ellen White no desenvolvimento institucional da denominação."
+        },
+        {
+          "numero": 16,
+          "rotulo": "Educação Cristã e a Mensagem de Salvação pela Fé",
+          "titulo": "O Cuidado com o Corpo e a Mente — 1 Coríntios 6:19",
+          "subtitulo": "",
+          "topicos": [
+            "O dom profético impulsionou a criação do sistema educacional adventista, visando ao desenvolvimento físico, mental e espiritual.",
+            "Na historicamente marcante conferência de 1888, Ellen White apoiou com vigor a mensagem preciosa da salvação pela graça mediante a fé em Cristo.",
+            "Os escritos inspirados ajudaram a equilibrar a teologia adventista, removendo tendências legalistas e exaltando o Salvador.",
+            "O ministério profético moderno atua como um farol permanente que amplia a compreensão da Bíblia e direciona a vida cristã."
+          ],
+          "nota": "Enfatize o papel dos escritos de Ellen White em centralizar o amor de Cristo na experiência doutrinária."
+        },
+        {
+          "numero": 17,
+          "rotulo": "Síntese da Manifestação Profética nas Crises",
+          "titulo": "O Testemunho de Jesus no Tempo do Fim — Apocalipse 19:10",
+          "subtitulo": "",
+          "topicos": [
+            "Do dilúvio de Noé aos dias atuais, a manifestação profética é a evidência contínua do cuidado de Deus por Seu povo em crise.",
+            "Os profetas atuavam para advertir contra o pecado, conclamar ao arrependimento e fortalecer a esperança nas promessas divinas.",
+            "A Bíblia sagrada permanece como a única norma de fé e prática, enquanto o dom profético guia a igreja na aplicação da verdade.",
+            "Acolher as mensagens inspiradas produz estabilidade espiritual e capacita os crentes para enfrentar as provações finais."
+          ],
+          "nota": "Recapitule os principais marcos proféticos estudados ao longo da semana, ressaltando a fidelidade de Deus."
+        },
+        {
+          "numero": 18,
+          "rotulo": "Conclusão e Apelo à Fidelidade Profética",
+          "titulo": "Crer no Senhor e Confiar em Seus Profetas — 2 Crônicas 20:20",
+          "subtitulo": "",
+          "topicos": [
+            "A exortação bíblica nos convida a crer firmemente no Senhor nosso Deus para estarmos seguros e confiarmos em Seus profetas.",
+            "A resposta sincera ao apelo profético exige uma decisão pessoal de renunciar ao pecado e viver em obediência à Palavra divina.",
+            "Diante de todos os desafios do tempo presente, somos chamados a manter o altar da comunhão diária aceso em nossos corações.",
+            "Unamo-nos na proclamação da última mensagem de advertência, aguardando com fé e alegria a gloriosa vinda de Nosso Senhor."
+          ],
+          "nota": "Faça um apelo fervoroso para que cada membro renove seu compromisso com a Palavra de Deus e a voz profética."
+        }
+      ],
+      "aprofundamentos": [
+        {
+          "titulo": "O Princípio Divino da Advertência e Misericórdia Profética",
+          "texto": "Ao longo de toda a narrativa bíblica, a manifestação profética revela-se como um ato soberano da misericórdia de Deus em momentos de profunda crise e transição histórica. Diante do avanço do pecado e do esfacelamento espiritual, o Criador jamais abandona a humanidade à própria sorte ou à destruição repentina sem antes erguer atalaias fiéis. A voz dos profetas surge não para semear pânico ou desespero, mas para declarar os propósitos divinos, desmascarar a ilusão da impunidade e oferecer uma oportunidade concreta e graciosa de arrependimento e salvação.\n\nO exemplo antediluviano é paradigmático para a compreensão do método divino de atuação. Nos dias de Noé, quando a corrupção e a violência haviam tomado conta da terra, Deus não executou o juízo sem antes conceder um longo período de graça e advertência. Durante cento e vinte anos, o pregador da justiça anunciou o perigo iminente e demonstrou sua fé na construção da arca. Cada martelada e cada palavra proclamada constituíam um apelo de amor para que aquela geração se voltasse para Deus e encontrasse refúgio seguro antes que a tempestade desabasse sobre a terra.\n\nA mensagem profética permanece, portanto, como uma expressão tangível da paciência divina em todas as épocas. Deus revela o perigo futuro enquanto ainda subsiste o tempo de salvação, para que a decisão humana seja motivada pela consciência e pela fé. A rejeição da mensagem inspirada não impede o cumprimento do juízo, mas deixa a alma indefesa e vulnerável. Ao compreender esse princípio, a igreja moderna reconhece a urgência de dar ouvidos às advertências de Deus e proclama com vigor o último convite de misericórdia ao mundo antes da vinda do Salvador.",
+          "paragrafos": [
+            "Ao longo de toda a narrativa bíblica, a manifestação profética revela-se como um ato soberano da misericórdia de Deus em momentos de profunda crise e transição histórica. Diante do avanço do pecado e do esfacelamento espiritual, o Criador jamais abandona a humanidade à própria sorte ou à destruição repentina sem antes erguer atalaias fiéis. A voz dos profetas surge não para semear pânico ou desespero, mas para declarar os propósitos divinos, desmascarar a ilusão da impunidade e oferecer uma oportunidade concreta e graciosa de arrependimento e salvação.",
+            "O exemplo antediluviano é paradigmático para a compreensão do método divino de atuação. Nos dias de Noé, quando a corrupção e a violência haviam tomado conta da terra, Deus não executou o juízo sem antes conceder um longo período de graça e advertência. Durante cento e vinte anos, o pregador da justiça anunciou o perigo iminente e demonstrou sua fé na construção da arca. Cada martelada e cada palavra proclamada constituíam um apelo de amor para que aquela geração se voltasse para Deus e encontrasse refúgio seguro antes que a tempestade desabasse sobre a terra.",
+            "A mensagem profética permanece, portanto, como uma expressão tangível da paciência divina em todas as épocas. Deus revela o perigo futuro enquanto ainda subsiste o tempo de salvação, para que a decisão humana seja motivada pela consciência e pela fé. A rejeição da mensagem inspirada não impede o cumprimento do juízo, mas deixa a alma indefesa e vulnerável. Ao compreender esse princípio, a igreja moderna reconhece a urgência de dar ouvidos às advertências de Deus e proclama com vigor o último convite de misericórdia ao mundo antes da vinda do Salvador."
+          ]
+        },
+        {
+          "titulo": "O Papel Maternal e a Liderança Espiritual de Débora",
+          "texto": "No conturbado período dos juízes, marcado pela instabilidade política e pela constante apostasia espiritual de Israel, a intervenção divina manifestou-se de maneira singular por meio da profetisa Débora. Diante de uma forte opressão cananeia comandada por Sísera e seus novecentos carros de ferro, o povo encontrava-se desanimado e sem forças espirituais para reagir. Foi nesse cenário de crise nacional que Deus levantou uma mulher dotada de sabedoria, discernimento profético e coragem inabalável para julgar a nação e restaurar a confiança no Senhor.\n\nA liderança de Débora destacou-se por não buscar o prestígio pessoal ou a concentração de poder, mas por direcionar o povo à dependência do Deus vivo. Ao convocar o comandante Baraque, a profetisa transmitiu a ordem divina para reunir os dez mil homens de guerra e assegurou-lhe que o Senhor pelejaria à frente do exército. Sua presença no campo de batalha e sua convicção inspiraram os soldados a confiarem na promessa divina, demonstrando que a autoridade profética verdadeira desperta a coragem, une a comunidade e conduz os crentes a reconhecerem a atuação do Altíssimo.\n\nDenominada no relato bíblico como mãe em Israel, Débora exerceu seu ministério com zelo maternal, protegendo os desamparados e restabelecendo o culto puro ao Criador. O cântico de vitória entoado após a libertação atribuiu toda a glória ao Senhor, ensinando que o braço humano é incapaz de alcançar o livramento sem o auxílio do céu. O exemplo de Débora testemunha que Deus capacita Seus mensageiros com sabedoria estratégica para encorajar a igreja em épocas de perplexidade, mostrando que a fidelidade à voz inspirada transforma crises aparentes em triunfos da graça.",
+          "paragrafos": [
+            "No conturbado período dos juízes, marcado pela instabilidade política e pela constante apostasia espiritual de Israel, a intervenção divina manifestou-se de maneira singular por meio da profetisa Débora. Diante de uma forte opressão cananeia comandada por Sísera e seus novecentos carros de ferro, o povo encontrava-se desanimado e sem forças espirituais para reagir. Foi nesse cenário de crise nacional que Deus levantou uma mulher dotada de sabedoria, discernimento profético e coragem inabalável para julgar a nação e restaurar a confiança no Senhor.",
+            "A liderança de Débora destacou-se por não buscar o prestígio pessoal ou a concentração de poder, mas por direcionar o povo à dependência do Deus vivo. Ao convocar o comandante Baraque, a profetisa transmitiu a ordem divina para reunir os dez mil homens de guerra e assegurou-lhe que o Senhor pelejaria à frente do exército. Sua presença no campo de batalha e sua convicção inspiraram os soldados a confiarem na promessa divina, demonstrando que a autoridade profética verdadeira desperta a coragem, une a comunidade e conduz os crentes a reconhecerem a atuação do Altíssimo.",
+            "Denominada no relato bíblico como mãe em Israel, Débora exerceu seu ministério com zelo maternal, protegendo os desamparados e restabelecendo o culto puro ao Criador. O cântico de vitória entoado após a libertação atribuiu toda a glória ao Senhor, ensinando que o braço humano é incapaz de alcançar o livramento sem o auxílio do céu. O exemplo de Débora testemunha que Deus capacita Seus mensageiros com sabedoria estratégica para encorajar a igreja em épocas de perplexidade, mostrando que a fidelidade à voz inspirada transforma crises aparentes em triunfos da graça."
+          ]
+        },
+        {
+          "titulo": "O Confronto no Carmelo e o Chamado ao Arrependimento",
+          "texto": "A crise espiritual instalada em Israel durante o reinado do rei Acabe e da rainha Jezabel representou um dos momentos mais sombrios da história da monarquia bíblica. A introdução oficial do culto ao falso deus Baal, apoiada pela corte, promoveu uma apostasia generalizada e a perseguição sistemática aos servos do Senhor. O povo vivia em uma trágica oscilação, tentando harmonizar a adoração a Deus com as práticas pagãs da época, acreditando ser possível manter uma lealdade dividida entre o Criador das águas e a divindade considerada controladora da chuva.\n\nNesse ambiente de degradação moral, Deus chamou o profeta Elias para confrontar duramente a idolatria e conclamar a nação à tomada de decisão. No dramático episódio do Monte Carmelo, Elias desafiou a multidão com a incisiva pergunta sobre até quando coxeariam entre duas posições antagônicas. O silêncio inicial da multidão revelou a apatia e a cumplicidade de um povo que buscava neutralidade em meio ao conflito espiritual. Elias então restaurou o altar do Senhor que estava em ruínas, preparou o sacrifício e clamou para que Deus manifestasse Sua glória diante de todos.\n\nA resposta divina por meio do fogo que consumiu a oferta e a água provou de forma cabal a exclusividade da soberania do Senhor. Prostrado com o rosto em terra, o povo finalmente reconheceu e declarou que somente o Senhor é Deus. A mensagem de Elias ecoa na história como um chamado solene ao arrependimento sincero, advertindo a igreja de todas as eras sobre o perigo da mornidão e da conformidade com o mundo. Deixar a lealdade dividida é o passo indispensável para experimentar o reavivamento genuíno e a presença purificadora do Espírito Santo.",
+          "paragrafos": [
+            "A crise espiritual instalada em Israel durante o reinado do rei Acabe e da rainha Jezabel representou um dos momentos mais sombrios da história da monarquia bíblica. A introdução oficial do culto ao falso deus Baal, apoiada pela corte, promoveu uma apostasia generalizada e a perseguição sistemática aos servos do Senhor. O povo vivia em uma trágica oscilação, tentando harmonizar a adoração a Deus com as práticas pagãs da época, acreditando ser possível manter uma lealdade dividida entre o Criador das águas e a divindade considerada controladora da chuva.",
+            "Nesse ambiente de degradação moral, Deus chamou o profeta Elias para confrontar duramente a idolatria e conclamar a nação à tomada de decisão. No dramático episódio do Monte Carmelo, Elias desafiou a multidão com a incisiva pergunta sobre até quando coxeariam entre duas posições antagônicas. O silêncio inicial da multidão revelou a apatia e a cumplicidade de um povo que buscava neutralidade em meio ao conflito espiritual. Elias então restaurou o altar do Senhor que estava em ruínas, preparou o sacrifício e clamou para que Deus manifestasse Sua glória diante de todos.",
+            "A resposta divina por meio do fogo que consumiu a oferta e a água provou de forma cabal a exclusividade da soberania do Senhor. Prostrado com o rosto em terra, o povo finalmente reconheceu e declarou que somente o Senhor é Deus. A mensagem de Elias ecoa na história como um chamado solene ao arrependimento sincero, advertindo a igreja de todas as eras sobre o perigo da mornidão e da conformidade com o mundo. Deixar a lealdade dividida é o passo indispensável para experimentar o reavivamento genuíno e a presença purificadora do Espírito Santo."
+          ]
+        },
+        {
+          "titulo": "O Dom Profético no Movimento Adventista e no Tempo do Fim",
+          "texto": "Conforme as profecias do Novo Testamento e do livro do Apocalipse, o tempo do fim seria marcado pelo surgimento do povo remanescente, caracterizado pela guarda dos mandamentos de Deus e pela posse do testemunho de Jesus, identificado biblicamente como o dom de profecia. Após a amarga decepção vivida pelos crentes mileritas no desapontamento de outubro de 1844, quando a volta de Cristo não se concretizou na data esperada, a jovem igreja necessitava urgentemente de luz, consolo e orientação doutrinária para compreender a purificação do santuário celestial.\n\nFoi nesse momento decisivo da história moderna que Deus manifestou o dom profético mediante o ministério de Ellen White. Sua primeira visão trouxe imenso encorajamento aos crentes perplexos, mostrando que a mão providencial de Deus liderava aquele movimento e que a esperança do retorno de Cristo permanecia inabalável. Ao longo de sete décadas de serviço dedicado, os escritos de Ellen White impulsionaram o desenvolvimento da obra de publicações, a organização administrativa da denominação, o estabelecimento da vasta rede de saúde e educação, além de equilibrar a teologia adventista centralizando-a na salvação pela graça divina.\n\nOs escritos do espírito de profecia não foram concedidos para substituir ou adicionar novos ensinos à Bíblia Sagrada, mas para atuar como uma lente transparente que guia os crentes de volta às Escrituras. Em uma época em que os enganos finais se intensificam e os ensinamentos falsos proliferam, o dom profético permanece como uma salvaguarda valiosa para a igreja. Valorizar e praticar os conselhos inspirados fortalece a fé do remanescente, promove a unidade doutrinária e prepara a comunidade dos crentes para proclamar a última mensagem de advertência e acolher o Rei em Sua vinda.",
+          "paragrafos": [
+            "Conforme as profecias do Novo Testamento e do livro do Apocalipse, o tempo do fim seria marcado pelo surgimento do povo remanescente, caracterizado pela guarda dos mandamentos de Deus e pela posse do testemunho de Jesus, identificado biblicamente como o dom de profecia. Após a amarga decepção vivida pelos crentes mileritas no desapontamento de outubro de 1844, quando a volta de Cristo não se concretizou na data esperada, a jovem igreja necessitava urgentemente de luz, consolo e orientação doutrinária para compreender a purificação do santuário celestial.",
+            "Foi nesse momento decisivo da história moderna que Deus manifestou o dom profético mediante o ministério de Ellen White. Sua primeira visão trouxe imenso encorajamento aos crentes perplexos, mostrando que a mão providencial de Deus liderava aquele movimento e que a esperança do retorno de Cristo permanecia inabalável. Ao longo de sete décadas de serviço dedicado, os escritos de Ellen White impulsionaram o desenvolvimento da obra de publicações, a organização administrativa da denominação, o estabelecimento da vasta rede de saúde e educação, além de equilibrar a teologia adventista centralizando-a na salvação pela graça divina.",
+            "Os escritos do espírito de profecia não foram concedidos para substituir ou adicionar novos ensinos à Bíblia Sagrada, mas para atuar como uma lente transparente que guia os crentes de volta às Escrituras. Em uma época em que os enganos finais se intensificam e os ensinamentos falsos proliferam, o dom profético permanece como uma salvaguarda valiosa para a igreja. Valorizar e praticar os conselhos inspirados fortalece a fé do remanescente, promove a unidade doutrinária e prepara a comunidade dos crentes para proclamar a última mensagem de advertência e acolher o Rei em Sua vinda."
+          ]
+        }
+      ],
+      "guiaAluno": {
+        "titulo": "Lição 11 — Manifestação profética em momentos decisivos",
+        "subtitulo": "Guia Prático de Aplicação Pessoal",
+        "textoGuardar": "Certamente o Senhor Deus não fará coisa alguma sem primeiro revelar o seu segredo aos seus servos os profetas (Amós 3:7)",
+        "referencia": "Amós 3:7",
+        "objetivo": "Aprofundar a comunhão diária com Deus através do estudo dedicado da Palavra e das orientações proféticas inspiradas. Desenvolver uma fé resoluta capaz de resistir às pressões espirituais do tempo presente e renunciar a qualquer lealdade dividida. Dedicar-se de coração a compartilhar o consolo e a esperança da salvação com as pessoas ao seu redor.",
+        "reflexoes": [
+          {
+            "titulo": "O Alarme Divino e a Resposta de Fé",
+            "reflexao": "Deus envia advertências proféticas não para causar pânico ou desespero, mas para oferecer refúgio seguro e tempo valioso de preparação. Ignorar a mensagem inspirada deixa a vida totalmente vulnerável diante dos perigos iminentes do mal. A obediência estrita e reverente de Noé preservou sua família do juízo e nos ensina que a fé genuína se traduz em ações diárias de fidelidade e conservação espiritual.",
+            "pergunta": "Como você tem respondido às advertências de Deus contidas na Bíblia e nos escritos proféticos para sua vida?"
+          },
+          {
+            "titulo": "Decisão Inabalável no Monte Carmelo",
+            "reflexao": "A indecisão espiritual e a lealdade dividida são atitudes que Deus rejeita categoricamente em qualquer época. O profeta Elias desafiou o povo a escolher entre o Criador e Baal, revelando que a neutralidade em momentos de crise equivale à infidelidade. O fogo do céu confirmou a soberania absoluta do Senhor, conclamando cada crente a restaurar o altar da adoração pura e afastar todo ídolo do coração.",
+            "pergunta": "Existe alguma área em sua vida diária onde sua lealdade ao Senhor tem estado dividida com valores do mundo?"
+          },
+          {
+            "titulo": "A Esperança Profética no Tempo do Fim",
+            "reflexao": "Nas horas de incerteza, tribulação ou aparente tardança, a mensagem profética surge como uma luz brilhante que ilumina o caminho e renova as forças espirituais. O apóstolo João na ilha de Patmos e Ellen White no movimento adventista mostram que o Senhor jamais abandona Seu povo nas crises. As visões reveladas nos garantem que a vitória pertence a Cristo e que a igreja triunfará na Segunda Vinda.",
+            "pergunta": "De que forma o conhecimento das profecias apocalípticas tem fortalecido sua esperança na gloriosa vinda de Jesus?"
+          }
+        ],
+        "checklist": [
+          "Mantive meu momento diário de oração e estudo da Bíblia?",
+          "Orei pela missão mundial e local?",
+          "Pratiquei alguma missão esta semana?"
+        ]
+      },
+      "capa": "img/licoes/licao-2026-4t-11.png"
+    }
+
+  },
+  {
     id: 10,
     titulo: "Autoridade e relevância proféticas",
     data: "28 de Novembro de 2026",

@@ -913,6 +913,217 @@ window.ESTUDOS_JSON = {
       "Bíblia Sagrada, versão Almeida Revista e Corrigida"
     ]
   },
+  "daniel-8-a-ponta-pequena-e-o-santuario": {
+    "id": "daniel-8-a-ponta-pequena-e-o-santuario",
+    "tema": "Profecia de Daniel",
+    "titulo": "Daniel 8: A Ponta Pequena e o Santuário",
+    "subtitulo": "Daniel 8:14",
+    "ordem": 21,
+    "versiculo_memorizar": {
+      "texto": "\"E ele me disse: Até duas mil e trezentas tardes e manhãs; e o santuário será purificado.\"",
+      "referencia": "Daniel 8:14"
+    },
+    "secoes": [
+      {
+        "titulo": "Introdução",
+        "paragrafos": [
+          "Nesta visão, que ocorreu cerca do ano 549 a.C., o profeta Daniel novamente se depara com animais; desta vez, um carneiro e um bode. O capítulo 8 elabora sobre alguns aspectos apresentados no capítulo 7, principalmente no que se refere aos atos do chifre pequeno, que se desenvolveu sobremaneira, bem como o tempo de 2300 tardes e manhãs para a intervenção divina no grande drama da luta entre o bem e o mal. Este estudo apresenta, com base na Escritura e nos princípios da Igreja Adventista do Sétimo Dia, a identificação dos símbolos da visão, a natureza e as ações da ponta pequena, a pergunta dos santos e a resposta do anjo, e o significado da purificação do santuário."
+        ]
+      },
+      {
+        "titulo": "Parte 1 — Os símbolos da visão",
+        "paragrafos": [],
+        "subsecoes": [
+          {
+            "titulo": "1.1 O carneiro e o bode (Daniel 8:3-7, 20-21)",
+            "paragrafos": [
+              "Gabriel explicou que os dois animais representavam os reinos Medo-Persa e Grego: \"O carneiro que viste, que tinha dois chifres, são os reis da Média e da Pérsia. E o bode peludo é o rei da Grécia; e o grande chifre que tinha entre os olhos é o primeiro rei.\" (Daniel 8:20-21) Como já se observou nos capítulos dois e sete, o Império Babilônico foi substituído pelo Medo-Persa, e este, por sua vez, cedeu lugar à Grécia."
+            ]
+          },
+          {
+            "titulo": "1.2 Os quatro chifres e os quatro ventos (Daniel 8:8, 22)",
+            "paragrafos": [
+              "\"O bode se engrandeceu sobremaneira; e, na sua força, quebrou-se-lhe o grande chifre, e em seu lugar saíram quatro chifres notáveis para os quatro ventos do céu.\" (Daniel 8:8) \"E o ter sido quebrado, levantando-se quatro em lugar dele, significa que quatro reinos se levantarão da mesma nação, porém não com a força dele.\" (Daniel 8:22) Estes quatro chifres correspondem às quatro cabeças e quatro asas de leopardo no capítulo 7. Já sabemos que, após a batalha de Ipsus, em 301 a.C., o Império Grego foi dividido em quatro partes, representadas pelos quatro chifres notáveis para os quatro ventos do céu."
+            ]
+          },
+          {
+            "titulo": "1.3 A ponta pequena sai de um dos ventos (Daniel 8:9)",
+            "paragrafos": [
+              "\"De um deles\" (v. 9), isto é, de um dos quatro ventos, \"saiu um chifre pequeno\". Os quatro ventos se referem aos quatro pontos cardeais, e de um deles, o noroeste, um chifre pequeno se desenvolveu sobremaneira, chegando a dominar o mundo: \"E de um deles saiu um chifre pequeno, o qual cresceu muito para o sul, e para o oriente, e para a terra formosa.\" (Daniel 8:9) Trata-se de Roma, que estendeu suas conquistas para o sul, para o oriente e para a terra gloriosa."
+            ]
+          }
+        ]
+      },
+      {
+        "titulo": "Parte 2 — A ponta pequena de Daniel 8",
+        "paragrafos": [],
+        "subsecoes": [
+          {
+            "titulo": "2.1 A extensão de suas ações (Daniel 8:10-12)",
+            "paragrafos": [
+              "Os versos 10 a 12 apresentam a extensão das ações do chifre pequeno. Ele se engrandeceu até o exército do céu, lançou por terra parte do exército e das estrelas e as pisou; engrandeceu-se até o príncipe do exército, e por ele foi tirado o contínuo sacrifício, e o lugar do seu santuário foi lançado por terra; e por causa da transgressão foi-lhe dado o exército contra o contínuo sacrifício, e lançou por terra a verdade e prosseguiu e prosperou: \"E se engrandeceu até o príncipe do exército; e por ele foi tirado o contínuo sacrifício, e o lugar do seu santuário foi lançado por terra.\" (Daniel 8:11)"
+            ]
+          },
+          {
+            "titulo": "2.2 O caráter do poder perseguidor (Daniel 8:23-25)",
+            "paragrafos": [
+              "\"E no fim do seu reinado, quando os prevaricadores acabarem, se levantará um rei, feroz de rosto, e entendido em enigmas. E o seu poder se fortificará, mas não pelo seu próprio poder; e destruirá maravilhosamente, e prosperará, e fará o que lhe aprouver; e destruirá os poderosos e o povo santo. E pelo seu entendimento fará prosperar o engano na sua mão; e no seu coração se engrandecerá, e pela prosperidade destruirá muitos; e se levantará contra o Príncipe dos príncipes, mas será quebrado sem esforço humano.\" (Daniel 8:23-25) O texto destaca a astúcia, o engano e a prosperidade do poder, e o seu fim: será quebrado sem mãos humanas."
+            ]
+          },
+          {
+            "titulo": "2.3 Paralelos entre Daniel 7 e Daniel 8",
+            "paragrafos": [
+              "Uma comparação entre os capítulos revela um paralelo preciso: em 7:8 \"olhos como de homem\", em 8:23-25 \"rosto forte\", \"entendido em enigmas\", \"astúcia e engano\"; ambos se levantam contra Deus, mas Deus os vence ao final (7:8, 9, 21-22, 25-26 e 8:12-14, 25); ambos têm aspectos de suas ações delimitadas por tempo profético (7:25 e 8:13-14); ambos exercem suas maldades até o tempo do fim (7:25-26 e 8:17); e ambos deverão ser destruídos de maneira sobrenatural (7:11, 26 e 8:25). A ponta pequena de Daniel 8 é o mesmo poder representado pelo chifre pequeno de Daniel 7."
+            ]
+          }
+        ]
+      },
+      {
+        "titulo": "Parte 3 — O chifre pequeno de Daniel 7",
+        "paragrafos": [],
+        "subsecoes": [
+          {
+            "titulo": "3.1 As características do chifre pequeno (Daniel 7:8, 20-21, 24-25)",
+            "paragrafos": [
+              "Dentre os dez chifres do terrível animal surgiu um muito diferente dos demais, que cresceu e se engrandeceu. As suas características são: 1. subiria entre os dez chifres (Daniel 7:8, 20, 24); 2. derrubou três chifres (Daniel 7:20, 24); 3. tinha olhos e boca (Daniel 7:8, 20, 25); 4. fazia guerra contra os santos do Altíssimo e os vencia (Daniel 7:21, 25); 5. perseguiria os santos por um tempo, e tempos, e metade de um tempo (Daniel 7:25); 6. cuidaria em mudar os tempos e a lei (Daniel 7:25); 7. ser-lhe-á tirado o domínio e será consumido (Daniel 7:26); 8. o reino será dado aos santos do Altíssimo (Daniel 7:27)."
+            ]
+          },
+          {
+            "titulo": "3.2 A identificação histórica (Daniel 7:8, 24)",
+            "paragrafos": [
+              "Os dez chifres representam reinos; da mesma forma, o chifre pequeno representa também um reino, mas não da natureza dos outros, porque este é \"diferente\": \"Estando eu considerando os chifres, eis que entre eles subiu outro chifre pequeno, diante do qual três dos primeiros chifres foram arrancados; e eis que neste chifre havia olhos como de homem, e uma boca que falava grandes coisas.\" (Daniel 7:8) Devemos averiguar que reino se levantou desde o ano 476 d.C., data da organização dos dez reinos da Europa Ocidental, após a queda do Império Romano. Todas as características apontam, em todos os pormenores, o reino espiritual do Papado."
+            ]
+          },
+          {
+            "titulo": "3.3 O tempo, tempos e metade de um tempo (Daniel 7:25; Ezequiel 4:6)",
+            "paragrafos": [
+              "\"E proferirá palavras contra o Altíssimo, e destruirá os santos do Altíssimo, e cuidará em mudar os tempos e a lei; e eles serão entregues na sua mão por um tempo, e tempos, e a metade de um tempo.\" (Daniel 7:25) A expressão \"tempo\" está em relação com os sete tempos em que Nabucodonosor esteve transformado em animal (Daniel 4:23). A maioria dos antigos e modernos intérpretes explicam o aramaico iddan, \"tempo\", como símbolo de ano. Assim, 1 tempo = 1 ano (360 dias), tempos = 2 anos (720 dias) e meio tempo = meio ano (180 dias). De acordo com Ezequiel 4:6, 1 dia profético equivale a 1 ano literal. Portanto, um tempo, tempos e metade de um tempo equivalem a 1.260 dias ou anos literais: o período da perseguição do chifre pequeno. Em 1798 encerra-se esse período, quando o general Berthier, à cabeça de um exército francês, entrou em Roma, proclamou a república e tomou prisioneiro o papa Pio VI, tirando-lhe o poder temporal."
+            ]
+          }
+        ]
+      },
+      {
+        "titulo": "Parte 4 — A pergunta dos santos e a resposta do anjo",
+        "paragrafos": [],
+        "subsecoes": [
+          {
+            "titulo": "4.1 \"Até quando durará a visão?\" (Daniel 8:13)",
+            "paragrafos": [
+              "A esta altura da visão, Daniel observou que \"um santo falava; e disse outro santo àquele que falava: Até quando durará a visão do costumado sacrifício, e da transgressão assoladora, visão na qual era entregue o santuário e o exército, a fim de serem pisados?\" (Daniel 8:13) Um santo perguntou a outro: até quando vai durar esse estado calamitoso de apostasia e rebelião, de perseguição, de abandono da verdade e de imposição de um sistema falso de culto ao verdadeiro Deus?"
+            ]
+          },
+          {
+            "titulo": "4.2 \"Até duas mil e trezentas tardes e manhãs\" (Daniel 8:14)",
+            "paragrafos": [
+              "O outro santo respondeu: \"Até duas mil e trezentas tardes e manhãs; e o santuário será purificado.\" (Daniel 8:14) Após esta cena, \"uma como aparência de homem\" (v. 15) deu algumas explicações ao profeta Daniel (vs. 20-26), findas as quais Daniel enfraqueceu e esteve doente por alguns dias (v. 27). O profeta estava preocupado com o futuro de seu povo e de sua pátria."
+            ]
+          },
+          {
+            "titulo": "4.3 Os dois aspectos da profecia dos 2300 anos (Daniel 8:13-14; Apocalipse 14:6-12)",
+            "paragrafos": [
+              "Em conexão com as ações do chifre pequeno, temos o período dos 2300 anos, que estipula o prazo para a cessão de tais ações, quando a verdade seria restaurada aqui na terra e a purificação do santuário celestial teria lugar. A pergunta \"Até quando?\" — estará a verdade lançada por terra, o papado perseguindo e prosperando, e se levantando contra a mediação de Cristo — tem como resposta \"até que se passem 2300 dias\", ou anos. O interesse principal nesta visão é mostrar a época do triunfo da verdade aqui na terra e os atos finais de Cristo no santuário celestial em prol dos Seus filhos, como preparação final para o estabelecimento do reino de Deus aqui na terra. Assim, a profecia dos 2300 anos focaliza dois aspectos principais: aqui na terra, o reverso da situação calamitosa de apostasia e rebelião mencionada nos versos 10 a 12, aspecto focalizado pelas três mensagens angélicas de Apocalipse 14:6-12; e no céu, a purificação do santuário."
+            ]
+          }
+        ]
+      },
+      {
+        "titulo": "Parte 5 — A purificação do santuário",
+        "paragrafos": [],
+        "subsecoes": [
+          {
+            "titulo": "5.1 O Dia da Expiação como tipo do juízo (Levítico 16:29-30; 23:27-29)",
+            "paragrafos": [
+              "Compreende-se melhor o juízo de investigação quando se conhece o ritual típico no santuário terrestre relativo ao Dia da Expiação. Por essa razão, o Dia da Expiação era um dia muito solene, em que cada israelita devia \"afligir sua alma\", pois podia dar-se o caso de haver algum pecado que não houvesse sido confessado e entrado, através de sangue, até o santuário. Uma vez lá, não se achando, não poderia ser removido; portanto, não seria perdoado, expiado ou purificado. O Dia da Expiação era, pois, um dia de profundo exame de consciência. Se alguém tivesse pecados não confessados, seria punido com a morte (Levítico 23:28-29). Neste sentido, o Dia da Expiação era um dia de juízo para o povo de Israel: era um tipo do juízo de investigação que começaria ao fim dos 2300 anos."
+            ]
+          },
+          {
+            "titulo": "5.2 \"Purificado\" ou \"reconsagrado\"? (Daniel 8:14)",
+            "paragrafos": [
+              "As traduções King James Version e New King James Version traduzem o termo hebraico nitsdaq como \"será limpado\". A New American Bible o traduz como \"será purificado\". O termo \"limpado\" encontra-se também nas traduções inglesas mais antigas, tais como a Bishop's Bible (1566), a Genebra (1560), Taverner (1551), Great Bible (1539), Matthew (1537), Coverdale (1537) e Wycliffe (1382). Essas traduções provêm da Vulgata Latina, que apresenta o termo mundabitur, \"limpado\", e encontra suas raízes nas primeiras versões gregas do Antigo Testamento — a Septuaginta e a versão de Teodósio, onde se lê katharisthesetai, \"será limpado\". A maior parte das versões modernas não reflete essa tradução. Uma vez que nitsdaq deriva da raiz verbal tsadaq, que cobre ampla gama de significados, inclusive \"justificar\", \"ser justo\" e \"vindicado\", essas traduções apresentam tsadaq como \"restaurado a seu estado justo\" (Revised Standard Version), \"adequadamente restaurado\" (New American Standard Bible), \"reconsagrado\" (Nova Versão Internacional) e \"restaurado\" (Today's English Version)."
+            ]
+          },
+          {
+            "titulo": "5.3 O que a palavra hebraica abrange (Jó 4:17; Salmo 18:20)",
+            "paragrafos": [
+              "Os paralelismos poéticos do Antigo Testamento provêm evidências de que tsadaq pode ser sinônimo de taher, \"ser limpo, puro\" (Jó 4:17; 17:9), de zakah, \"ser puro, limpo\" (Jó 15:14; 25:4), e de bor, \"limpeza\" (Salmo 18:20). Portanto, nitsdaq inclui em seu espectro semântico significados tais como limpeza, vindicação, justificação, estabelecimento do que é correto e restauração. Qualquer que seja o termo que se prefira utilizar para traduzir em linguagem moderna o hebraico, deve a \"limpeza\" do santuário incluir limpeza efetiva e também atividades de vindicação, justificação e restauração."
+            ]
+          },
+          {
+            "titulo": "5.4 Começou ou terminou em 1844? (Daniel 8:14; Daniel 7:9-14)",
+            "paragrafos": [
+              "Deus não permitiria que o eclipsamento da verdade relativa ao ministério sumo-sacerdotal de Cristo prosseguisse indefinidamente. Através de homens e mulheres fiéis e tementes a Deus, Ele reavivaria Sua causa. A Reforma redescobriu parcialmente o papel de Cristo como nosso Mediador, o que ocasionou grande reavivamento no seio do mundo cristão. Contudo, havia ainda outras verdades a serem reveladas acerca do ministério celestial de Cristo. A visão de Daniel indicara que o papel de Cristo como nosso sumo sacerdote tornar-se-ia especialmente notável no tempo do fim (Daniel 8:17), quando Ele começasse Sua obra especial de purificação e julgamento, em adição ao Seu contínuo ministério intercessório (Hebreus 7:25). A visão especifica o momento em que Jesus deveria começar Seu antitípico ministério do dia da expiação — a tarefa de juízo investigativo (Daniel 7) e purificação do santuário — \"Até duas mil e trezentas tardes e manhãs; e o santuário será purificado\" (Daniel 8:14). Portanto, em 1844 a purificação começou.",
+              "Somente depois que se terminava a purificação é que o bode Azazel — simbolizando Satanás e a culpa que finalmente assumirá e pela qual pagará por todos os pecados expiados, transferidos a ele —, em contraste com o bode do Senhor, recebia a transferência de todos os pecados e era enviado para o deserto, a condenação eterna (Levítico 16), e a erradicação total do pecado. A profecia de Daniel 8:14 anuncia o tempo quando deveria começar a obra especial simbolizada pelo Dia da Expiação. A purificação do santuário celestial abarca toda a parte da obra do juízo final, que começa com a fase da investigação e termina com a fase da execução — que, por não ter acontecido ainda, nos indica ainda estarmos neste período do Dia da Expiação — e que dá como resultado a erradicação permanente e total do pecado do universo."
+            ]
+          }
+        ]
+      },
+      {
+        "titulo": "Conclusão",
+        "paragrafos": [
+          "Daniel 8 revela o desenrolar do grande conflito entre o bem e o mal em termos precisos: o carneiro e o bode representam a Média-Pérsia e a Grécia; os quatro chifres apontam a divisão do império grego; e a ponta pequena, Roma, desenvolve-se sobremaneira, lança por terra a verdade, persegue os santos e se levanta contra o Príncipe dos príncipes. É o mesmo poder retratado pelo chifre pequeno de Daniel 7, que muda os tempos e a lei e atua por 1.260 anos, até 1798. A pergunta dos santos — \"até quando?\" — recebe a resposta do anjo: \"até duas mil e trezentas tardes e manhãs; e o santuário será purificado\". A profecia focaliza dois aspectos: na terra, a restauração da verdade, e no céu, a purificação do santuário. O termo hebraico nitsdaq abrange limpeza, vindicação, justificação e restauração, e o Dia da Expiação terrestre é o tipo do juízo de investigação que começou em 1844. A purificação já começou na fase da investigação e ainda não terminou na fase da execução — o que significa que ainda estamos no período do Dia da Expiação. Que o seu nome seja achado entre aqueles cujos pecados são expiados, pois o poder da ponta pequena será quebrado sem esforço humano (Daniel 8:25), e o reino será dado aos santos do Altíssimo (Daniel 7:27)."
+        ]
+      }
+    ],
+    "linha_do_tempo": [],
+    "perguntas": [
+      {
+        "pergunta": "O que representam o carneiro e o bode de Daniel 8?",
+        "resposta": "Gabriel explicou que os dois animais representavam os reinos Medo-Persa e Grego: o carneiro com dois chifres é o império Medo-Persa e o bode peludo é a Grécia (Daniel 8:20-21)."
+      },
+      {
+        "pergunta": "O que significam os quatro chifres que surgiram no lugar do grande chifre?",
+        "resposta": "Após a batalha de Ipsus, em 301 a.C., o Império Grego foi dividido em quatro partes, representadas pelos quatro chifres notáveis para os quatro ventos do céu (Daniel 8:8, 22)."
+      },
+      {
+        "pergunta": "Quem é a ponta pequena de Daniel 8?",
+        "resposta": "Roma, que se desenvolveu sobremaneira e estendeu suas conquistas para o sul, para o oriente e para a terra gloriosa, e que em sua fase posterior corresponde ao poder religioso perseguidor (Daniel 8:9-12, 23-25)."
+      },
+      {
+        "pergunta": "Quais são as características comuns entre o chifre pequeno de Daniel 7 e a ponta pequena de Daniel 8?",
+        "resposta": "Ambos se levantam contra Deus e são vencidos por Ele, têm ações delimitadas por tempo profético e exercem suas maldades até o tempo do fim, sendo destruídos de maneira sobrenatural (Daniel 7:8, 21-22, 25-26; 8:12-14, 25)."
+      },
+      {
+        "pergunta": "Quem é o chifre pequeno de Daniel 7?",
+        "resposta": "O poder que subiu entre os dez chifres, derrubou três, tem olhos e boca, faz guerra contra os santos e cuida em mudar os tempos e a lei; todas as características apontam o reino espiritual do Papado (Daniel 7:8, 20-21, 24-25)."
+      },
+      {
+        "pergunta": "O que significa o tempo, tempos e metade de um tempo?",
+        "resposta": "Um tempo equivale a um ano profético de 360 dias; aplicando o princípio dia-ano, chega-se a 1.260 dias ou anos literais de perseguição, encerrados em 1798, quando o general Berthier entrou em Roma e tomou prisioneiro o papa Pio VI (Daniel 7:25; Ezequiel 4:6; Apocalipse 12:6, 14)."
+      },
+      {
+        "pergunta": "Qual foi a pergunta dos santos e a resposta do anjo?",
+        "resposta": "Um santo perguntou até quando duraria a visão do costumado sacrifício e da transgressão assoladora; o outro respondeu: até duas mil e trezentas tardes e manhãs, e o santuário será purificado (Daniel 8:13-14)."
+      },
+      {
+        "pergunta": "O que a profecia dos 2300 anos focaliza?",
+        "resposta": "Dois aspectos principais: aqui na terra, o reverso da situação calamitosa de apostasia e rebelião, focalizado pelas três mensagens angélicas; e no céu, a purificação do santuário (Daniel 8:13-14; Apocalipse 14:6-12)."
+      },
+      {
+        "pergunta": "O santuário foi \"purificado\" ou \"reconsagrado\" em 1844?",
+        "resposta": "O termo hebraico nitsdaq inclui em seu espectro semântico limpeza, vindicação, justificação, estabelecimento do que é correto e restauração; portanto, a limpeza do santuário deve incluir limpeza efetiva e também atividades de vindicação, justificação e restauração (Daniel 8:14; Jó 4:17; Salmo 18:20)."
+      },
+      {
+        "pergunta": "Em 1844 a purificação do santuário começou ou terminou?",
+        "resposta": "Começou. A profecia anuncia o tempo quando deveria começar a obra especial simbolizada pelo dia da expiação, que abrange a fase da investigação e termina com a fase da execução, resultando na erradicação total do pecado (Daniel 8:14; Daniel 7:9-14; Levítico 16)."
+      },
+      {
+        "pergunta": "Como o Dia da Expiação terrestre ilumina o juízo investigativo?",
+        "resposta": "Era um dia de profundo exame de consciência, em que cada israelita devia afligir sua alma; era um dia de juízo para o povo e tipo do juízo de investigação que começaria ao fim dos 2300 anos (Levítico 16:29-30; 23:27-29)."
+      },
+      {
+        "pergunta": "Qual o desfecho do poder da ponta pequena?",
+        "resposta": "Ele será quebrado sem esforço humano, referindo-se à volta de Jesus, quando o reino for dado aos santos do Altíssimo (Daniel 8:25; Daniel 7:26-27)."
+      }
+    ],
+    "fontes": [
+      "CAT5446 — Dan 8 — A Ponta Pequena e o Santuário, por Vilmar Gonzáles (Escola Bíblica Novo Tempo; extraído de Daniel e Apocalipse, págs. 41-50)",
+      "CAT8178 — Dan 7.8 — O Chifre Pequeno, por Higinio Monardes (Escola Bíblica Novo Tempo; Daniel o Profeta, cap. 9)",
+      "CAT8526 — Dan 8.14 — purificado ou reconsagrado (Escola Bíblica Novo Tempo; Pr. Valdeci Jr.)",
+      "CAT8527 — Dan 8.14 — começou ou terminou (Escola Bíblica Novo Tempo; Pr. Valdeci Jr.)",
+      "Comentário Bíblico Adventista do Sétimo Dia, vol. IV",
+      "Bíblia Sagrada, versão Almeida Revista e Corrigida"
+    ]
+  },
   "ec-12-7-o-que-a-biblia-fala-sobre-a-morte": {
     "id": "ec-12-7-o-que-a-biblia-fala-sobre-a-morte",
     "tema": "Escatologia",

@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-10-31T18:04:32",
-  "total_estudos": 23,
+  "gerado_em": "2026-11-29T09:36:17",
+  "total_estudos": 24,
   "temas": [
     {
       "nome": "Escatologia",
@@ -226,6 +226,20 @@
           "ordem": 20,
           "versiculo": "Êxodo 20:8-10",
           "arquivo": "js/estudos/porque-os-adventistas-guardam-o-sabado.json"
+        }
+      ]
+    },
+    {
+      "nome": "Profecia de Daniel",
+      "estudos": [
+        {
+          "id": "daniel-8-a-ponta-pequena-e-o-santuario",
+          "tema": "Profecia de Daniel",
+          "titulo": "Daniel 8: A Ponta Pequena e o Santuário",
+          "subtitulo": "Daniel 8:14",
+          "ordem": 21,
+          "versiculo": "Daniel 8:14",
+          "arquivo": "js/estudos/daniel-8-a-ponta-pequena-e-o-santuario.json"
         }
       ]
     }
