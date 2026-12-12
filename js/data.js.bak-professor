@@ -6,6 +6,125 @@
 
 const LICOES = [
   {
+    id: 12,
+    titulo: "Revelações proféticas no tempo do fim",
+    data: "12 de Dezembro de 2026",
+    semana: "Lição 12 - 4º Trimestre 2026",
+    versiculo: "Jl 2:28, 29",
+    texto: "E acontecerá, depois disso, que derramarei o Meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o Meu Espírito naqueles dias",
+    resumo: "A Bíblia revela que o dom de profecia não cessou, mas tem um papel vital de orientação para o povo de Deus no tempo do fim. Por meio da promessa da chuva serôdia e do testemunho de Jesus manifesto no remanescente, a igreja é chamada ao arrependimento e capacitada para a missão. O ministério profético de Ellen G. White cumpre essas características ao exaltar a Cristo, fundamentar a fé nas Escrituras e advertir sobre os enganos finais.",
+    leituras: [{"ref": "Jl 2:28-32", "versoes": {"naa": "“E acontecerá, depois disso, que derramarei o meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o meu Espírito naqueles dias. Mostrarei prodígios no céu e na terra: sangue, fogo e colunas de fumaça. O sol se transformará em trevas, e a lua, em sangue, antes que venha o grande e terrível Dia do SENHOR.” E acontecerá que todo aquele que invocar o nome do SENHOR será salvo. Porque, no monte Sião e em Jerusalém, estarão os que forem salvos, como o SENHOR prometeu; e, entre os sobreviventes, aqueles que o SENHOR chamar.", "ntlh": "O SENHOR diz ao seu povo: “Depois disso, eu derramarei o meu Espírito sobre todas as pessoas: os filhos e as filhas de vocês anunciarão a minha mensagem; os velhos sonharão, e os moços terão visões. Até sobre os escravos e as escravas eu derramarei o meu Espírito naqueles dias. Farei com que apareçam coisas espantosas no céu e na terra: haverá sangue, e fogo, e nuvens de fumaça. O sol ficará escuro, e a lua se tornará cor de sangue, antes que chegue o grande e terrível Dia do SENHOR.” Então todo aquele que pedir a ajuda do SENHOR será salvo. Pois o SENHOR prometeu que todos os que não tiverem sido destruídos estarão no monte Sião, em Jerusalém. Aqueles que o SENHOR escolheu serão salvos.", "nvi": "“E, depois disso, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os velhos terão sonhos, os jovens terão visões. Até sobre os servos e as servas derramarei do meu Espírito naqueles dias. Mostrarei maravilhas no céu e na terra: sangue, fogo e nuvens de fumaça. O sol se tornará em trevas, e a lua em sangue, antes que venha o grande e temível dia do SENHOR. E todo aquele que invocar o nome do SENHOR será salvo, pois, conforme prometeu o SENHOR, no monte Sião e em Jerusalém haverá livramento para os sobreviventes, para aqueles a quem o SENHOR chamar.", "acf": "E há de ser que, depois derramarei o meu Espírito sobre toda a carne, e vossos filhos e vossas filhas profetizarão, os vossos velhos terão sonhos, os vossos jovens terão visões. E também sobre os servos e sobre as servas naqueles dias derramarei o meu Espírito. E mostrarei prodígios no céu, e na terra, sangue e fogo, e colunas de fumaça. O sol se converterá em trevas, e a lua em sangue, antes que venha o grande e terrível dia do SENHOR. E há de ser que todo aquele que invocar o nome do SENHOR será salvo; porque no monte Sião e em Jerusalém haverá livramento, assim como disse o SENHOR, e entre os sobreviventes, aqueles que o SENHOR chamar."}}, {"ref": "At 2:1-21", "versoes": {"naa": "Ao cumprir-se o dia de Pentecostes, estavam todos reunidos no mesmo lugar. De repente, veio do céu um som, como de um vento impetuoso, e encheu toda a casa onde estavam sentados. E apareceram, distribuídas entre eles, línguas, como de fogo, as quais pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, segundo o Espírito lhes concedia que falassem. Estavam morando em Jerusalém judeus, homens piedosos, vindos de todas as nações debaixo do céu. Assim, quando se fez ouvir aquela voz, afluiu a multidão, que foi tomada de perplexidade, porque cada um os ouvia falar na sua própria língua. Estavam atônitos e se admiravam, dizendo: — Vejam! Não são galileus todos esses que aí estão falando? Então como os ouvimos falar, cada um em nossa própria língua materna? Somos partos, medos, elamitas e os naturais da Mesopotâmia, Judeia, Capadócia, Ponto e Ásia, da Frígia, da Panfília, do Egito e das regiões da Líbia, nas imediações de Cirene, e romanos que aqui residem, tanto judeus como prosélitos, cretenses e árabes. Como os ouvimos falar sobre as grandezas de Deus em nossas próprias línguas? Todos, atônitos e perplexos, perguntavam uns aos outros: — O que será que isso quer dizer? Outros, porém, zombando, diziam: — Estão bêbados! Então Pedro se levantou, junto com os onze, e, erguendo a voz, dirigiu-se à multidão nestes termos: — Homens da Judeia e todos vocês que moram em Jerusalém, tomem conhecimento disto e prestem atenção no que vou dizer. Estes homens não estão bêbados, como vocês estão pensando, porque são apenas nove horas da manhã. Mas o que está acontecendo é o que foi dito por meio do profeta Joel: “E acontecerá nos últimos dias, diz Deus, que derramarei o meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus jovens terão visões, e os seus velhos sonharão. Até sobre os meus servos e sobre as minhas servas derramarei o meu Espírito naqueles dias, e profetizarão. Mostrarei prodígios em cima no céu e sinais embaixo na terra: sangue, fogo e nuvens de fumaça. O sol se transformará em trevas, e a lua, em sangue, antes que venha o grande e glorioso Dia do Senhor. E acontecerá que todo aquele que invocar o nome do Senhor será salvo.”", "ntlh": "Quando chegou o dia de Pentecostes, todos os seguidores de Jesus estavam reunidos no mesmo lugar. De repente, veio do céu um barulho que parecia o de um vento soprando muito forte e esse barulho encheu toda a casa onde estavam sentados. Então todos viram umas coisas parecidas com chamas, que se espalharam como línguas de fogo; e cada pessoa foi tocada por uma dessas línguas. Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, de acordo com o poder que o Espírito dava a cada pessoa. Estavam morando ali em Jerusalém judeus religiosos vindos de todas as nações do mundo. Quando ouviram aquele barulho, uma multidão deles se ajuntou, e todos ficaram muito admirados porque cada um podia entender na sua própria língua o que os seguidores de Jesus estavam dizendo. A multidão ficou admirada e espantada e comentava: — Estas pessoas que estão falando assim são da Galileia! Como é que cada um de nós as ouvimos falar na nossa própria língua? Nós somos da Pártia, da Média, do Elão, da Mesopotâmia, da Judeia, da Capadócia, do Ponto, da província da Ásia, da Frígia, da Panfília, do Egito e das regiões da Líbia que ficam perto de Cirene. Alguns de nós são de Roma. Uns são judeus, e outros, convertidos ao Judaísmo. Alguns são de Creta, e outros, da Arábia. E como é que todos estamos ouvindo essa gente falar em nossa própria língua a respeito das grandes coisas que Deus tem feito? Todos estavam admirados, sem saberem o que pensar, e perguntavam uns aos outros: — O que será que isso quer dizer? Mas outros zombavam, dizendo: — Esse pessoal está bêbado! Então Pedro se levantou, junto com os outros onze apóstolos, e em voz bem alta começou a dizer à multidão: — Meus amigos judeus e todos vocês que moram em Jerusalém, prestem atenção e escutem o que eu vou dizer! Estas pessoas não estão bêbadas, como vocês estão pensando, pois são apenas nove horas da manhã. O que, de fato, está acontecendo é o que o profeta Joel disse: “É isto o que eu vou fazer nos últimos dias — diz Deus: Derramarei o meu Espírito sobre todas as pessoas. Os filhos e as filhas de vocês anunciarão a minha mensagem; os moços terão visões, e os velhos sonharão . Sim, eu derramarei o meu Espírito sobre os meus servos e as minhas servas, e naqueles dias eles também anunciarão a minha mensagem. Em cima, no céu, farei com que apareçam coisas espantosas; e embaixo, na terra, farei milagres. Haverá sangue, e fogo, e nuvens de fumaça; o sol ficará escuro, e a lua se tornará cor de sangue, antes que chegue o grande e glorioso Dia do Senhor. Então todos os que pedirem a ajuda do Senhor serão salvos.”", "nvi": "Chegando o dia de Pentecoste, estavam todos reunidos num só lugar. De repente veio do céu um som, como de um vento muito forte, e encheu toda a casa na qual estavam assentados. E viram o que parecia línguas de fogo, que se separaram e pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo e começaram a falar noutras línguas, conforme o Espírito os capacitava. Havia em Jerusalém judeus, devotos a Deus, vindos de todas as nações do mundo. Ouvindo-se o som, ajuntou-se uma multidão que ficou perplexa, pois cada um os ouvia falar em sua própria língua. Atônitos e maravilhados, eles perguntavam: “Acaso não são galileus todos estes homens que estão falando? Então, como os ouvimos, cada um de nós, em nossa própria língua materna? Partos, medos e elamitas; habitantes da Mesopotâmia, Judeia e Capadócia, do Ponto e da província da Ásia, Frígia e Panfília, Egito e das partes da Líbia próximas a Cirene; visitantes vindos de Roma, tanto judeus como convertidos ao judaísmo; cretenses e árabes. Nós os ouvimos declarar as maravilhas de Deus em nossa própria língua!” Atônitos e perplexos, todos perguntavam uns aos outros: “Que significa isto?” Alguns outros, todavia, zombavam e diziam: “Eles beberam vinho demais”. Então Pedro levantou-se com os Onze e, em alta voz, dirigiu-se à multidão: “Homens da Judeia e todos os que vivem em Jerusalém, deixem-me explicar isto! Ouçam com atenção: estes homens não estão bêbados, como vocês supõem. Ainda são nove horas da manhã! Ao contrário, isto é o que foi predito pelo profeta Joel: “ ‘Nos últimos dias, diz Deus, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os jovens terão visões, os velhos terão sonhos. Sobre os meus servos e as minhas servas derramarei do meu Espírito naqueles dias, e eles profetizarão. Mostrarei maravilhas em cima, no céu, e sinais em baixo, na terra: sangue, fogo e nuvens de fumaça. O sol se tornará em trevas e a lua em sangue, antes que venha o grande e glorioso dia do Senhor. E todo aquele que invocar o nome do Senhor será salvo!’", "acf": "E, CUMPRINDO-SE o dia de Pentecostes, estavam todos concordemente no mesmo lugar; E de repente veio do céu um som, como de um vento veemente e impetuoso, e encheu toda a casa em que estavam assentados. E foram vistas por eles línguas repartidas, como que de fogo, as quais pousaram sobre cada um deles. E todos foram cheios do Espírito Santo, e começaram a falar noutras línguas, conforme o Espírito Santo lhes concedia que falassem. E em Jerusalém estavam habitando judeus, homens religiosos, de todas as nações que estão debaixo do céu. E, quando aquele som ocorreu, ajuntou-se uma multidão, e estava confusa, porque cada um os ouvia falar na sua própria língua. E todos pasmavam e se maravilhavam, dizendo uns aos outros: Pois quê! não são galileus todos esses homens que estão falando? Como, pois, os ouvimos, cada um, na nossa própria língua em que somos nascidos? Partos e medos, elamitas e os que habitam na Mesopotâmia, Judéia, Capadócia, Ponto e Ásia, E Frígia e Panfília, Egito e partes da Líbia, junto a Cirene, e forasteiros romanos, tanto judeus como prosélitos, Cretenses e árabes, todos nós temos ouvido em nossas próprias línguas falar das grandezas de Deus. E todos se maravilhavam e estavam suspensos, dizendo uns para os outros: Que quer isto dizer? E outros, zombando, diziam: Estão cheios de mosto. Pedro, porém, pondo-se em pé com os onze, levantou a sua voz, e disse-lhes: Homens judeus, e todos os que habitais em Jerusalém, seja-vos isto notório, e escutai as minhas palavras. Estes homens não estão embriagados, como vós pensais, sendo a terceira hora do dia. Mas isto é o que foi dito pelo profeta Joel: E nos últimos dias acontecerá, diz Deus, Que do meu Espírito derramarei sobre toda a carne; E os vossos filhos e as vossas filhas profetizarão, Os vossos jovens terão visões, E os vossos velhos terão sonhos; E também do meu Espírito derramarei sobre os meus servos e as minhas servas naqueles dias, e profetizarão; E farei aparecer prodígios em cima, no céu; E sinais em baixo na terra, Sangue, fogo e vapor de fumo. O sol se converterá em trevas, E a lua em sangue, Antes de chegar o grande e glorioso dia do Senhor; E acontecerá que todo aquele que invocar o nome do Senhor será salvo."}}, {"ref": "Ef 4:11-14", "versoes": {"naa": "E ele mesmo concedeu uns para apóstolos, outros para profetas, outros para evangelistas e outros para pastores e mestres, com vistas ao aperfeiçoamento dos santos para o desempenho do seu serviço, para a edificação do corpo de Cristo, até que todos cheguemos à unidade da fé e do pleno conhecimento do Filho de Deus, ao estado de pessoa madura, à medida da estatura da plenitude de Cristo, para que não mais sejamos como crianças, arrastados pelas ondas e levados de um lado para outro por qualquer vento de doutrina, pela artimanha das pessoas, pela astúcia com que induzem ao erro.", "ntlh": "Foi ele quem “deu dons às pessoas”. Ele escolheu alguns para serem apóstolos, outros para profetas, outros para evangelistas e ainda outros para pastores e mestres da Igreja. Ele fez isso para preparar o povo de Deus para o serviço cristão, a fim de construir o corpo de Cristo. Desse modo todos nós chegaremos a ser um na nossa fé e no nosso conhecimento do Filho de Deus. E assim seremos pessoas maduras e alcançaremos a altura espiritual de Cristo. Então não seremos mais como crianças, arrastados pelas ondas e empurrados por qualquer vento de ensinamentos de pessoas falsas. Essas pessoas inventam mentiras e, por meio delas, levam outros para caminhos errados.", "nvi": "E ele designou alguns para apóstolos, outros para profetas, outros para evangelistas, e outros para pastores e mestres, com o fim de preparar os santos para a obra do ministério, para que o corpo de Cristo seja edificado, até que todos alcancemos a unidade da fé e do conhecimento do Filho de Deus, e cheguemos à maturidade, atingindo a medida da plenitude de Cristo. O propósito é que não sejamos mais como crianças, levados de um lado para outro pelas ondas, nem jogados para cá e para lá por todo vento de doutrina e pela astúcia e esperteza de homens que induzem ao erro.", "acf": "E ele mesmo deu uns para apóstolos, e outros para profetas, e outros para evangelistas, e outros para pastores e doutores, Querendo o aperfeiçoamento dos santos, para a obra do ministério, para edificação do corpo de Cristo; Até que todos cheguemos à unidade da fé, e ao conhecimento do Filho de Deus, a homem perfeito, à medida da estatura completa de Cristo, Para que não sejamos mais meninos inconstantes, levados em roda por todo o vento de doutrina, pelo engano dos homens que com astúcia enganam fraudulosamente."}}, {"ref": "Ap 12:17", "versoes": {"naa": "O dragão ficou irado com a mulher e foi travar guerra com o restante da descendência dela, ou seja, os que guardam os mandamentos de Deus e têm o testemunho de Jesus.", "ntlh": "O dragão ficou furioso com a mulher e foi combater contra o resto dos descendentes dela, isto é, aqueles que obedecem aos mandamentos de Deus e são fiéis à verdade revelada por Jesus.", "nvi": "O dragão irou-se contra a mulher e saiu para guerrear contra o restante da sua descendência, os que obedecem aos mandamentos de Deus e se mantêm fiéis ao testemunho de Jesus.", "acf": "E o dragão irou-se contra a mulher, e foi fazer guerra ao remanescente da sua semente, os que guardam os mandamentos de Deus, e têm o testemunho de Jesus Cristo."}}, {"ref": "At 2:36-42", "versoes": {"naa": "— Portanto, toda a casa de Israel esteja absolutamente certa de que a este Jesus, que vocês crucificaram, Deus o fez Senhor e Cristo. Quando ouviram isso, ficaram muito comovidos e perguntaram a Pedro e aos demais apóstolos: — Que faremos, irmãos? Pedro respondeu: — Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para remissão dos seus pecados, e vocês receberão o dom do Espírito Santo. Porque a promessa é para vocês e para os seus filhos, e para todos os que ainda estão longe, isto é, para todos aqueles que o Senhor, nosso Deus, chamar. Com muitas outras palavras deu testemunho e exortava-os, dizendo: — Salvem-se desta geração perversa. Então os que aceitaram a palavra de Pedro foram batizados, havendo um acréscimo naquele dia de quase três mil pessoas. E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações.", "ntlh": "Todo o povo de Israel deve ficar bem certo de que este Jesus que vocês crucificaram é aquele que Deus tornou Senhor e Messias. Quando ouviram isso, todos ficaram muito aflitos e perguntaram a Pedro e aos outros apóstolos: — Irmãos, o que devemos fazer? Pedro respondeu: — Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para que os seus pecados sejam perdoados, e vocês receberão de Deus o Espírito Santo. Pois essa promessa é para vocês, para os seus filhos e para todos os que estão longe, isto é, para todos aqueles que o Senhor, nosso Deus, chamar. Pedro continuou a dar o seu testemunho e, com muitas outras explicações, procurou convencê-los, dizendo: — Saiam do meio dessa gente má e salvem-se! Muitos acreditaram na mensagem de Pedro e foram batizados. Naquele dia quase três mil se juntaram ao grupo dos seguidores de Jesus. E todos continuavam firmes, seguindo os ensinamentos dos apóstolos, vivendo em amor cristão, partindo o pão juntos e fazendo orações.", "nvi": "“Portanto, que todo o Israel fique certo disto: Este Jesus, a quem vocês crucificaram, Deus o fez Senhor e Cristo”. Quando ouviram isso, ficaram aflitos em seu coração e perguntaram a Pedro e aos outros apóstolos: “Irmãos, que faremos?” Pedro respondeu: “Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para perdão dos seus pecados, e receberão o dom do Espírito Santo. Pois a promessa é para vocês, para os seus filhos e para todos os que estão longe, para todos quantos o Senhor, o nosso Deus, chamar”. Com muitas outras palavras os advertia e insistia com eles: “Salvem-se desta geração corrompida!” Os que aceitaram a mensagem foram batizados, e naquele dia houve um acréscimo de cerca de três mil pessoas. Eles se dedicavam ao ensino dos apóstolos e à comunhão, ao partir do pão e às orações.", "acf": "Saiba, pois, com certeza toda a casa de Israel que a esse Jesus, a quem vós crucificastes, Deus o fez Senhor e Cristo. E, ouvindo eles isto, compungiram-se em seu coração, e perguntaram a Pedro e aos demais apóstolos: Que faremos, homens irmãos? E disse-lhes Pedro: Arrependei-vos, e cada um de vós seja batizado em nome de Jesus Cristo, para perdão dos pecados; e recebereis o dom do Espírito Santo; Porque a promessa vos diz respeito a vós, a vossos filhos, e a todos os que estão longe, a tantos quantos Deus nosso Senhor chamar. E com muitas outras palavras isto testificava, e os exortava, dizendo: Salvai-vos desta geração perversa. De sorte que foram batizados os que de bom grado receberam a sua palavra; e naquele dia agregaram-se quase três mil almas, E perseveravam na doutrina dos apóstolos, e na comunhão, e no partir do pão, e nas orações."}}],
+    abertura: {
+      versiculo: "E acontecerá, depois disso, que derramarei o Meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o Meu Espírito naqueles dias",
+      periodo: "12 de dezembro a 18 de dezembro de 2026",
+      resumo: "Verso para memorizar:\n\n“E acontecerá, depois disso, que derramarei o Meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o Meu Espírito naqueles dias” (Jl 2:28, 29).\n\nLeituras da semana:\n\nJl 2:28-32; At 2:1-21; Ef 4:11-14; Ap 12:17; 19:10; At 2:36-42\n\nEm algumas leis, há um dispositivo que estabelece que certa norma deixará automaticamente de vigorar em uma data previamente fixada. Os governos incluem esse tipo de cláusula por vários motivos. Por exemplo, podem aprovar leis que restrinjam certos direitos dos cidadãos em tempos de perigo nacional, mas prever, no próprio texto legal, que essas restrições deixarão de valer em data determinada, restabelecendo os direitos temporariamente suspensos.\n\nSerá que Deus estabeleceu algo semelhante quando o Espírito Santo concedeu, nos tempos antigos, o dom de profecia? Existirá, antes da volta de Jesus, um momento em que esse dom deixará de atuar? Na semana passada, vimos que Deus falou por meio de profetas ao Seu povo em momentos cruciais. Nesta semana, estudaremos o dom profético no tempo do fim – sua função especial e sua permanência –, bem como o papel do ministério profético de Ellen White à medida que a segunda vinda de Cristo se aproxima.",
+      reflexao: "Que Deus nos fale por meio desta lição."
+    },
+    perguntas: [
+      {
+        pergunta: "Leia Joel 2:28-32. O que Deus promete fazer nos últimos dias?",
+        resposta: "Deus promete derramar Seu Espírito sobre toda a humanidade, concedendo visões, sonhos e mensagens proféticas antes do grande e terrível Dia do Senhor.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Atos 2:1-21. Por que Pedro citou Joel no contexto da primeira vinda de Cristo? Que papel a profecia desempenha nessa passagem?",
+        resposta: "Pedro citou Joel para demonstrar que o derramamento do Espírito havia começado a se cumprir, servindo como advertência e apelo ao arrependimento diante da realidade do Messias.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Efésios 4:11-14. Por que Deus concede esses dons à igreja? De que maneira o dom de profecia contribui para o cumprimento dos planos de Deus para a igreja?",
+        resposta: "Deus concede os dons para aperfeiçoar os santos, edificar o corpo de Cristo e evitar enganos doutrinários, conduzindo a igreja à unidade e maturidade na fé.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Apocalipse 12:17. O que é o “testemunho de Jesus”? Compare Apocalipse 19:10 com Apocalipse 22:8, 9.",
+        resposta: "O testemunho de Jesus é a manifestação da Sua própria voz e direção comunicada à igreja por meio do dom de profecia.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Atos 2:36-42. Qual foi a mensagem central do sermão de Pedro no dia de Pentecostes? Como o público reagiu à sua pregação?",
+        resposta: "A mensagem central foi que Jesus, a quem crucificaram, é Senhor e Cristo; comovidos, três mil ouvintes se arrependeram e foram batizados.",
+        versoes: {}
+      },
+    ],
+    dias: [
+      {
+        dia: "Sábado",
+        titulo: "Introdução: Revelações proféticas no tempo do fim",
+        resumo: "Ao contrário de certas leis humanas que contêm prazos determinados de validade, Deus nunca estabeleceu uma data de expiração para a atuação do dom de profecia. Em momentos cruciais da história da salvação, o Senhor sempre levantou mensageiros inspirados para instruir, advertir e guiar Seu povo.\n\nNesta semana, o estudo analisa a função e a permanência do dom profético no cenário escatológico, destacando sua relevância antes do retorno de Cristo e a atuação de Ellen G. White na preparação do remanescente.",
+        perguntas: [
+        ]
+      },
+      {
+        dia: "Domingo",
+        titulo: "A promessa de Joel",
+        resumo: "A profecia de Joel 2:28-32 transcende o tempo histórico de seu autor e se classifica como apocalíptica, empregando sinais cósmicos no Sol e na Lua para indicar a proximidade do Dia do Senhor.\n\nEsses mesmos prodígios foram reafirmados por Jesus e pelo apóstolo João em relação aos momentos que antecedem a segunda vinda de Cristo. Desse modo, o derramamento do Espírito Santo prometido por Joel encontra sua aplicação culminante na preparação dos fiéis nos últimos dias.",
+        perguntas: [
+          {
+            pergunta: "Leia Joel 2:28-32. O que Deus promete fazer nos últimos dias?",
+            resposta: "Deus promete derramar Seu Espírito sobre toda a humanidade, concedendo visões, sonhos e mensagens proféticas antes do grande e terrível Dia do Senhor.",
+            versoes: {"naa": "“E acontecerá, depois disso, que derramarei o meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o meu Espírito naqueles dias. Mostrarei prodígios no céu e na terra: sangue, fogo e colunas de fumaça. O sol se transformará em trevas, e a lua, em sangue, antes que venha o grande e terrível Dia do SENHOR.” E acontecerá que todo aquele que invocar o nome do SENHOR será salvo. Porque, no monte Sião e em Jerusalém, estarão os que forem salvos, como o SENHOR prometeu; e, entre os sobreviventes, aqueles que o SENHOR chamar.", "ntlh": "O SENHOR diz ao seu povo: “Depois disso, eu derramarei o meu Espírito sobre todas as pessoas: os filhos e as filhas de vocês anunciarão a minha mensagem; os velhos sonharão, e os moços terão visões. Até sobre os escravos e as escravas eu derramarei o meu Espírito naqueles dias. Farei com que apareçam coisas espantosas no céu e na terra: haverá sangue, e fogo, e nuvens de fumaça. O sol ficará escuro, e a lua se tornará cor de sangue, antes que chegue o grande e terrível Dia do SENHOR.” Então todo aquele que pedir a ajuda do SENHOR será salvo. Pois o SENHOR prometeu que todos os que não tiverem sido destruídos estarão no monte Sião, em Jerusalém. Aqueles que o SENHOR escolheu serão salvos.", "nvi": "“E, depois disso, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os velhos terão sonhos, os jovens terão visões. Até sobre os servos e as servas derramarei do meu Espírito naqueles dias. Mostrarei maravilhas no céu e na terra: sangue, fogo e nuvens de fumaça. O sol se tornará em trevas, e a lua em sangue, antes que venha o grande e temível dia do SENHOR. E todo aquele que invocar o nome do SENHOR será salvo, pois, conforme prometeu o SENHOR, no monte Sião e em Jerusalém haverá livramento para os sobreviventes, para aqueles a quem o SENHOR chamar.", "acf": "E há de ser que, depois derramarei o meu Espírito sobre toda a carne, e vossos filhos e vossas filhas profetizarão, os vossos velhos terão sonhos, os vossos jovens terão visões. E também sobre os servos e sobre as servas naqueles dias derramarei o meu Espírito. E mostrarei prodígios no céu, e na terra, sangue e fogo, e colunas de fumaça. O sol se converterá em trevas, e a lua em sangue, antes que venha o grande e terrível dia do SENHOR. E há de ser que todo aquele que invocar o nome do SENHOR será salvo; porque no monte Sião e em Jerusalém haverá livramento, assim como disse o SENHOR, e entre os sobreviventes, aqueles que o SENHOR chamar."}
+          },
+        ]
+      },
+      {
+        dia: "Segunda-feira",
+        titulo: "Pentecostes",
+        resumo: "No Pentecostes, Pedro identificou a descida do Espírito Santo como o cumprimento inaugural da profecia de Joel, caracterizando a 'chuva temporã' que fez brotar e fortaleceu a igreja cristã primitiva.\n\nO cumprimento final dessa profecia ocorrerá pouco antes do fim por meio da 'chuva serôdia'. Assim como no ministério apostólico, os profetas do tempo do fim têm a missão de chamar o povo ao arrependimento genuíno e apontar para a salvação exclusiva em Jesus.",
+        perguntas: [
+          {
+            pergunta: "Leia Atos 2:1-21. Por que Pedro citou Joel no contexto da primeira vinda de Cristo? Que papel a profecia desempenha nessa passagem?",
+            resposta: "Pedro citou Joel para demonstrar que o derramamento do Espírito havia começado a se cumprir, servindo como advertência e apelo ao arrependimento diante da realidade do Messias.",
+            versoes: {"naa": "Ao cumprir-se o dia de Pentecostes, estavam todos reunidos no mesmo lugar. De repente, veio do céu um som, como de um vento impetuoso, e encheu toda a casa onde estavam sentados. E apareceram, distribuídas entre eles, línguas, como de fogo, as quais pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, segundo o Espírito lhes concedia que falassem. Estavam morando em Jerusalém judeus, homens piedosos, vindos de todas as nações debaixo do céu. Assim, quando se fez ouvir aquela voz, afluiu a multidão, que foi tomada de perplexidade, porque cada um os ouvia falar na sua própria língua. Estavam atônitos e se admiravam, dizendo: — Vejam! Não são galileus todos esses que aí estão falando? Então como os ouvimos falar, cada um em nossa própria língua materna? Somos partos, medos, elamitas e os naturais da Mesopotâmia, Judeia, Capadócia, Ponto e Ásia, da Frígia, da Panfília, do Egito e das regiões da Líbia, nas imediações de Cirene, e romanos que aqui residem, tanto judeus como prosélitos, cretenses e árabes. Como os ouvimos falar sobre as grandezas de Deus em nossas próprias línguas? Todos, atônitos e perplexos, perguntavam uns aos outros: — O que será que isso quer dizer? Outros, porém, zombando, diziam: — Estão bêbados! Então Pedro se levantou, junto com os onze, e, erguendo a voz, dirigiu-se à multidão nestes termos: — Homens da Judeia e todos vocês que moram em Jerusalém, tomem conhecimento disto e prestem atenção no que vou dizer. Estes homens não estão bêbados, como vocês estão pensando, porque são apenas nove horas da manhã. Mas o que está acontecendo é o que foi dito por meio do profeta Joel: “E acontecerá nos últimos dias, diz Deus, que derramarei o meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus jovens terão visões, e os seus velhos sonharão. Até sobre os meus servos e sobre as minhas servas derramarei o meu Espírito naqueles dias, e profetizarão. Mostrarei prodígios em cima no céu e sinais embaixo na terra: sangue, fogo e nuvens de fumaça. O sol se transformará em trevas, e a lua, em sangue, antes que venha o grande e glorioso Dia do Senhor. E acontecerá que todo aquele que invocar o nome do Senhor será salvo.”", "ntlh": "Quando chegou o dia de Pentecostes, todos os seguidores de Jesus estavam reunidos no mesmo lugar. De repente, veio do céu um barulho que parecia o de um vento soprando muito forte e esse barulho encheu toda a casa onde estavam sentados. Então todos viram umas coisas parecidas com chamas, que se espalharam como línguas de fogo; e cada pessoa foi tocada por uma dessas línguas. Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, de acordo com o poder que o Espírito dava a cada pessoa. Estavam morando ali em Jerusalém judeus religiosos vindos de todas as nações do mundo. Quando ouviram aquele barulho, uma multidão deles se ajuntou, e todos ficaram muito admirados porque cada um podia entender na sua própria língua o que os seguidores de Jesus estavam dizendo. A multidão ficou admirada e espantada e comentava: — Estas pessoas que estão falando assim são da Galileia! Como é que cada um de nós as ouvimos falar na nossa própria língua? Nós somos da Pártia, da Média, do Elão, da Mesopotâmia, da Judeia, da Capadócia, do Ponto, da província da Ásia, da Frígia, da Panfília, do Egito e das regiões da Líbia que ficam perto de Cirene. Alguns de nós são de Roma. Uns são judeus, e outros, convertidos ao Judaísmo. Alguns são de Creta, e outros, da Arábia. E como é que todos estamos ouvindo essa gente falar em nossa própria língua a respeito das grandes coisas que Deus tem feito? Todos estavam admirados, sem saberem o que pensar, e perguntavam uns aos outros: — O que será que isso quer dizer? Mas outros zombavam, dizendo: — Esse pessoal está bêbado! Então Pedro se levantou, junto com os outros onze apóstolos, e em voz bem alta começou a dizer à multidão: — Meus amigos judeus e todos vocês que moram em Jerusalém, prestem atenção e escutem o que eu vou dizer! Estas pessoas não estão bêbadas, como vocês estão pensando, pois são apenas nove horas da manhã. O que, de fato, está acontecendo é o que o profeta Joel disse: “É isto o que eu vou fazer nos últimos dias — diz Deus: Derramarei o meu Espírito sobre todas as pessoas. Os filhos e as filhas de vocês anunciarão a minha mensagem; os moços terão visões, e os velhos sonharão . Sim, eu derramarei o meu Espírito sobre os meus servos e as minhas servas, e naqueles dias eles também anunciarão a minha mensagem. Em cima, no céu, farei com que apareçam coisas espantosas; e embaixo, na terra, farei milagres. Haverá sangue, e fogo, e nuvens de fumaça; o sol ficará escuro, e a lua se tornará cor de sangue, antes que chegue o grande e glorioso Dia do Senhor. Então todos os que pedirem a ajuda do Senhor serão salvos.”", "nvi": "Chegando o dia de Pentecoste, estavam todos reunidos num só lugar. De repente veio do céu um som, como de um vento muito forte, e encheu toda a casa na qual estavam assentados. E viram o que parecia línguas de fogo, que se separaram e pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo e começaram a falar noutras línguas, conforme o Espírito os capacitava. Havia em Jerusalém judeus, devotos a Deus, vindos de todas as nações do mundo. Ouvindo-se o som, ajuntou-se uma multidão que ficou perplexa, pois cada um os ouvia falar em sua própria língua. Atônitos e maravilhados, eles perguntavam: “Acaso não são galileus todos estes homens que estão falando? Então, como os ouvimos, cada um de nós, em nossa própria língua materna? Partos, medos e elamitas; habitantes da Mesopotâmia, Judeia e Capadócia, do Ponto e da província da Ásia, Frígia e Panfília, Egito e das partes da Líbia próximas a Cirene; visitantes vindos de Roma, tanto judeus como convertidos ao judaísmo; cretenses e árabes. Nós os ouvimos declarar as maravilhas de Deus em nossa própria língua!” Atônitos e perplexos, todos perguntavam uns aos outros: “Que significa isto?” Alguns outros, todavia, zombavam e diziam: “Eles beberam vinho demais”. Então Pedro levantou-se com os Onze e, em alta voz, dirigiu-se à multidão: “Homens da Judeia e todos os que vivem em Jerusalém, deixem-me explicar isto! Ouçam com atenção: estes homens não estão bêbados, como vocês supõem. Ainda são nove horas da manhã! Ao contrário, isto é o que foi predito pelo profeta Joel: “ ‘Nos últimos dias, diz Deus, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os jovens terão visões, os velhos terão sonhos. Sobre os meus servos e as minhas servas derramarei do meu Espírito naqueles dias, e eles profetizarão. Mostrarei maravilhas em cima, no céu, e sinais em baixo, na terra: sangue, fogo e nuvens de fumaça. O sol se tornará em trevas e a lua em sangue, antes que venha o grande e glorioso dia do Senhor. E todo aquele que invocar o nome do Senhor será salvo!’", "acf": "E, CUMPRINDO-SE o dia de Pentecostes, estavam todos concordemente no mesmo lugar; E de repente veio do céu um som, como de um vento veemente e impetuoso, e encheu toda a casa em que estavam assentados. E foram vistas por eles línguas repartidas, como que de fogo, as quais pousaram sobre cada um deles. E todos foram cheios do Espírito Santo, e começaram a falar noutras línguas, conforme o Espírito Santo lhes concedia que falassem. E em Jerusalém estavam habitando judeus, homens religiosos, de todas as nações que estão debaixo do céu. E, quando aquele som ocorreu, ajuntou-se uma multidão, e estava confusa, porque cada um os ouvia falar na sua própria língua. E todos pasmavam e se maravilhavam, dizendo uns aos outros: Pois quê! não são galileus todos esses homens que estão falando? Como, pois, os ouvimos, cada um, na nossa própria língua em que somos nascidos? Partos e medos, elamitas e os que habitam na Mesopotâmia, Judéia, Capadócia, Ponto e Ásia, E Frígia e Panfília, Egito e partes da Líbia, junto a Cirene, e forasteiros romanos, tanto judeus como prosélitos, Cretenses e árabes, todos nós temos ouvido em nossas próprias línguas falar das grandezas de Deus. E todos se maravilhavam e estavam suspensos, dizendo uns para os outros: Que quer isto dizer? E outros, zombando, diziam: Estão cheios de mosto. Pedro, porém, pondo-se em pé com os onze, levantou a sua voz, e disse-lhes: Homens judeus, e todos os que habitais em Jerusalém, seja-vos isto notório, e escutai as minhas palavras. Estes homens não estão embriagados, como vós pensais, sendo a terceira hora do dia. Mas isto é o que foi dito pelo profeta Joel: E nos últimos dias acontecerá, diz Deus, Que do meu Espírito derramarei sobre toda a carne; E os vossos filhos e as vossas filhas profetizarão, Os vossos jovens terão visões, E os vossos velhos terão sonhos; E também do meu Espírito derramarei sobre os meus servos e as minhas servas naqueles dias, e profetizarão; E farei aparecer prodígios em cima, no céu; E sinais em baixo na terra, Sangue, fogo e vapor de fumo. O sol se converterá em trevas, E a lua em sangue, Antes de chegar o grande e glorioso dia do Senhor; E acontecerá que todo aquele que invocar o nome do Senhor será salvo."}
+          },
+        ]
+      },
+      {
+        dia: "Terça-feira",
+        titulo: "Dons do Espírito",
+        resumo: "O Espírito Santo concede dons à igreja com o objetivo de edificar a comunidade dos crentes e capacitá-la para a proclamação do evangelho. Entre esses dons, a profecia figura de maneira proeminente em todas as listas de Paulo no Novo Testamento.\n\nO verdadeiro mensageiro de Deus é chamado pelo Senhor, apresenta mensagens em perfeita harmonia com as Escrituras e manifesta frutos divinos em seu viver, constituindo uma proteção indispensável contra os falsos profetas do tempo do fim.",
+        perguntas: [
+          {
+            pergunta: "Leia Efésios 4:11-14. Por que Deus concede esses dons à igreja? De que maneira o dom de profecia contribui para o cumprimento dos planos de Deus para a igreja?",
+            resposta: "Deus concede os dons para aperfeiçoar os santos, edificar o corpo de Cristo e evitar enganos doutrinários, conduzindo a igreja à unidade e maturidade na fé.",
+            versoes: {"naa": "E ele mesmo concedeu uns para apóstolos, outros para profetas, outros para evangelistas e outros para pastores e mestres, com vistas ao aperfeiçoamento dos santos para o desempenho do seu serviço, para a edificação do corpo de Cristo, até que todos cheguemos à unidade da fé e do pleno conhecimento do Filho de Deus, ao estado de pessoa madura, à medida da estatura da plenitude de Cristo, para que não mais sejamos como crianças, arrastados pelas ondas e levados de um lado para outro por qualquer vento de doutrina, pela artimanha das pessoas, pela astúcia com que induzem ao erro.", "ntlh": "Foi ele quem “deu dons às pessoas”. Ele escolheu alguns para serem apóstolos, outros para profetas, outros para evangelistas e ainda outros para pastores e mestres da Igreja. Ele fez isso para preparar o povo de Deus para o serviço cristão, a fim de construir o corpo de Cristo. Desse modo todos nós chegaremos a ser um na nossa fé e no nosso conhecimento do Filho de Deus. E assim seremos pessoas maduras e alcançaremos a altura espiritual de Cristo. Então não seremos mais como crianças, arrastados pelas ondas e empurrados por qualquer vento de ensinamentos de pessoas falsas. Essas pessoas inventam mentiras e, por meio delas, levam outros para caminhos errados.", "nvi": "E ele designou alguns para apóstolos, outros para profetas, outros para evangelistas, e outros para pastores e mestres, com o fim de preparar os santos para a obra do ministério, para que o corpo de Cristo seja edificado, até que todos alcancemos a unidade da fé e do conhecimento do Filho de Deus, e cheguemos à maturidade, atingindo a medida da plenitude de Cristo. O propósito é que não sejamos mais como crianças, levados de um lado para outro pelas ondas, nem jogados para cá e para lá por todo vento de doutrina e pela astúcia e esperteza de homens que induzem ao erro.", "acf": "E ele mesmo deu uns para apóstolos, e outros para profetas, e outros para evangelistas, e outros para pastores e doutores, Querendo o aperfeiçoamento dos santos, para a obra do ministério, para edificação do corpo de Cristo; Até que todos cheguemos à unidade da fé, e ao conhecimento do Filho de Deus, a homem perfeito, à medida da estatura completa de Cristo, Para que não sejamos mais meninos inconstantes, levados em roda por todo o vento de doutrina, pelo engano dos homens que com astúcia enganam fraudulosamente."}
+          },
+        ]
+      },
+      {
+        dia: "Quarta-feira",
+        titulo: "O remanescente do tempo do fim",
+        resumo: "O livro do Apocalipse aponta duas marcas essenciais da igreja remanescente nos últimos dias: a fidelidade aos Dez Mandamentos de Deus — incluindo o sábado — e a posse do 'testemunho de Jesus'.\n\nA comparação entre Apocalipse 19:10 e 22:8-9 deixa explícito que o testemunho de Jesus equivale ao espírito de profecia. Isso confirma que Cristo Se comunica diretamente com Seu povo no fim dos tempos por meio do ministério profético.",
+        perguntas: [
+          {
+            pergunta: "Leia Apocalipse 12:17. O que é o “testemunho de Jesus”? Compare Apocalipse 19:10 com Apocalipse 22:8, 9.",
+            resposta: "O testemunho de Jesus é a manifestação da Sua própria voz e direção comunicada à igreja por meio do dom de profecia.",
+            versoes: {"naa": "O dragão ficou irado com a mulher e foi travar guerra com o restante da descendência dela, ou seja, os que guardam os mandamentos de Deus e têm o testemunho de Jesus.", "ntlh": "O dragão ficou furioso com a mulher e foi combater contra o resto dos descendentes dela, isto é, aqueles que obedecem aos mandamentos de Deus e são fiéis à verdade revelada por Jesus.", "nvi": "O dragão irou-se contra a mulher e saiu para guerrear contra o restante da sua descendência, os que obedecem aos mandamentos de Deus e se mantêm fiéis ao testemunho de Jesus.", "acf": "E o dragão irou-se contra a mulher, e foi fazer guerra ao remanescente da sua semente, os que guardam os mandamentos de Deus, e têm o testemunho de Jesus Cristo."}
+          },
+        ]
+      },
+      {
+        dia: "Quinta-feira",
+        titulo: "Manifestações atuais",
+        resumo: "O Pentecostes antecipou em menor escala o poder do derramamento final do Espírito Santo sob a chuva serôdia, cujo objetivo é preparar uma igreja missionária e amadurecer os campos para a colheita.\n\nAs manifestações proféticas legítimas dos últimos dias se distinguem por exaltar a Cristo, convocar ao arrependimento e motivar a missão. Essas três características definiram com clareza todo o ministério exercido por Ellen G. White.",
+        perguntas: [
+          {
+            pergunta: "Leia Atos 2:36-42. Qual foi a mensagem central do sermão de Pedro no dia de Pentecostes? Como o público reagiu à sua pregação?",
+            resposta: "A mensagem central foi que Jesus, a quem crucificaram, é Senhor e Cristo; comovidos, três mil ouvintes se arrependeram e foram batizados.",
+            versoes: {"naa": "— Portanto, toda a casa de Israel esteja absolutamente certa de que a este Jesus, que vocês crucificaram, Deus o fez Senhor e Cristo. Quando ouviram isso, ficaram muito comovidos e perguntaram a Pedro e aos demais apóstolos: — Que faremos, irmãos? Pedro respondeu: — Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para remissão dos seus pecados, e vocês receberão o dom do Espírito Santo. Porque a promessa é para vocês e para os seus filhos, e para todos os que ainda estão longe, isto é, para todos aqueles que o Senhor, nosso Deus, chamar. Com muitas outras palavras deu testemunho e exortava-os, dizendo: — Salvem-se desta geração perversa. Então os que aceitaram a palavra de Pedro foram batizados, havendo um acréscimo naquele dia de quase três mil pessoas. E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações.", "ntlh": "Todo o povo de Israel deve ficar bem certo de que este Jesus que vocês crucificaram é aquele que Deus tornou Senhor e Messias. Quando ouviram isso, todos ficaram muito aflitos e perguntaram a Pedro e aos outros apóstolos: — Irmãos, o que devemos fazer? Pedro respondeu: — Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para que os seus pecados sejam perdoados, e vocês receberão de Deus o Espírito Santo. Pois essa promessa é para vocês, para os seus filhos e para todos os que estão longe, isto é, para todos aqueles que o Senhor, nosso Deus, chamar. Pedro continuou a dar o seu testemunho e, com muitas outras explicações, procurou convencê-los, dizendo: — Saiam do meio dessa gente má e salvem-se! Muitos acreditaram na mensagem de Pedro e foram batizados. Naquele dia quase três mil se juntaram ao grupo dos seguidores de Jesus. E todos continuavam firmes, seguindo os ensinamentos dos apóstolos, vivendo em amor cristão, partindo o pão juntos e fazendo orações.", "nvi": "“Portanto, que todo o Israel fique certo disto: Este Jesus, a quem vocês crucificaram, Deus o fez Senhor e Cristo”. Quando ouviram isso, ficaram aflitos em seu coração e perguntaram a Pedro e aos outros apóstolos: “Irmãos, que faremos?” Pedro respondeu: “Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para perdão dos seus pecados, e receberão o dom do Espírito Santo. Pois a promessa é para vocês, para os seus filhos e para todos os que estão longe, para todos quantos o Senhor, o nosso Deus, chamar”. Com muitas outras palavras os advertia e insistia com eles: “Salvem-se desta geração corrompida!” Os que aceitaram a mensagem foram batizados, e naquele dia houve um acréscimo de cerca de três mil pessoas. Eles se dedicavam ao ensino dos apóstolos e à comunhão, ao partir do pão e às orações.", "acf": "Saiba, pois, com certeza toda a casa de Israel que a esse Jesus, a quem vós crucificastes, Deus o fez Senhor e Cristo. E, ouvindo eles isto, compungiram-se em seu coração, e perguntaram a Pedro e aos demais apóstolos: Que faremos, homens irmãos? E disse-lhes Pedro: Arrependei-vos, e cada um de vós seja batizado em nome de Jesus Cristo, para perdão dos pecados; e recebereis o dom do Espírito Santo; Porque a promessa vos diz respeito a vós, a vossos filhos, e a todos os que estão longe, a tantos quantos Deus nosso Senhor chamar. E com muitas outras palavras isto testificava, e os exortava, dizendo: Salvai-vos desta geração perversa. De sorte que foram batizados os que de bom grado receberam a sua palavra; e naquele dia agregaram-se quase três mil almas, E perseveravam na doutrina dos apóstolos, e na comunhão, e no partir do pão, e nas orações."}
+          },
+        ]
+      },
+      {
+        dia: "Sexta-feira",
+        titulo: "Compromisso com a missão",
+        resumo: "A finalidade essencial dos dons espirituais e do dom profético é impulsionar os crentes a um compromisso inabalável com a proclamação das três mensagens angélicas, mantendo a cruz de Cristo no centro de cada verdade ensinada.\n\nSatanás busca neutralizar a influência do Espírito de Profecia semeando desconfiança ou tentando tornar os escritos de Ellen White esquecidos. A igreja é fortalecida quando cada membro estuda essas mensagens e se engaja ativamente no salvamento de almas.",
+        perguntas: [
+        ]
+      },
+    ]
+  },
+  {
     id: 11,
     titulo: "Manifestação profética em momentos decisivos",
     data: "5 de Dezembro de 2026",
@@ -132,7 +251,320 @@ const LICOES = [
         perguntas: [
         ]
       },
-    ]
+    ],
+    estudoProfessor: {
+      "titulo": "Manifestação profética em momentos decisivos",
+      "subtitulo": "",
+      "versoChave": "Certamente o Senhor Deus não fará coisa alguma sem primeiro revelar o seu segredo aos seus servos os profetas (Amós 3:7)",
+      "objetivo": "Compreender como Deus levanta profetas em momentos de crise histórica para advertir, orientar e trazer esperança ao Seu povo.",
+      "slides": [
+        {
+          "numero": 1,
+          "rotulo": "Capa: Manifestação Profética em Momentos Decisivos",
+          "titulo": "Introdução à Revelação Divina na História — Amós 3:7",
+          "subtitulo": "",
+          "topicos": [
+            "Verso-Chave: Certamente o Senhor Deus não fará coisa alguma sem primeiro revelar o seu segredo aos seus servos os profetas (Amós 3:7)",
+            "Objetivo da Aula: Compreender como Deus levanta profetas em momentos de crise histórica para advertir, orientar e trazer esperança ao Seu povo.",
+            "Deus revela antecipadamente Seus planos de salvação e juízo por meio de Seus profetas para preparar a humanidade com profundo amor.",
+            "A manifestação profética atua como um farol de orientação espiritual que guia a igreja em épocas de crise moral e apostasia generalizada.",
+            "O chamado profético não busca produzir pavor no coração humano, mas desperta a consciência para a necessidade urgente de conversão.",
+            "Estudar as intervenções divinas no passado fortalece a nossa confiança nas promessas para os eventos finais da história da salvação."
+          ],
+          "nota": "Apresente o tema enfatizando que a profecia é uma expressão da graça de Deus para salvar o ser humano."
+        },
+        {
+          "numero": 2,
+          "rotulo": "Aprofundamento Introdutório: O Propósito das Advertências",
+          "titulo": "O Princípio da Misericórdia Antes do Juízo — Gênesis 6:13",
+          "subtitulo": "",
+          "topicos": [
+            "As advertências divinas enviadas ao povo jamais constituem ameaças vazias, mas oportunidades preciosas para buscar o arrependimento.",
+            "Ignorar a mensagem profética não impede a chegada da tempestade, mas deixa a vida vulnerável diante dos perigos iminentes do mal.",
+            "Deus revela o perigo futuro enquanto ainda subsiste o tempo de salvação, demonstrando Sua paciência incondicional para com o pecador.",
+            "A voz profética chama o povo a abandonar a indiferença espiritual e a retornar à aliança sagrada estabelecida com o Criador dos céus."
+          ],
+          "nota": "Explique aos alunos que o aviso prévio de Deus reflete Seu amor e desejo supremo de redimir e proteger."
+        },
+        {
+          "numero": 3,
+          "rotulo": "Noé e a Advertência do Dilúvio",
+          "titulo": "Pregação de Justiça em Tempos de Corrupção — 2 Pedro 2:5",
+          "subtitulo": "",
+          "topicos": [
+            "Diante da degradação moral da sociedade antediluviana, Deus levantou Noé como um pregoeiro fiel da justiça para anunciar o juízo.",
+            "A construção da arca serviu como um sermão visível e contínuo que demonstrava a fé prática e a certeza na palavra revelada por Deus.",
+            "Durante cento e vinte anos a graça divina foi oferecida a toda aquela geração corrompida, mas a grande maioria rejeitou o apelo.",
+            "A história do dilúvio une juízo e misericórdia, comprovando que o Criador leva o pecado a sério e providencia um caminho de salvação."
+          ],
+          "nota": "Destaque como a mensagem de Noé era uma oferta de salvação acessível a todos os contemporâneos."
+        },
+        {
+          "numero": 4,
+          "rotulo": "A Fé Prática e a Obediência de Noé",
+          "titulo": "A Construção da Arca pela Fé Reverente — Hebreus 11:7",
+          "subtitulo": "",
+          "topicos": [
+            "Movido por santo temor, Noé executou minuciosamente todas as ordens divinas, preparando a arca para a preservação de sua família.",
+            "A fidelidade de Noé em meio ao escárnio demonstra que a fé verdadeira não se limita ao discurso, mas se traduz em ações obedientes.",
+            "Embora apenas oito pessoas tenham entrado na embarcação, o testemunho profético de Noé garantiu a continuidade da raça humana.",
+            "O exemplo antediluviano antecipa o tempo do fim, em que a igreja deve anunciar o juízo final e convidar o mundo ao refúgio seguro."
+          ],
+          "nota": "Ressalte a importância da obediência estrita às instruções de Deus como demonstração de fé autêntica."
+        },
+        {
+          "numero": 5,
+          "rotulo": "Débora e a Liderança em Tempos de Opressão",
+          "titulo": "Uma Profetisa e Juíza Levanta-se em Israel — Juízes 4:4",
+          "subtitulo": "",
+          "topicos": [
+            "No conturbado período dos juízes, marcado pela apostasia e opressão cananeia, Deus escolheu Débora para liderar e julgar o povo.",
+            "A liderança de Débora caracterizou-se pelo encorajamento espiritual, transmitindo a mensagem divina com coragem e convicção firme.",
+            "Ao chamar Baraque para o combate, a profetisa fortaleceu a confiança da nação na promessa de que o Senhor pelejaria por Israel.",
+            "A atuação de Débora comprova que Deus capacita Seus mensageiros para trazer direção estratégica e renovar a esperança nas crises."
+          ],
+          "nota": "Sublinhe como a autoridade profética de Débora despertou a coragem e a unidade do povo de Deus."
+        },
+        {
+          "numero": 6,
+          "rotulo": "A Vitória Espiritual e o Cântico de Débora",
+          "titulo": "A Glória do Livramento Pertence ao Senhor — Juízes 4:14",
+          "subtitulo": "",
+          "topicos": [
+            "Ao declarar que o Senhor ia à frente de Baraque, Débora inspirou o exército a marchar com fé contra os novecentos carros de ferro.",
+            "A vitória militar sobre as forças opressoras de Sísera foi reconhecida como um ato soberano do poder e da intervenção de Deus.",
+            "Proclamando-se mãe em Israel, Débora demonstrou cuidado maternal e zelo pela proteção espiritual e física de sua comunidade.",
+            "O cântico de vitória de Débora atribui toda a honra e o louvor ao Senhor, ensinando a igreja a reconhecer a libertação divina."
+          ],
+          "nota": "Mostre aos participantes a diferença entre a liderança que busca prestígio e a liderança que exalta a Deus."
+        },
+        {
+          "numero": 7,
+          "rotulo": "O Ciclo Repetitivo da Apostasia nos Juízes",
+          "titulo": "A Infidelidade Humana e a Compaixão Divina — Juízes 2:16",
+          "subtitulo": "",
+          "topicos": [
+            "A história dos juízes revela um padrão doloroso: o povo abandonava a Deus, sofria opressão inimiga e clamava por libertação.",
+            "Deus em Sua infinita misericórdia suscitava libertadores para socorrer Israel, mas após a morte do juiz a nação reincidia no erro.",
+            "O problema central das crises de Israel não era político ou militar, mas uma decadência espiritual provocada pela idolatria.",
+            "Os profetas atuavam para diagnosticar a causa do pecado, conclamando o povo a romper o ciclo da infidelidade de forma duradoura."
+          ],
+          "nota": "Analise com a classe as etapas do ciclo de juízes e a necessidade de uma transformação interior genuína."
+        },
+        {
+          "numero": 8,
+          "rotulo": "Elias e o Confronto com a Idolatria",
+          "titulo": "O Desafio à Consciência e Lealdade Dividida — 1 Reis 18:21",
+          "subtitulo": "",
+          "topicos": [
+            "Durante o reinado de Acabe e Jezabel, a adoração ao falso deus Baal foi promovida, gerando uma crise espiritual sem precedentes.",
+            "Elias confrontou a indecisão do povo no Monte Carmelo, questionando até quando oscilariam entre duas opiniões antagônicas.",
+            "A seca prolongada anunciada por Elias demonstrou que Baal era impotente e que somente o Senhor governa as forças da natureza.",
+            "A voz profética de Elias convocou a nação a uma escolha radical, revelando que Deus não aceita uma adoração dividida ou morna."
+          ],
+          "nota": "Discuta os perigos da neutralidade espiritual em momentos em que a verdade de Deus é desafiada."
+        },
+        {
+          "numero": 9,
+          "rotulo": "O Fogo do Céu e o Arrependimento Nacional",
+          "titulo": "A Manifestação do Poder do Deus Verdadeiro — 1 Reis 18:39",
+          "subtitulo": "",
+          "topicos": [
+            "Após a oração fervorosa do profeta Elias, o fogo divino desceu dos céus e consumiu completamente o sacrifício e a água do altar.",
+            "Diante desse milagre inquestionável, o povo prostrou-se em terra e confessou com júbilo que somente o Senhor é o Deus verdadeiro.",
+            "A manifestação no Monte Carmelo não visava exaltar a pessoa de Elias, mas conduzir a nação ao sincero arrependimento e fé.",
+            "O exemplo de Elias inspira a igreja a restaurar a verdadeira adoração e a proclamar a mensagem de Deus sem temer oposições."
+          ],
+          "nota": "Enfatize que a intervenção profética busca restaurar o relacionamento correto entre Deus e Seu povo."
+        },
+        {
+          "numero": 10,
+          "rotulo": "Profetas no Exílio e a Iniquidade do Povo",
+          "titulo": "As Iniquidades Separavam a Nação de Deus — Isaías 59:2",
+          "subtitulo": "",
+          "topicos": [
+            "O profeta Isaías explicou que a mão de Deus não estava encolhida para salvar, mas os pecados do povo criavam profunda separação.",
+            "A exploração dos pobres, a violência e a religiosidade superficial provocaram a ruína nacional e a perda da proteção divina.",
+            "Mesmo diante das advertências persistentes de múltiplos profetas, o povo recusou-se a ouvir e acabou colhendo o cativeiro.",
+            "A mensagem profética expõe a crise espiritual com transparência, ao mesmo tempo em que oferece o caminho da restauração."
+          ],
+          "nota": "Esclareça que o cativeiro não foi ausência de aviso, mas fruto da rejeição obstinada da Palavra."
+        },
+        {
+          "numero": 11,
+          "rotulo": "A Paciência Divina e a Esperança na Restauração",
+          "titulo": "Advertências pelo Espírito Mediante os Profetas — Neemias 9:30",
+          "subtitulo": "",
+          "topicos": [
+            "Neemias recordou que o Senhor suportou pacientemente Israel por muitos anos, enviando mensageiros para guiar o povo de volta.",
+            "No cativeiro babilônico, profetas como Ezequiel e Daniel continuaram transmitindo visões de esperança e renovação espiritual.",
+            "A visão dos ossos secos revelou a capacidade de Deus para ressuscitar uma nação desamparada e devolver-lhe a vida e a missão.",
+            "A história do exílio comprova que a disciplina de Deus visa à restauração e que Sua graça permanece ativa para os arrependidos."
+          ],
+          "nota": "Mostre como as profecias do exílio confortaram o povo e garantiram o cumprimento dos planos divinos."
+        },
+        {
+          "numero": 12,
+          "rotulo": "João e as Visões Apocalípticas em Patmos",
+          "titulo": "A Revelação de Jesus Cristo para o Povo — Apocalipse 1:1",
+          "subtitulo": "",
+          "topicos": [
+            "Exilado na ilha de Patmos por causa de sua fidelidade, o apóstolo João recebeu visões proféticas sobre o desfecho da história.",
+            "O livro do Apocalipse foi concedido para revelar a soberania de Cristo e encorajar a igreja perseguida do primeiro século.",
+            "As visões de João confirmaram que o Senhor dirige os eventos mundiais e assegura a vitória final do Seu povo remanescente.",
+            "A voz profética no tempo de espera consola os fiéis, garantindo que as tribulações presentes não anulam as promessas eternas."
+          ],
+          "nota": "Explique que as visões apocalípticas fortaleceram a esperança dos cristãos sob intensa perseguição."
+        },
+        {
+          "numero": 13,
+          "rotulo": "A Bem-Aventurança e a Esperança da Segunda Vinda",
+          "titulo": "Guarda da Palavra e a Segunda Vinda de Cristo — Apocalipse 1:3",
+          "subtitulo": "",
+          "topicos": [
+            "O texto apocalíptico declara bem-aventurados aqueles que leem, ouvem e guardam as orientações da mensagem profética divina.",
+            "A profecia não foi dada para alimentar especulações estéreis, mas para moldar a conduta e o testemunho diário dos cristãos.",
+            "A promessa de que Cristo retornará sobre as nuvens constitui o alicerce da esperança que sustenta a igreja nas provações.",
+            "Enquanto aguarda a vinda gloriosa do Rei, o povo de Deus exerce sua vocação sacerdotal, compartilhando a verdade com o mundo."
+          ],
+          "nota": "Incentive os alunos a buscarem o cumprimento prático das profecias em sua vida devocional e comunitária."
+        },
+        {
+          "numero": 14,
+          "rotulo": "O Desapontamento de 1844 e a Voz de Ellen White",
+          "titulo": "A Necessidade de Profetizar Novamente — Apocalipse 10:11",
+          "subtitulo": "",
+          "topicos": [
+            "Após o grande desapontamento de 1844, os crentes enfrentaram profunda perplexidade quanto à interpretação profética de Daniel.",
+            "Deus chamou a jovem mensageira Ellen White para confortar o grupo desapontado e esclarecer a purificação do santuário celestial.",
+            "A primeira visão da mensageira trouxe luz e consolo, mostrando que o caminho dos pioneiros estava guiado pela providência.",
+            "O ministério profético no movimento adventista reafirmou os pilares doutrinários e direcionou a igreja à missão global."
+          ],
+          "nota": "Apresente o surgimento do dom profético moderno como resposta graciosa de Deus para guiar o remanescente."
+        },
+        {
+          "numero": 15,
+          "rotulo": "Publicações e Organização na Igreja Adventista",
+          "titulo": "A Ordem e a Difusão da Mensagem de Saúde — 1 Coríntios 14:40",
+          "subtitulo": "",
+          "topicos": [
+            "Orientada por visões proféticas, a igreja iniciou a obra de publicações, transformando pequenos panfletos em missão mundial.",
+            "Ellen White atuou firmemente para que o movimento se organizasse de forma sólida, evitando a desordem e o individualismo.",
+            "A importante visão sobre a reforma de saúde em 1863 estabeleceu o estilo de vida saudável como parte integrante da mensagem adventista.",
+            "A estrutura organizacional e as instituições de saúde surgiram como frutos diretos da orientação do espírito de profecia."
+          ],
+          "nota": "Destaque o impacto transformador das visões de Ellen White no desenvolvimento institucional da denominação."
+        },
+        {
+          "numero": 16,
+          "rotulo": "Educação Cristã e a Mensagem de Salvação pela Fé",
+          "titulo": "O Cuidado com o Corpo e a Mente — 1 Coríntios 6:19",
+          "subtitulo": "",
+          "topicos": [
+            "O dom profético impulsionou a criação do sistema educacional adventista, visando ao desenvolvimento físico, mental e espiritual.",
+            "Na historicamente marcante conferência de 1888, Ellen White apoiou com vigor a mensagem preciosa da salvação pela graça mediante a fé em Cristo.",
+            "Os escritos inspirados ajudaram a equilibrar a teologia adventista, removendo tendências legalistas e exaltando o Salvador.",
+            "O ministério profético moderno atua como um farol permanente que amplia a compreensão da Bíblia e direciona a vida cristã."
+          ],
+          "nota": "Enfatize o papel dos escritos de Ellen White em centralizar o amor de Cristo na experiência doutrinária."
+        },
+        {
+          "numero": 17,
+          "rotulo": "Síntese da Manifestação Profética nas Crises",
+          "titulo": "O Testemunho de Jesus no Tempo do Fim — Apocalipse 19:10",
+          "subtitulo": "",
+          "topicos": [
+            "Do dilúvio de Noé aos dias atuais, a manifestação profética é a evidência contínua do cuidado de Deus por Seu povo em crise.",
+            "Os profetas atuavam para advertir contra o pecado, conclamar ao arrependimento e fortalecer a esperança nas promessas divinas.",
+            "A Bíblia sagrada permanece como a única norma de fé e prática, enquanto o dom profético guia a igreja na aplicação da verdade.",
+            "Acolher as mensagens inspiradas produz estabilidade espiritual e capacita os crentes para enfrentar as provações finais."
+          ],
+          "nota": "Recapitule os principais marcos proféticos estudados ao longo da semana, ressaltando a fidelidade de Deus."
+        },
+        {
+          "numero": 18,
+          "rotulo": "Conclusão e Apelo à Fidelidade Profética",
+          "titulo": "Crer no Senhor e Confiar em Seus Profetas — 2 Crônicas 20:20",
+          "subtitulo": "",
+          "topicos": [
+            "A exortação bíblica nos convida a crer firmemente no Senhor nosso Deus para estarmos seguros e confiarmos em Seus profetas.",
+            "A resposta sincera ao apelo profético exige uma decisão pessoal de renunciar ao pecado e viver em obediência à Palavra divina.",
+            "Diante de todos os desafios do tempo presente, somos chamados a manter o altar da comunhão diária aceso em nossos corações.",
+            "Unamo-nos na proclamação da última mensagem de advertência, aguardando com fé e alegria a gloriosa vinda de Nosso Senhor."
+          ],
+          "nota": "Faça um apelo fervoroso para que cada membro renove seu compromisso com a Palavra de Deus e a voz profética."
+        }
+      ],
+      "aprofundamentos": [
+        {
+          "titulo": "O Princípio Divino da Advertência e Misericórdia Profética",
+          "texto": "Ao longo de toda a narrativa bíblica, a manifestação profética revela-se como um ato soberano da misericórdia de Deus em momentos de profunda crise e transição histórica. Diante do avanço do pecado e do esfacelamento espiritual, o Criador jamais abandona a humanidade à própria sorte ou à destruição repentina sem antes erguer atalaias fiéis. A voz dos profetas surge não para semear pânico ou desespero, mas para declarar os propósitos divinos, desmascarar a ilusão da impunidade e oferecer uma oportunidade concreta e graciosa de arrependimento e salvação.\n\nO exemplo antediluviano é paradigmático para a compreensão do método divino de atuação. Nos dias de Noé, quando a corrupção e a violência haviam tomado conta da terra, Deus não executou o juízo sem antes conceder um longo período de graça e advertência. Durante cento e vinte anos, o pregador da justiça anunciou o perigo iminente e demonstrou sua fé na construção da arca. Cada martelada e cada palavra proclamada constituíam um apelo de amor para que aquela geração se voltasse para Deus e encontrasse refúgio seguro antes que a tempestade desabasse sobre a terra.\n\nA mensagem profética permanece, portanto, como uma expressão tangível da paciência divina em todas as épocas. Deus revela o perigo futuro enquanto ainda subsiste o tempo de salvação, para que a decisão humana seja motivada pela consciência e pela fé. A rejeição da mensagem inspirada não impede o cumprimento do juízo, mas deixa a alma indefesa e vulnerável. Ao compreender esse princípio, a igreja moderna reconhece a urgência de dar ouvidos às advertências de Deus e proclama com vigor o último convite de misericórdia ao mundo antes da vinda do Salvador.",
+          "paragrafos": [
+            "Ao longo de toda a narrativa bíblica, a manifestação profética revela-se como um ato soberano da misericórdia de Deus em momentos de profunda crise e transição histórica. Diante do avanço do pecado e do esfacelamento espiritual, o Criador jamais abandona a humanidade à própria sorte ou à destruição repentina sem antes erguer atalaias fiéis. A voz dos profetas surge não para semear pânico ou desespero, mas para declarar os propósitos divinos, desmascarar a ilusão da impunidade e oferecer uma oportunidade concreta e graciosa de arrependimento e salvação.",
+            "O exemplo antediluviano é paradigmático para a compreensão do método divino de atuação. Nos dias de Noé, quando a corrupção e a violência haviam tomado conta da terra, Deus não executou o juízo sem antes conceder um longo período de graça e advertência. Durante cento e vinte anos, o pregador da justiça anunciou o perigo iminente e demonstrou sua fé na construção da arca. Cada martelada e cada palavra proclamada constituíam um apelo de amor para que aquela geração se voltasse para Deus e encontrasse refúgio seguro antes que a tempestade desabasse sobre a terra.",
+            "A mensagem profética permanece, portanto, como uma expressão tangível da paciência divina em todas as épocas. Deus revela o perigo futuro enquanto ainda subsiste o tempo de salvação, para que a decisão humana seja motivada pela consciência e pela fé. A rejeição da mensagem inspirada não impede o cumprimento do juízo, mas deixa a alma indefesa e vulnerável. Ao compreender esse princípio, a igreja moderna reconhece a urgência de dar ouvidos às advertências de Deus e proclama com vigor o último convite de misericórdia ao mundo antes da vinda do Salvador."
+          ]
+        },
+        {
+          "titulo": "O Papel Maternal e a Liderança Espiritual de Débora",
+          "texto": "No conturbado período dos juízes, marcado pela instabilidade política e pela constante apostasia espiritual de Israel, a intervenção divina manifestou-se de maneira singular por meio da profetisa Débora. Diante de uma forte opressão cananeia comandada por Sísera e seus novecentos carros de ferro, o povo encontrava-se desanimado e sem forças espirituais para reagir. Foi nesse cenário de crise nacional que Deus levantou uma mulher dotada de sabedoria, discernimento profético e coragem inabalável para julgar a nação e restaurar a confiança no Senhor.\n\nA liderança de Débora destacou-se por não buscar o prestígio pessoal ou a concentração de poder, mas por direcionar o povo à dependência do Deus vivo. Ao convocar o comandante Baraque, a profetisa transmitiu a ordem divina para reunir os dez mil homens de guerra e assegurou-lhe que o Senhor pelejaria à frente do exército. Sua presença no campo de batalha e sua convicção inspiraram os soldados a confiarem na promessa divina, demonstrando que a autoridade profética verdadeira desperta a coragem, une a comunidade e conduz os crentes a reconhecerem a atuação do Altíssimo.\n\nDenominada no relato bíblico como mãe em Israel, Débora exerceu seu ministério com zelo maternal, protegendo os desamparados e restabelecendo o culto puro ao Criador. O cântico de vitória entoado após a libertação atribuiu toda a glória ao Senhor, ensinando que o braço humano é incapaz de alcançar o livramento sem o auxílio do céu. O exemplo de Débora testemunha que Deus capacita Seus mensageiros com sabedoria estratégica para encorajar a igreja em épocas de perplexidade, mostrando que a fidelidade à voz inspirada transforma crises aparentes em triunfos da graça.",
+          "paragrafos": [
+            "No conturbado período dos juízes, marcado pela instabilidade política e pela constante apostasia espiritual de Israel, a intervenção divina manifestou-se de maneira singular por meio da profetisa Débora. Diante de uma forte opressão cananeia comandada por Sísera e seus novecentos carros de ferro, o povo encontrava-se desanimado e sem forças espirituais para reagir. Foi nesse cenário de crise nacional que Deus levantou uma mulher dotada de sabedoria, discernimento profético e coragem inabalável para julgar a nação e restaurar a confiança no Senhor.",
+            "A liderança de Débora destacou-se por não buscar o prestígio pessoal ou a concentração de poder, mas por direcionar o povo à dependência do Deus vivo. Ao convocar o comandante Baraque, a profetisa transmitiu a ordem divina para reunir os dez mil homens de guerra e assegurou-lhe que o Senhor pelejaria à frente do exército. Sua presença no campo de batalha e sua convicção inspiraram os soldados a confiarem na promessa divina, demonstrando que a autoridade profética verdadeira desperta a coragem, une a comunidade e conduz os crentes a reconhecerem a atuação do Altíssimo.",
+            "Denominada no relato bíblico como mãe em Israel, Débora exerceu seu ministério com zelo maternal, protegendo os desamparados e restabelecendo o culto puro ao Criador. O cântico de vitória entoado após a libertação atribuiu toda a glória ao Senhor, ensinando que o braço humano é incapaz de alcançar o livramento sem o auxílio do céu. O exemplo de Débora testemunha que Deus capacita Seus mensageiros com sabedoria estratégica para encorajar a igreja em épocas de perplexidade, mostrando que a fidelidade à voz inspirada transforma crises aparentes em triunfos da graça."
+          ]
+        },
+        {
+          "titulo": "O Confronto no Carmelo e o Chamado ao Arrependimento",
+          "texto": "A crise espiritual instalada em Israel durante o reinado do rei Acabe e da rainha Jezabel representou um dos momentos mais sombrios da história da monarquia bíblica. A introdução oficial do culto ao falso deus Baal, apoiada pela corte, promoveu uma apostasia generalizada e a perseguição sistemática aos servos do Senhor. O povo vivia em uma trágica oscilação, tentando harmonizar a adoração a Deus com as práticas pagãs da época, acreditando ser possível manter uma lealdade dividida entre o Criador das águas e a divindade considerada controladora da chuva.\n\nNesse ambiente de degradação moral, Deus chamou o profeta Elias para confrontar duramente a idolatria e conclamar a nação à tomada de decisão. No dramático episódio do Monte Carmelo, Elias desafiou a multidão com a incisiva pergunta sobre até quando coxeariam entre duas posições antagônicas. O silêncio inicial da multidão revelou a apatia e a cumplicidade de um povo que buscava neutralidade em meio ao conflito espiritual. Elias então restaurou o altar do Senhor que estava em ruínas, preparou o sacrifício e clamou para que Deus manifestasse Sua glória diante de todos.\n\nA resposta divina por meio do fogo que consumiu a oferta e a água provou de forma cabal a exclusividade da soberania do Senhor. Prostrado com o rosto em terra, o povo finalmente reconheceu e declarou que somente o Senhor é Deus. A mensagem de Elias ecoa na história como um chamado solene ao arrependimento sincero, advertindo a igreja de todas as eras sobre o perigo da mornidão e da conformidade com o mundo. Deixar a lealdade dividida é o passo indispensável para experimentar o reavivamento genuíno e a presença purificadora do Espírito Santo.",
+          "paragrafos": [
+            "A crise espiritual instalada em Israel durante o reinado do rei Acabe e da rainha Jezabel representou um dos momentos mais sombrios da história da monarquia bíblica. A introdução oficial do culto ao falso deus Baal, apoiada pela corte, promoveu uma apostasia generalizada e a perseguição sistemática aos servos do Senhor. O povo vivia em uma trágica oscilação, tentando harmonizar a adoração a Deus com as práticas pagãs da época, acreditando ser possível manter uma lealdade dividida entre o Criador das águas e a divindade considerada controladora da chuva.",
+            "Nesse ambiente de degradação moral, Deus chamou o profeta Elias para confrontar duramente a idolatria e conclamar a nação à tomada de decisão. No dramático episódio do Monte Carmelo, Elias desafiou a multidão com a incisiva pergunta sobre até quando coxeariam entre duas posições antagônicas. O silêncio inicial da multidão revelou a apatia e a cumplicidade de um povo que buscava neutralidade em meio ao conflito espiritual. Elias então restaurou o altar do Senhor que estava em ruínas, preparou o sacrifício e clamou para que Deus manifestasse Sua glória diante de todos.",
+            "A resposta divina por meio do fogo que consumiu a oferta e a água provou de forma cabal a exclusividade da soberania do Senhor. Prostrado com o rosto em terra, o povo finalmente reconheceu e declarou que somente o Senhor é Deus. A mensagem de Elias ecoa na história como um chamado solene ao arrependimento sincero, advertindo a igreja de todas as eras sobre o perigo da mornidão e da conformidade com o mundo. Deixar a lealdade dividida é o passo indispensável para experimentar o reavivamento genuíno e a presença purificadora do Espírito Santo."
+          ]
+        },
+        {
+          "titulo": "O Dom Profético no Movimento Adventista e no Tempo do Fim",
+          "texto": "Conforme as profecias do Novo Testamento e do livro do Apocalipse, o tempo do fim seria marcado pelo surgimento do povo remanescente, caracterizado pela guarda dos mandamentos de Deus e pela posse do testemunho de Jesus, identificado biblicamente como o dom de profecia. Após a amarga decepção vivida pelos crentes mileritas no desapontamento de outubro de 1844, quando a volta de Cristo não se concretizou na data esperada, a jovem igreja necessitava urgentemente de luz, consolo e orientação doutrinária para compreender a purificação do santuário celestial.\n\nFoi nesse momento decisivo da história moderna que Deus manifestou o dom profético mediante o ministério de Ellen White. Sua primeira visão trouxe imenso encorajamento aos crentes perplexos, mostrando que a mão providencial de Deus liderava aquele movimento e que a esperança do retorno de Cristo permanecia inabalável. Ao longo de sete décadas de serviço dedicado, os escritos de Ellen White impulsionaram o desenvolvimento da obra de publicações, a organização administrativa da denominação, o estabelecimento da vasta rede de saúde e educação, além de equilibrar a teologia adventista centralizando-a na salvação pela graça divina.\n\nOs escritos do espírito de profecia não foram concedidos para substituir ou adicionar novos ensinos à Bíblia Sagrada, mas para atuar como uma lente transparente que guia os crentes de volta às Escrituras. Em uma época em que os enganos finais se intensificam e os ensinamentos falsos proliferam, o dom profético permanece como uma salvaguarda valiosa para a igreja. Valorizar e praticar os conselhos inspirados fortalece a fé do remanescente, promove a unidade doutrinária e prepara a comunidade dos crentes para proclamar a última mensagem de advertência e acolher o Rei em Sua vinda.",
+          "paragrafos": [
+            "Conforme as profecias do Novo Testamento e do livro do Apocalipse, o tempo do fim seria marcado pelo surgimento do povo remanescente, caracterizado pela guarda dos mandamentos de Deus e pela posse do testemunho de Jesus, identificado biblicamente como o dom de profecia. Após a amarga decepção vivida pelos crentes mileritas no desapontamento de outubro de 1844, quando a volta de Cristo não se concretizou na data esperada, a jovem igreja necessitava urgentemente de luz, consolo e orientação doutrinária para compreender a purificação do santuário celestial.",
+            "Foi nesse momento decisivo da história moderna que Deus manifestou o dom profético mediante o ministério de Ellen White. Sua primeira visão trouxe imenso encorajamento aos crentes perplexos, mostrando que a mão providencial de Deus liderava aquele movimento e que a esperança do retorno de Cristo permanecia inabalável. Ao longo de sete décadas de serviço dedicado, os escritos de Ellen White impulsionaram o desenvolvimento da obra de publicações, a organização administrativa da denominação, o estabelecimento da vasta rede de saúde e educação, além de equilibrar a teologia adventista centralizando-a na salvação pela graça divina.",
+            "Os escritos do espírito de profecia não foram concedidos para substituir ou adicionar novos ensinos à Bíblia Sagrada, mas para atuar como uma lente transparente que guia os crentes de volta às Escrituras. Em uma época em que os enganos finais se intensificam e os ensinamentos falsos proliferam, o dom profético permanece como uma salvaguarda valiosa para a igreja. Valorizar e praticar os conselhos inspirados fortalece a fé do remanescente, promove a unidade doutrinária e prepara a comunidade dos crentes para proclamar a última mensagem de advertência e acolher o Rei em Sua vinda."
+          ]
+        }
+      ],
+      "guiaAluno": {
+        "titulo": "Lição 11 — Manifestação profética em momentos decisivos",
+        "subtitulo": "Guia Prático de Aplicação Pessoal",
+        "textoGuardar": "Certamente o Senhor Deus não fará coisa alguma sem primeiro revelar o seu segredo aos seus servos os profetas (Amós 3:7)",
+        "referencia": "Amós 3:7",
+        "objetivo": "Aprofundar a comunhão diária com Deus através do estudo dedicado da Palavra e das orientações proféticas inspiradas. Desenvolver uma fé resoluta capaz de resistir às pressões espirituais do tempo presente e renunciar a qualquer lealdade dividida. Dedicar-se de coração a compartilhar o consolo e a esperança da salvação com as pessoas ao seu redor.",
+        "reflexoes": [
+          {
+            "titulo": "O Alarme Divino e a Resposta de Fé",
+            "reflexao": "Deus envia advertências proféticas não para causar pânico ou desespero, mas para oferecer refúgio seguro e tempo valioso de preparação. Ignorar a mensagem inspirada deixa a vida totalmente vulnerável diante dos perigos iminentes do mal. A obediência estrita e reverente de Noé preservou sua família do juízo e nos ensina que a fé genuína se traduz em ações diárias de fidelidade e conservação espiritual.",
+            "pergunta": "Como você tem respondido às advertências de Deus contidas na Bíblia e nos escritos proféticos para sua vida?"
+          },
+          {
+            "titulo": "Decisão Inabalável no Monte Carmelo",
+            "reflexao": "A indecisão espiritual e a lealdade dividida são atitudes que Deus rejeita categoricamente em qualquer época. O profeta Elias desafiou o povo a escolher entre o Criador e Baal, revelando que a neutralidade em momentos de crise equivale à infidelidade. O fogo do céu confirmou a soberania absoluta do Senhor, conclamando cada crente a restaurar o altar da adoração pura e afastar todo ídolo do coração.",
+            "pergunta": "Existe alguma área em sua vida diária onde sua lealdade ao Senhor tem estado dividida com valores do mundo?"
+          },
+          {
+            "titulo": "A Esperança Profética no Tempo do Fim",
+            "reflexao": "Nas horas de incerteza, tribulação ou aparente tardança, a mensagem profética surge como uma luz brilhante que ilumina o caminho e renova as forças espirituais. O apóstolo João na ilha de Patmos e Ellen White no movimento adventista mostram que o Senhor jamais abandona Seu povo nas crises. As visões reveladas nos garantem que a vitória pertence a Cristo e que a igreja triunfará na Segunda Vinda.",
+            "pergunta": "De que forma o conhecimento das profecias apocalípticas tem fortalecido sua esperança na gloriosa vinda de Jesus?"
+          }
+        ],
+        "checklist": [
+          "Mantive meu momento diário de oração e estudo da Bíblia?",
+          "Orei pela missão mundial e local?",
+          "Pratiquei alguma missão esta semana?"
+        ]
+      },
+      "capa": "img/licoes/licao-2026-4t-11.png"
+    }
+
   },
   {
     id: 10,
