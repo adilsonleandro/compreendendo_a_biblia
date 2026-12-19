@@ -6,6 +6,155 @@
 
 const LICOES = [
   {
+    id: 13,
+    titulo: "Bênçãos da palavra profética",
+    data: "19 de Dezembro de 2026",
+    semana: "Lição 13 - 4º Trimestre 2026",
+    versiculo: "2Tm 3:16, 17",
+    texto: "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra",
+    resumo: "A palavra profética é uma dádiva divina essencial para guiar, proteger e consolar o povo de Deus ao longo da história humana. O genuíno dom de profecia sempre exalta a pessoa de Cristo e reafirma a autoridade suprema das Sagradas Escrituras. Por meio dessas mensagens inspiradas, a igreja é unida e capacitada a discernir a verdade em meio aos enganos dos últimos dias.",
+    leituras: [{"ref": "1Co 2:2", "versoes": {"naa": "Porque decidi nada saber entre vocês, a não ser Jesus Cristo, e este, crucificado.", "ntlh": "Porque, quando estive com vocês, resolvi esquecer tudo, a não ser Jesus Cristo e principalmente a sua morte na cruz.", "nvi": "Pois decidi nada saber entre vocês, a não ser Jesus Cristo, e este crucificado.", "acf": "Porque nada me propus saber entre vós, senão a Jesus Cristo, e este crucificado."}}, {"ref": "Jo 1:1-5", "versoes": {"naa": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por ele, e, sem ele, nada do que foi feito se fez. A vida estava nele e a vida era a luz dos homens. A luz resplandece nas trevas, e as trevas não prevaleceram contra ela.", "ntlh": "No começo aquele que é a Palavra já existia. Ele estava com Deus e era Deus. Desde o princípio, a Palavra estava com Deus. Por meio da Palavra, Deus fez todas as coisas, e nada do que existe foi feito sem ela. A Palavra era a fonte da vida, e essa vida trouxe a luz para todas as pessoas. A luz brilha na escuridão, e a escuridão não conseguiu apagá-la.", "nvi": "No princípio era aquele que é a Palavra. Ele estava com Deus e era Deus. Ele estava com Deus no princípio. Todas as coisas foram feitas por intermédio dele; sem ele, nada do que existe teria sido feito. Nele estava a vida, e esta era a luz dos homens. A luz brilha nas trevas, e as trevas não a derrotaram.", "acf": "NO princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por ele, e sem ele nada do que foi feito se fez. Nele estava a vida, e a vida era a luz dos homens. E a luz resplandece nas trevas, e as trevas não a compreenderam."}}, {"ref": "2Tm 3:16, 17", "versoes": {"naa": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra.", "ntlh": "Pois toda a Escritura Sagrada é inspirada por Deus e é útil para ensinar a verdade, condenar o erro, corrigir as faltas e ensinar a maneira certa de viver. E isso para que o servo de Deus esteja completamente preparado e pronto para fazer todo tipo de boas ações.", "nvi": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça, para que o homem de Deus seja apto e plenamente preparado para toda boa obra.", "acf": "Toda a Escritura é divinamente inspirada, e proveitosa para ensinar, para redargüir, para corrigir, para instruir em justiça; Para que o homem de Deus seja perfeito, e perfeitamente instruído para toda a boa obra."}}, {"ref": "Is 40:1-5", "versoes": {"naa": "“Consolem, consolem o meu povo”, diz o Deus de vocês. “Falem ao coração de Jerusalém e anunciem que o tempo da sua escravidão já acabou, que a sua iniquidade está perdoada e que ela já recebeu em dobro das mãos do SENHOR por todos os seus pecados.” Uma voz clama: “No deserto preparem o caminho do SENHOR! No ermo façam uma estrada reta para o nosso Deus! Todos os vales serão levantados, e todos os montes e colinas serão rebaixados; o que é tortuoso será retificado, e os lugares ásperos serão aplanados. A glória do SENHOR se manifestará, e toda a humanidade a verá, pois a boca do SENHOR o disse.”", "ntlh": "O SENHOR, nosso Deus, diz: “Consolem, consolem o meu povo. Falem carinhosamente aos moradores de Jerusalém e digam-lhes que já terminou a sua escravidão e que os seus pecados foram perdoados. Eles receberam de mim duas vezes mais castigos do que os pecados que cometeram.” Alguém está gritando: “Preparem no deserto um caminho para o SENHOR, abram ali uma estrada reta para o nosso Deus passar! Todos os vales serão aterrados, e todos os morros e montes serão aplanados; os terrenos cheios de altos e baixos ficarão planos, e as regiões montanhosas virarão planícies. Então o SENHOR mostrará a sua glória, e toda a humanidade a verá. O próprio SENHOR Deus prometeu que vai fazer isso.”", "nvi": "Consolem, consolem o meu povo, diz o Deus de vocês. Encorajem Jerusalém e anunciem que ela já cumpriu o trabalho que lhe foi imposto, pagou por sua iniquidade e recebeu da mão do SENHOR em dobro por todos os seus pecados. Uma voz clama: “No deserto preparem o caminho para o SENHOR; façam no deserto um caminho reto para o nosso Deus. Todos os vales serão levantados, todos os montes e colinas serão aplanados; os terrenos acidentados se tornarão planos; as escarpas serão niveladas. A glória do SENHOR será revelada, e, juntos, todos a verão. Pois é o SENHOR quem fala”.", "acf": "CONSOLAI, consolai o meu povo, diz o vosso Deus. Falai benignamente a Jerusalém, e bradai-lhe que já a sua milícia é acabada, que a sua iniqüidade está expiada e que já recebeu em dobro da mão do SENHOR, por todos os seus pecados. Voz do que clama no deserto: Preparai o caminho do SENHOR; endireitai no ermo vereda a nosso Deus. Todo o vale será exaltado, e todo o monte e todo o outeiro será abatido; e o que é torcido se endireitará, e o que é áspero se aplainará. E a glória do SENHOR se manifestará, e toda a carne juntamente a verá, pois a boca do SENHOR o disse."}}, {"ref": "Jo 17:20-23", "versoes": {"naa": "— Não peço somente por estes, mas também por aqueles que vierem a crer em mim, por meio da palavra que eles falarem, a fim de que todos sejam um. E como tu, ó Pai, estás em mim e eu em ti, também eles estejam em nós, para que o mundo creia que tu me enviaste. Eu lhes transmiti a glória que me deste, para que sejam um, como nós o somos; eu neles, e tu em mim, a fim de que sejam aperfeiçoados na unidade, para que o mundo conheça que tu me enviaste e os amaste, como também amaste a mim.", "ntlh": "— Não peço somente por eles, mas também em favor das pessoas que vão crer em mim por meio da mensagem deles. E peço que todos sejam um. E assim como tu, meu Pai, estás unido comigo, e eu estou unido contigo, que todos os que crerem também estejam unidos a nós para que o mundo creia que tu me enviaste. A natureza divina que tu me deste eu reparti com eles a fim de que possam ser um, assim como tu e eu somos um. Eu estou unido com eles, e tu estás unido comigo, para que eles sejam completamente unidos, a fim de que o mundo saiba que me enviaste e que amas os meus seguidores como também me amas.", "nvi": "“Minha oração não é apenas por eles. Rogo também por aqueles que crerão em mim, por meio da mensagem deles, para que todos sejam um, Pai, como tu estás em mim e eu em ti. Que eles também estejam em nós, para que o mundo creia que tu me enviaste. Dei-lhes a glória que me deste, para que eles sejam um, assim como nós somos um: eu neles e tu em mim. Que eles sejam levados à plena unidade, para que o mundo saiba que tu me enviaste, e os amaste como igualmente me amaste.", "acf": "E não rogo somente por estes, mas também por aqueles que pela sua palavra hão de crer em mim; Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti; que também eles sejam um em nós, para que o mundo creia que tu me enviaste. E eu dei-lhes a glória que a mim me deste, para que sejam um, como nós somos um. Eu neles, e tu em mim, para que eles sejam perfeitos em unidade, e para que o mundo conheça que tu me enviaste a mim, e que os tens amado a eles como me tens amado a mim."}}, {"ref": "1Co 1:10-13", "versoes": {"naa": "Irmãos, pelo nome de nosso Senhor Jesus Cristo, peço-lhes que todos estejam de acordo naquilo que falam e que não haja divisões entre vocês; pelo contrário, que vocês sejam unidos no mesmo modo de pensar e num mesmo propósito. Pois, meus irmãos, fui informado a respeito de vocês por alguns membros da casa de Cloe de que há brigas entre vocês. Refiro-me ao fato de cada um de vocês dizer: “Eu sou de Paulo”, “Eu sou de Apolo”, “Eu sou de Cefas”, “Eu sou de Cristo”. Será que Cristo está dividido? Será que Paulo foi crucificado por vocês ou será que vocês foram batizados em nome de Paulo?", "ntlh": "Irmãos, peço, pela autoridade do nosso Senhor Jesus Cristo, que vocês estejam de acordo no que dizem e que não haja divisões entre vocês. Sejam completamente unidos num só pensamento e numa só intenção. Pois, meus irmãos, algumas pessoas da família de Cloé me contaram que há brigas entre vocês. O que eu quero dizer é isto: cada um de vocês diz uma coisa diferente. Um diz: “Eu sou de Paulo”; outro, “Eu sou de Apolo”; outro, “Eu sou de Pedro”; e ainda outro, “Eu sou de Cristo”. Por acaso Cristo foi dividido em várias partes? Será que Paulo morreu crucificado em favor de vocês? Ou será que vocês foram batizados em nome de Paulo?", "nvi": "Irmãos, em nome de nosso Senhor Jesus Cristo suplico a todos vocês que concordem uns com os outros no que falam, para que não haja divisões entre vocês; antes, que todos estejam unidos num só pensamento e num só parecer. Meus irmãos, fui informado por alguns da casa de Cloe de que há divisões entre vocês. Com isso quero dizer que algum de vocês afirma: “Eu sou de Paulo”; ou “Eu sou de Apolo”; ou “Eu sou de Pedro ”; ou ainda “Eu sou de Cristo”. Acaso Cristo está dividido? Foi Paulo crucificado em favor de vocês? Foram vocês batizados em nome de Paulo?", "acf": "Rogo-vos, porém, irmãos, pelo nome de nosso Senhor Jesus Cristo, que digais todos uma mesma coisa, e que não haja entre vós dissensões; antes sejais unidos em um mesmo pensamento e em um mesmo parecer. Porque a respeito de vós, irmãos meus, me foi comunicado pelos da família de Cloé que há contendas entre vós. Quero dizer com isto, que cada um de vós diz: Eu sou de Paulo, e eu de Apolo, e eu de Cefas, e eu de Cristo. Está Cristo dividido? foi Paulo crucificado por vós? ou fostes vós batizados em nome de Paulo?"}}],
+    abertura: {
+      versiculo: "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra",
+      periodo: "19 de dezembro a 25 de dezembro de 2026",
+      resumo: "Verso para memorizar:\n\n“Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra” (2Tm 3:16, 17).\n\nLeituras da semana:\n\n1Co 2:2; Jo 1:1-5; 2Tm 3:16, 17; 4:1-5; Is 40:1-5; Jo 17:20-23; 1Co 1:10-13\n\nDeus nunca nos pede uma fé cega – as evidências de Sua existência são contundentes. A natureza, mesmo após 6 mil anos de pecado, ainda revela não apenas o poder criativo de Deus (veja as imagens do Telescópio Espacial James Webb), mas também Seu amor.\n\nE ainda há mais. Pedro declarou: “Nós ouvimos esta voz vinda do céu quando estávamos com Ele no monte santo” (2Pe 1:18). Mesmo assim, ele acrescentou: “Temos ainda mais segura a palavra profética, e vocês fazem bem em dar atenção a ela, como a uma luz que brilha em lugar escuro, até que o dia clareie e a estrela da alva nasça no coração de vocês” (2Pe 1:19). Talvez não tenhamos ouvido a voz de Deus como Pedro ouviu, mas também dispomos dessa “palavra profética”, “ainda mais segura”.\n\nDeus nos fala por meio de Seus profetas, tanto canônicos (cujos escritos estão na Bíblia) quanto não canônicos (cujos escritos não fazem parte da Bíblia). A história sagrada mostra que muitos não estiveram dispostos a receber as mensagens divinas. Que, pela graça de Deus, não cometamos o mesmo erro.",
+      reflexao: "Que Deus nos fale por meio desta lição."
+    },
+    perguntas: [
+      {
+        pergunta: "Como Paulo compreendia o propósito de sua vida e de seu ministério – a grande motivação pela qual vivia?",
+        resposta: "Paulo entendia que o centro exclusivo de sua vida e ministério era Cristo crucificado, recusando gloriar-se em qualquer coisa que não fosse a cruz de Jesus.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que esses versos nos dizem sobre quem é Jesus?",
+        resposta: "Revelam que Jesus é o Verbo eterno, Deus Criador de todas as coisas e a Fonte da vida e da verdadeira luz que ilumina a humanidade.",
+        versoes: {}
+      },
+      {
+        pergunta: "Como essa passagem enfatiza tanto a autoridade quanto a inspiração das Escrituras?",
+        resposta: "O texto afirma que toda a Escritura é inspirada por Deus e perfeitamente útil para o ensino, repreensão e formação na justiça, habilitando o servo divino para toda boa obra.",
+        versoes: {}
+      },
+      {
+        pergunta: "Depois de Sua ressurreição, o que Jesus usou para ajudar dois discípulos desanimados a compreender o verdadeiro propósito de Sua missão?",
+        resposta: "Jesus recorreu a Moisés e a todos os profetas, expondo nas Escrituras tudo o que a Seu respeito estava predito.",
+        versoes: {}
+      },
+      {
+        pergunta: "Que conselho importante Paulo deu a Timóteo sobre a Palavra de Deus? Por que ele insistiu tanto para que Timóteo estivesse espiritualmente preparado para o que viria?",
+        resposta: "Paulo aconselhou a pregar a Palavra com fidelidade e constância, pois viria um tempo em que as pessoas rejeitariam a sã doutrina para buscar fábulas conforme seus próprios desejos.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que Jesus nos manda fazer? Que promessa Ele faz a todos os que vão até Ele?",
+        resposta: "Jesus nos convida a ir até Ele e tomar Seu jugo manso, prometendo alívio e descanso para as nossas almas.",
+        versoes: {}
+      },
+      {
+        pergunta: "Que mensagem Deus deu ao profeta para Seu povo em aflição? Como podemos aplicar esse princípio a nós hoje?",
+        resposta: "Deus ordenou que Seu povo fosse ternamente consolado com o anúncio do perdão e da redenção, assegurando-nos hoje que Suas promessas de graça superam qualquer tribulação.",
+        versoes: {}
+      },
+      {
+        pergunta: "Que apelo central encontramos em João 17:20-23 e 1 Coríntios 1:10-13?",
+        resposta: "O apelo central é pela perfeita união de fé, espírito e julgamento entre os crentes, eliminando divisões para que o mundo creia no Salvador.",
+        versoes: {}
+      },
+    ],
+    dias: [
+      {
+        dia: "Sábado",
+        titulo: "Bênçãos da palavra profética",
+        resumo: "Deus não nos exige uma fé cega, pois nos provê evidências contundentes de Seu poder criador e de Seu amor infinito por meio da natureza e da revelação. Embora não tenhamos presenciado acontecimentos visíveis e audíveis como os apóstolos no monte da transfiguração, o Senhor nos concedeu a Sua segura palavra profética para nos guiar em meio às trevas morais do mundo.\n\nAo longo da história sagrada, o Senhor Se comunicou de forma constante com Seus servos por meio de profetas canônicos e não canônicos. Cabe ao povo de Deus de hoje não incorrer na negligência do passado, mas acolher com zelo essas mensagens para fortalecer a fé e a caminhada cristã.",
+        perguntas: [
+        ]
+      },
+      {
+        dia: "Domingo",
+        titulo: "A profecia exalta Cristo",
+        resumo: "A profecia é o canal estabelecido por Deus para manter comunhão viva com o Seu povo e preservá-lo conectado a Ele. Justamente por isso, Satanás investe seus ataques contra o remanescente fiel, caracterizado por guardar os mandamentos de Deus e reter o espírito de profecia.\n\nO ministério profético autêntico tem como foco indispensável a exaltação de Jesus Cristo. Do início do Antigo Testamento até o encerramento do Novo Testamento, as profecias entrelaçam evidências sólidas que revelam o Redentor prometido, apelando não somente ao intelecto, mas à consagração do coração.",
+        perguntas: [
+          {
+            pergunta: "Como Paulo compreendia o propósito de sua vida e de seu ministério – a grande motivação pela qual vivia?",
+            resposta: "Paulo entendia que o centro exclusivo de sua vida e ministério era Cristo crucificado, recusando gloriar-se em qualquer coisa que não fosse a cruz de Jesus.",
+            versoes: {"naa": "Porque decidi nada saber entre vocês, a não ser Jesus Cristo, e este, crucificado. Mas longe de mim gloriar-me, senão na cruz de nosso Senhor Jesus Cristo, pela qual o mundo está crucificado para mim, e eu estou crucificado para o mundo.", "ntlh": "Porque, quando estive com vocês, resolvi esquecer tudo, a não ser Jesus Cristo e principalmente a sua morte na cruz. Mas eu me orgulharei somente da cruz do nosso Senhor Jesus Cristo. Pois, por meio da cruz, o mundo está morto para mim, e eu estou morto para o mundo.", "nvi": "Pois decidi nada saber entre vocês, a não ser Jesus Cristo, e este crucificado. Quanto a mim, que eu jamais me glorie, a não ser na cruz de nosso Senhor Jesus Cristo, por meio da qual o mundo foi crucificado para mim, e eu para o mundo.", "acf": "Porque nada me propus saber entre vós, senão a Jesus Cristo, e este crucificado. Mas longe esteja de mim gloriar-me, a não ser na cruz de nosso Senhor Jesus Cristo, pela qual o mundo está crucificado para mim e eu para o mundo."}
+          },
+          {
+            pergunta: "O que esses versos nos dizem sobre quem é Jesus?",
+            resposta: "Revelam que Jesus é o Verbo eterno, Deus Criador de todas as coisas e a Fonte da vida e da verdadeira luz que ilumina a humanidade.",
+            versoes: {"naa": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por ele, e, sem ele, nada do que foi feito se fez. A vida estava nele e a vida era a luz dos homens. A luz resplandece nas trevas, e as trevas não prevaleceram contra ela.", "ntlh": "No começo aquele que é a Palavra já existia. Ele estava com Deus e era Deus. Desde o princípio, a Palavra estava com Deus. Por meio da Palavra, Deus fez todas as coisas, e nada do que existe foi feito sem ela. A Palavra era a fonte da vida, e essa vida trouxe a luz para todas as pessoas. A luz brilha na escuridão, e a escuridão não conseguiu apagá-la.", "nvi": "No princípio era aquele que é a Palavra. Ele estava com Deus e era Deus. Ele estava com Deus no princípio. Todas as coisas foram feitas por intermédio dele; sem ele, nada do que existe teria sido feito. Nele estava a vida, e esta era a luz dos homens. A luz brilha nas trevas, e as trevas não a derrotaram.", "acf": "NO princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por ele, e sem ele nada do que foi feito se fez. Nele estava a vida, e a vida era a luz dos homens. E a luz resplandece nas trevas, e as trevas não a compreenderam."}
+          },
+        ]
+      },
+      {
+        dia: "Segunda-feira",
+        titulo: "A profecia reafirma a Bíblia",
+        resumo: "As Sagradas Escrituras foram geradas pela ação direta do Espírito Santo, que moveu homens piedosos para registrar a mensagem divina. Sem a Bíblia como bússola segura, a humanidade estaria entregue à própria sorte diante das armadilhas mortais do pecado.\n\nUma das funções mais nobres do verdadeiro dom profético consiste em reafirmar e honrar a Bíblia Sagrada. O próprio Cristo, sendo a encarnação do Verbo e o ápice da profecia, fundamentou Seu ministério nos escritos sagrados, indicando que toda manifestação profética autêntica deve conduzir os crentes de volta à Palavra de Deus.",
+        perguntas: [
+          {
+            pergunta: "Como essa passagem enfatiza tanto a autoridade quanto a inspiração das Escrituras?",
+            resposta: "O texto afirma que toda a Escritura é inspirada por Deus e perfeitamente útil para o ensino, repreensão e formação na justiça, habilitando o servo divino para toda boa obra.",
+            versoes: {"naa": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra.", "ntlh": "Pois toda a Escritura Sagrada é inspirada por Deus e é útil para ensinar a verdade, condenar o erro, corrigir as faltas e ensinar a maneira certa de viver. E isso para que o servo de Deus esteja completamente preparado e pronto para fazer todo tipo de boas ações.", "nvi": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça, para que o homem de Deus seja apto e plenamente preparado para toda boa obra.", "acf": "Toda a Escritura é divinamente inspirada, e proveitosa para ensinar, para redargüir, para corrigir, para instruir em justiça; Para que o homem de Deus seja perfeito, e perfeitamente instruído para toda a boa obra."}
+          },
+          {
+            pergunta: "Depois de Sua ressurreição, o que Jesus usou para ajudar dois discípulos desanimados a compreender o verdadeiro propósito de Sua missão?",
+            resposta: "Jesus recorreu a Moisés e a todos os profetas, expondo nas Escrituras tudo o que a Seu respeito estava predito.",
+            versoes: {"naa": "E, começando por Moisés e todos os Profetas, explicou-lhes o que constava a respeito dele em todas as Escrituras.", "ntlh": "E começou a explicar todas as passagens das Escrituras Sagradas que falavam dele, iniciando com os livros de Moisés e os escritos de todos os Profetas.", "nvi": "E, começando por Moisés e todos os profetas, explicou-lhes o que constava a respeito dele em todas as Escrituras.", "acf": "E, começando por Moisés, e por todos os profetas, explicava-lhes o que dele se achava em todas as Escrituras."}
+          },
+        ]
+      },
+      {
+        dia: "Terça-feira",
+        titulo: "A profecia é o detector da verdade divina",
+        resumo: "A enorme proliferação de denominações religiosas com ensinos conflitantes decorre de interpretações humanas errôneas da Bíblia. Desde o Éden, a principal artimanha do inimigo tem sido mesclar a verdade com a mentira para desencaminhar os seres humanos da vontade do Criador.\n\nNesse contexto de engano, a profecia funciona como um instrumento eficiente para discernir a verdade divina do erro. Princípios proféticos bem fundamentados, como a vigência do sábado e a mortalidade da alma, agem como salvaguardas claras para guiar os sinceros à igreja remanescente de Deus.",
+        perguntas: [
+          {
+            pergunta: "Que conselho importante Paulo deu a Timóteo sobre a Palavra de Deus? Por que ele insistiu tanto para que Timóteo estivesse espiritualmente preparado para o que viria?",
+            resposta: "Paulo aconselhou a pregar a Palavra com fidelidade e constância, pois viria um tempo em que as pessoas rejeitariam a sã doutrina para buscar fábulas conforme seus próprios desejos.",
+            versoes: {"naa": "Diante de Deus e de Cristo Jesus, que há de julgar vivos e mortos, pela sua manifestação e pelo seu Reino, peço a você com insistência que pregue a palavra, insista, quer seja oportuno, quer não, corrija, repreenda, exorte com toda a paciência e doutrina. Pois virá o tempo em que não suportarão a sã doutrina; pelo contrário, se rodearão de mestres segundo as suas próprias cobiças, como que sentindo coceira nos ouvidos. Eles se recusarão a dar ouvidos à verdade, entregando-se às fábulas. Mas você seja sóbrio em todas as coisas, suporte as aflições, faça o trabalho de um evangelista, cumpra plenamente o seu ministério.", "ntlh": "Na presença de Deus e de Cristo Jesus, que julgará todos os seres humanos, tanto os que estiverem vivos como os que estiverem mortos, eu ordeno a você, com toda a firmeza, o seguinte: por causa da vinda de Cristo e do seu Reino, pregue a mensagem e insista em anunciá-la, seja no tempo certo ou não. Procure convencer, repreenda, anime e ensine com toda a paciência. Pois vai chegar o tempo em que as pessoas não vão dar atenção ao verdadeiro ensinamento, mas seguirão os seus próprios desejos. E arranjarão para si mesmas uma porção de mestres, que vão dizer a elas o que elas querem ouvir. Essas pessoas deixarão de ouvir a verdade para dar atenção às lendas. Mas você, seja moderado em todas as situações. Suporte o sofrimento, faça o trabalho de um pregador do evangelho e cumpra bem o seu dever de servo de Deus.", "nvi": "Na presença de Deus e de Cristo Jesus, que há de julgar os vivos e os mortos por sua manifestação e por seu Reino, eu o exorto solenemente: Pregue a palavra, esteja preparado a tempo e fora de tempo, repreenda, corrija, exorte com toda a paciência e doutrina. Pois virá o tempo em que não suportarão a sã doutrina; ao contrário, sentindo coceira nos ouvidos, juntarão mestres para si mesmos, segundo os seus próprios desejos. Eles se recusarão a dar ouvidos à verdade, voltando-se para os mitos. Você, porém, seja moderado em tudo, suporte os sofrimentos, faça a obra de um evangelista, cumpra plenamente o seu ministério.", "acf": "CONJURO-TE, pois, diante de Deus, e do Senhor Jesus Cristo, que há de julgar os vivos e os mortos, na sua vinda e no seu reino, Que pregues a palavra, instes a tempo e fora de tempo, redarguas, repreendas, exortes, com toda a longanimidade e doutrina. Porque virá tempo em que não suportarão a sã doutrina; mas, tendo comichão nos ouvidos, amontoarão para si doutores conforme as suas próprias concupiscências; E desviarão os ouvidos da verdade, voltando às fábulas. Mas tu, sê sóbrio em tudo, sofre as aflições, faze a obra de um evangelista, cumpre o teu ministério."}
+          },
+        ]
+      },
+      {
+        dia: "Quarta-feira",
+        titulo: "A profecia consola o povo de Deus",
+        resumo: "Deus sempre Se preocupou com a restauração e o bem-estar de Suas criaturas, providenciando amparo desde o momento da queda no Éden com a promessa do Redentor. Uma bênção preciosa e muitas vezes negligenciada da profecia é seu papel consolador em favor dos crentes aflitos.\n\nNas profecias bíblicas, as palavras de advertência vêm acompanhadas por manifestações ternas de carinho e esperança da parte do Senhor. Diante das perseguições e lutas vindouras, as orientações proféticas continuarão fortalecendo e trazendo ânimo à igreja até o regresso glorioso de Jesus.",
+        perguntas: [
+          {
+            pergunta: "O que Jesus nos manda fazer? Que promessa Ele faz a todos os que vão até Ele?",
+            resposta: "Jesus nos convida a ir até Ele e tomar Seu jugo manso, prometendo alívio e descanso para as nossas almas.",
+            versoes: {"naa": "— Venham a mim todos vocês que estão cansados e sobrecarregados, e eu os aliviarei. Tomem sobre vocês o meu jugo e aprendam de mim, porque sou manso e humilde de coração; e vocês acharão descanso para a sua alma.", "ntlh": "— Venham a mim, todos vocês que estão cansados de carregar as suas pesadas cargas, e eu lhes darei descanso. Sejam meus seguidores e aprendam comigo porque sou bondoso e tenho um coração humilde; e vocês encontrarão descanso.", "nvi": "“Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês. Tomem sobre vocês o meu jugo e aprendam de mim, pois sou manso e humilde de coração, e vocês encontrarão descanso para as suas almas.", "acf": "Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei. Tomai sobre vós o meu jugo, e aprendei de mim, que sou manso e humilde de coração; e encontrareis descanso para as vossas almas."}
+          },
+          {
+            pergunta: "Que mensagem Deus deu ao profeta para Seu povo em aflição? Como podemos aplicar esse princípio a nós hoje?",
+            resposta: "Deus ordenou que Seu povo fosse ternamente consolado com o anúncio do perdão e da redenção, assegurando-nos hoje que Suas promessas de graça superam qualquer tribulação.",
+            versoes: {"naa": "“Consolem, consolem o meu povo”, diz o Deus de vocês. “Falem ao coração de Jerusalém e anunciem que o tempo da sua escravidão já acabou, que a sua iniquidade está perdoada e que ela já recebeu em dobro das mãos do SENHOR por todos os seus pecados.” Uma voz clama: “No deserto preparem o caminho do SENHOR! No ermo façam uma estrada reta para o nosso Deus! Todos os vales serão levantados, e todos os montes e colinas serão rebaixados; o que é tortuoso será retificado, e os lugares ásperos serão aplanados. A glória do SENHOR se manifestará, e toda a humanidade a verá, pois a boca do SENHOR o disse.”", "ntlh": "O SENHOR, nosso Deus, diz: “Consolem, consolem o meu povo. Falem carinhosamente aos moradores de Jerusalém e digam-lhes que já terminou a sua escravidão e que os seus pecados foram perdoados. Eles receberam de mim duas vezes mais castigos do que os pecados que cometeram.” Alguém está gritando: “Preparem no deserto um caminho para o SENHOR, abram ali uma estrada reta para o nosso Deus passar! Todos os vales serão aterrados, e todos os morros e montes serão aplanados; os terrenos cheios de altos e baixos ficarão planos, e as regiões montanhosas virarão planícies. Então o SENHOR mostrará a sua glória, e toda a humanidade a verá. O próprio SENHOR Deus prometeu que vai fazer isso.”", "nvi": "Consolem, consolem o meu povo, diz o Deus de vocês. Encorajem Jerusalém e anunciem que ela já cumpriu o trabalho que lhe foi imposto, pagou por sua iniquidade e recebeu da mão do SENHOR em dobro por todos os seus pecados. Uma voz clama: “No deserto preparem o caminho para o SENHOR; façam no deserto um caminho reto para o nosso Deus. Todos os vales serão levantados, todos os montes e colinas serão aplanados; os terrenos acidentados se tornarão planos; as escarpas serão niveladas. A glória do SENHOR será revelada, e, juntos, todos a verão. Pois é o SENHOR quem fala”.", "acf": "CONSOLAI, consolai o meu povo, diz o vosso Deus. Falai benignamente a Jerusalém, e bradai-lhe que já a sua milícia é acabada, que a sua iniqüidade está expiada e que já recebeu em dobro da mão do SENHOR, por todos os seus pecados. Voz do que clama no deserto: Preparai o caminho do SENHOR; endireitai no ermo vereda a nosso Deus. Todo o vale será exaltado, e todo o monte e todo o outeiro será abatido; e o que é torcido se endireitará, e o que é áspero se aplainará. E a glória do SENHOR se manifestará, e toda a carne juntamente a verá, pois a boca do SENHOR o disse."}
+          },
+        ]
+      },
+      {
+        dia: "Quinta-feira",
+        titulo: "A profecia une a igreja em Cristo",
+        resumo: "Pouco antes de ir à cruz, Jesus expressou em oração Seu desejo supremo de que Seus seguidores fossem unidos em amor e propósito, assim como Ele e o Pai são um. Essa unidade não representa uma uniformidade sem vida, mas a comunhão harmoniosa de uma comunidade de origens diversas pelo poder do Espírito Santo.\n\nA manifestação do dom de profecia é fundamental para consolidar essa unidade doutrinária e espiritual no seio da igreja. Quando os crentes se amam desinteressadamente e caminham sob a mesma verdade, o mundo é convencido de que Jesus foi verdadeiramente enviado por Deus.",
+        perguntas: [
+          {
+            pergunta: "Que apelo central encontramos em João 17:20-23 e 1 Coríntios 1:10-13?",
+            resposta: "O apelo central é pela perfeita união de fé, espírito e julgamento entre os crentes, eliminando divisões para que o mundo creia no Salvador.",
+            versoes: {"naa": "— Não peço somente por estes, mas também por aqueles que vierem a crer em mim, por meio da palavra que eles falarem, a fim de que todos sejam um. E como tu, ó Pai, estás em mim e eu em ti, também eles estejam em nós, para que o mundo creia que tu me enviaste. Eu lhes transmiti a glória que me deste, para que sejam um, como nós o somos; eu neles, e tu em mim, a fim de que sejam aperfeiçoados na unidade, para que o mundo conheça que tu me enviaste e os amaste, como também amaste a mim. Irmãos, pelo nome de nosso Senhor Jesus Cristo, peço-lhes que todos estejam de acordo naquilo que falam e que não haja divisões entre vocês; pelo contrário, que vocês sejam unidos no mesmo modo de pensar e num mesmo propósito. Pois, meus irmãos, fui informado a respeito de vocês por alguns membros da casa de Cloe de que há brigas entre vocês. Refiro-me ao fato de cada um de vocês dizer: “Eu sou de Paulo”, “Eu sou de Apolo”, “Eu sou de Cefas”, “Eu sou de Cristo”. Será que Cristo está dividido? Será que Paulo foi crucificado por vocês ou será que vocês foram batizados em nome de Paulo?", "ntlh": "— Não peço somente por eles, mas também em favor das pessoas que vão crer em mim por meio da mensagem deles. E peço que todos sejam um. E assim como tu, meu Pai, estás unido comigo, e eu estou unido contigo, que todos os que crerem também estejam unidos a nós para que o mundo creia que tu me enviaste. A natureza divina que tu me deste eu reparti com eles a fim de que possam ser um, assim como tu e eu somos um. Eu estou unido com eles, e tu estás unido comigo, para que eles sejam completamente unidos, a fim de que o mundo saiba que me enviaste e que amas os meus seguidores como também me amas. Irmãos, peço, pela autoridade do nosso Senhor Jesus Cristo, que vocês estejam de acordo no que dizem e que não haja divisões entre vocês. Sejam completamente unidos num só pensamento e numa só intenção. Pois, meus irmãos, algumas pessoas da família de Cloé me contaram que há brigas entre vocês. O que eu quero dizer é isto: cada um de vocês diz uma coisa diferente. Um diz: “Eu sou de Paulo”; outro, “Eu sou de Apolo”; outro, “Eu sou de Pedro”; e ainda outro, “Eu sou de Cristo”. Por acaso Cristo foi dividido em várias partes? Será que Paulo morreu crucificado em favor de vocês? Ou será que vocês foram batizados em nome de Paulo?", "nvi": "“Minha oração não é apenas por eles. Rogo também por aqueles que crerão em mim, por meio da mensagem deles, para que todos sejam um, Pai, como tu estás em mim e eu em ti. Que eles também estejam em nós, para que o mundo creia que tu me enviaste. Dei-lhes a glória que me deste, para que eles sejam um, assim como nós somos um: eu neles e tu em mim. Que eles sejam levados à plena unidade, para que o mundo saiba que tu me enviaste, e os amaste como igualmente me amaste. Irmãos, em nome de nosso Senhor Jesus Cristo suplico a todos vocês que concordem uns com os outros no que falam, para que não haja divisões entre vocês; antes, que todos estejam unidos num só pensamento e num só parecer. Meus irmãos, fui informado por alguns da casa de Cloe de que há divisões entre vocês. Com isso quero dizer que algum de vocês afirma: “Eu sou de Paulo”; ou “Eu sou de Apolo”; ou “Eu sou de Pedro ”; ou ainda “Eu sou de Cristo”. Acaso Cristo está dividido? Foi Paulo crucificado em favor de vocês? Foram vocês batizados em nome de Paulo?", "acf": "E não rogo somente por estes, mas também por aqueles que pela sua palavra hão de crer em mim; Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti; que também eles sejam um em nós, para que o mundo creia que tu me enviaste. E eu dei-lhes a glória que a mim me deste, para que sejam um, como nós somos um. Eu neles, e tu em mim, para que eles sejam perfeitos em unidade, e para que o mundo conheça que tu me enviaste a mim, e que os tens amado a eles como me tens amado a mim. Rogo-vos, porém, irmãos, pelo nome de nosso Senhor Jesus Cristo, que digais todos uma mesma coisa, e que não haja entre vós dissensões; antes sejais unidos em um mesmo pensamento e em um mesmo parecer. Porque a respeito de vós, irmãos meus, me foi comunicado pelos da família de Cloé que há contendas entre vós. Quero dizer com isto, que cada um de vós diz: Eu sou de Paulo, e eu de Apolo, e eu de Cefas, e eu de Cristo. Está Cristo dividido? foi Paulo crucificado por vós? ou fostes vós batizados em nome de Paulo?"}
+          },
+        ]
+      },
+      {
+        dia: "Sexta-feira",
+        titulo: "Experimente de novo",
+        resumo: "Muitos adventistas limitam seu contato com o espírito de profecia a informações biográficas, sem ler e assimilar pessoalmente as mensagens inspiradas. Para receber as bênçãos espirituais prometidas, é indispensável experimentar diretamente a leitura desses escritos em seu devido contexto.\n\nPesquisas comprovam que aqueles que mantêm o hábito regular de estudar os livros de Ellen G. White desfrutam de comunhão mais íntima com Cristo, maior firmeza na salvação e dedicação missionária mais viva. O dom profético fortalece o testemunho pessoal e prepara a igreja para o breve retorno do Senhor.",
+        perguntas: [
+        ]
+      },
+    ]
+  },
+  {
     id: 12,
     titulo: "Revelações proféticas no tempo do fim",
     data: "12 de Dezembro de 2026",
@@ -122,7 +271,320 @@ const LICOES = [
         perguntas: [
         ]
       },
-    ]
+    ],
+    estudoProfessor: {
+      "titulo": "Revelações Proféticas no Tempo do Fim",
+      "subtitulo": "",
+      "versoChave": "E acontecerá depois que derramarei o meu Espírito sobre toda a humanidade; os filhos e as filhas de vocês profetizarão. (Joel 2:28)",
+      "objetivo": "Compreender a continuidade e a função do dom profético no tempo do fim para edificar o remanescente e impulsionar a missão global.",
+      "slides": [
+        {
+          "numero": 1,
+          "rotulo": "Capa",
+          "titulo": "A Promessa Universal do Espírito em Joel 2:28-29",
+          "subtitulo": "",
+          "topicos": [
+            "Verso-Chave: E acontecerá depois que derramarei o meu Espírito sobre toda a humanidade; os filhos e as filhas de vocês profetizarão. (Joel 2:28)",
+            "Objetivo da Aula: Compreender a continuidade e a função do dom profético no tempo do fim para edificar o remanescente e impulsionar a missão global.",
+            "A promessa de Joel anuncia um derramamento abrangente do Espírito Santo sobre toda a humanidade sem distinção de idade, gênero ou classe.",
+            "Deus estabeleceu a manifestação de dons espirituais para orientar o Seu povo em momentos decisivos da história e na crise do tempo do fim.",
+            "O dom profético atua como guia seguro para conduzir os crentes à Bíblia e preparar uma comunidade madura para a breve volta de Cristo.",
+            "A experiência espiritual do remanescente exige a busca ativa pelo batismo do Espírito Santo e o engajamento pessoal na missão evangelística."
+          ],
+          "nota": "Iniciar a aula destacando a relevância da orientação profética no tempo do fim e incentivando a participação ativa dos alunos."
+        },
+        {
+          "numero": 2,
+          "rotulo": "Aprofundamento Introdutório",
+          "titulo": "A Inexistência de Cláusula de Caducidade em 1 Coríntios 1:7-8",
+          "subtitulo": "",
+          "topicos": [
+            "As Escrituras não estabelecem qualquer data de validade para a cessação dos dons espirituais antes da segunda vinda gloriosa de Jesus.",
+            "A posição continuísta apoia-se no ensino bíblico de que a igreja necessita de todos os dons para alcançar a maturidade até o fim dos tempos.",
+            "O argumento da necessidade demonstra que Deus concede revelações proféticas para proteger Seu povo contra os enganos do tempo do fim.",
+            "A rejeição dos dons proféticos priva a comunidade de fé da capacitação necessária para enfrentar os grandes desafios dos últimos dias."
+          ],
+          "nota": "Explicar a diferença entre o posicionamento cessacionista e continuísta com base nos textos paulinos sobre a permanência dos dons."
+        },
+        {
+          "numero": 3,
+          "rotulo": "Contexto Profético de Joel",
+          "titulo": "A Estrutura das Profecias Apocalípticas em Joel 2:30-31",
+          "subtitulo": "",
+          "topicos": [
+            "Joel distingue entre a profecia clássica ligada a eventos locais e a profecia apocalíptica marcada por grandes sinais de alcance cósmico.",
+            "Os sinais no sol, na lua e nas estrelas situam o cumprimento definitivo da promessa no período imediatamente anterior ao dia do Senhor.",
+            "A linguagem simbólica utilizada por Joel aponta para um mover sobrenatural de alcance global na fase final do grande conflito.",
+            "O derramamento do Espírito no tempo do fim visa preparar a terra para a colheita final e conduzir os pecadores ao verdadeiro arrepender."
+          ],
+          "nota": "Diferenciar profecia clássica e apocalíptica ajudando a classe a identificar os marcos temporais do cumprimento de Joel."
+        },
+        {
+          "numero": 4,
+          "rotulo": "O Cumprimento no Pentecostes",
+          "titulo": "A Manifestação da Chuva Temporã em Atos 2:16-17",
+          "subtitulo": "",
+          "topicos": [
+            "O apóstolo Pedro identificou o derramamento do Espírito no Pentecostes como o início do cumprimento da promessa profetizada por Joel.",
+            "O milagre das línguas em Atos permitiu a pregação fluente do evangelho a pessoas de diversas nações reunidas na cidade de Jerusalém.",
+            "A concessão de idiomas reais visava vencer barreiras linguísticas e acelerar a proclamação da mensagem da salvação no primeiro século.",
+            "O foco da pregação no Pentecostes não esteve nos sinais vistosos, mas na exaltação de Cristo crucificado e na chamada ao arrependimento."
+          ],
+          "nota": "Ressaltar que os dons sempre possuem finalidade missionária e nunca devem ser buscados como exibição ostensiva ou busca de poder."
+        },
+        {
+          "numero": 5,
+          "rotulo": "As Duas Chuvas Espirituais",
+          "titulo": "A Chuva Temporã e a Chuva Cerôdia em Joel 2:23",
+          "subtitulo": "",
+          "topicos": [
+            "A agricultura da antiga Palestina ilustra as duas fases do derramamento do Espírito Santo na história do desenvolvimento da igreja.",
+            "A chuva temporã fez germinar a semente no Pentecostes capacitando os discípulos para o início da evangelização do mundo conhecido.",
+            "A chuva cerôdia será concedida no final da história para amadurecer os frutos e preparar o povo de Deus para a grande colheita final.",
+            "A preparação individual diária é indispensável para que o crente possa receber a plenitude do Espírito na fase da chuva cerôdia."
+          ],
+          "nota": "Utilizar a metáfora agrícola para explicar a progressão do trabalho do Espírito Santo até o encerramento do tempo da graça."
+        },
+        {
+          "numero": 6,
+          "rotulo": "Propósito dos Dons Espirituais",
+          "titulo": "Edificação e Maturidade do Corpo em Efésios 4:11-13",
+          "subtitulo": "",
+          "topicos": [
+            "Deus concedeu apóstolos, profetas, evangelistas, pastores e mestres com o propósito de capacitar os santos para o desempenho do serviço.",
+            "Os dons espirituais não são prêmios de mérito pessoal, mas ferramentas concedidas pelo Espírito Santo para a edificação da igreja.",
+            "A diversidade de dons garante a cooperação mútua impedindo que um único membro centralize todas as funções do corpo de Cristo.",
+            "A maturidade cristã e a unidade da fé são alcançadas à medida que cada membro exerce sua capacidade com amor e humildade servidora."
+          ],
+          "nota": "Enfatizar que cada crente recebeu ao menos um dom espiritual que deve ser colocado ativamente a serviço da comunidade e da missão."
+        },
+        {
+          "numero": 7,
+          "rotulo": "Diversidade e Unidade dos Dons",
+          "titulo": "A Distribuição Soberana do Espírito em 1 Coríntios 12:8-10",
+          "subtitulo": "",
+          "topicos": [
+            "O Espírito Santo distribui dons diferentes a cada crente visando ao bem comum e à expansão organizada do reino dos céus na terra.",
+            "A analogia do corpo humano demonstra que nenhuma função espiritual é inútil ou superior às demais na comunidade dos crentes.",
+            "O dom de profecia destaca-se nas listas paulinas como um meio de edificar, exortar e consolar o povo de Deus diante das provações.",
+            "O exercício de qualquer dom desconectado do amor cristão perde seu valor espiritual e corre o risco de gerar divisão e vaidade."
+          ],
+          "nota": "Promover a reflexão sobre a importância do amor como elemento qualificador de todos os dons exercidos no corpo de Cristo."
+        },
+        {
+          "numero": 8,
+          "rotulo": "Características do Dom Profético",
+          "titulo": "O Perfil do Mensageiro Verdadeiro em Números 12:6",
+          "subtitulo": "",
+          "topicos": [
+            "O profeta verdadeiro é chamado soberanamente por Deus e frequentemente manifesta senso de incapacidade diante da santa missão.",
+            "Deus comunica Suas mensagens aos profetas por meio de sonhos, visões divinas e declarações audíveis acompanhadas por sinais físicos.",
+            "A mensagem profética deve apresentar perfeita harmonia com as revelações anteriores pois o Senhor não se contradiz em Sua palavra.",
+            "O fruto da vida do profeta e a fidelidade doutrinária comprovam a origem divina da mensagem comunicada ao povo de Deus no tempo."
+          ],
+          "nota": "Apresentar os critérios bíblicos que permitem à igreja discernir entre o verdadeiro dom profético e as manifestações enganosas."
+        },
+        {
+          "numero": 9,
+          "rotulo": "A Identidade do Remanescente",
+          "titulo": "As Marcas da Igreja Verdadeira em Apocalipse 12:17",
+          "subtitulo": "",
+          "topicos": [
+            "O texto de Apocalipse 12 aponta para o conflito final entre o dragão e o remanescente da descendência da mulher no tempo do fim.",
+            "A primeira marca identificadora do remanescente é a obediência amorosa aos mandamentos de Deus incluindo o sábado do quarto mandamento.",
+            "A segunda marca distintiva é a posse do testemunho de Jesus que orienta e protege o povo contra as sutilezas de Satanás no fim.",
+            "A igreja verdadeira não se define por tradições humanas, mas por sua fidelidade irrestrita à lei de Deus e à orientação profética."
+          ],
+          "nota": "Analisar com a classe a importância doutrinária e prática das duas características da igreja remanescente no livro de Apocalipse."
+        },
+        {
+          "numero": 10,
+          "rotulo": "O Testemunho de Jesus",
+          "titulo": "A Definição do Espírito de Profecia em Apocalipse 19:10",
+          "subtitulo": "",
+          "topicos": [
+            "A própria Bíblia explica que o testemunho de Jesus é a manifestação viva do espírito de profecia no meio da comunidade dos crentes.",
+            "Ao comparar Apocalipse 19 com Apocalipse 22 percebe-se que ter o testemunho de Jesus significa contar com a voz dos profetas de Deus.",
+            "O testemunho de Jesus é a mensagem enviada pelo próprio Cristo para instruir, advertir e encorajar Sua igreja nos últimos dias.",
+            "A presença do dom profético no remanescente confirma o cuidado contínuo de Cristo em guiar Seu povo em meio às trevas espirituais."
+          ],
+          "nota": "Esclarecer o significado bíblico do termo Espírito de Profecia demonstrando sua aplicação ao dom profético na igreja remanescente."
+        },
+        {
+          "numero": 11,
+          "rotulo": "O Dom Profético Moderno",
+          "titulo": "A Manifestação no Ministério de Ellen White em Isaías 8:20",
+          "subtitulo": "",
+          "topicos": [
+            "Os adventistas do sétimo dia reconhecem que o dom profético se manifestou de forma autêntica na vida e obra de Ellen G. White.",
+            "Os escritos de Ellen White não substituem nem complementam a Bíblia, mas atuam como uma luz menor que conduz à luz maior das Escrituras.",
+            "A função dos escritos proféticos modernos é chamar o povo de volta à Bíblia exaltando a Cristo e promovendo a santidade de vida.",
+            "Todo ensino presente nos escritos de Ellen White deve ser testado e verificado pela norma suprema da Palavra Sagrada de Deus."
+          ],
+          "nota": "Destacar a relação de subordinação dos escritos de Ellen White em relação à Bíblia Sagrada reforçando o princípio do Sola Scriptura."
+        },
+        {
+          "numero": 12,
+          "rotulo": "Critérios de Avaliação Profética",
+          "titulo": "Testando os Espíritos em 1 João 4:1",
+          "subtitulo": "",
+          "topicos": [
+            "A Bíblia ordena que a igreja teste todas as alegações proféticas para distinguir entre o ensino verdadeiro e as contrafeções do mal.",
+            "O primeiro teste exige que o profeta confesse a encarnação e a divindade de Jesus Cristo colocando-O como o centro de tudo.",
+            "O segundo teste avalia a harmonia da mensagem com a Bíblia e o cumprimento das predições feitas em nome do Senhor Deus.",
+            "O terceiro teste observa os frutos produzidos na vida do mensageiro e o impacto de suas palavras na edificação espiritual da igreja."
+          ],
+          "nota": "Ensinar a classe a aplicar os testes bíblicos para avaliar manifestações espirituais e proteger a comunidade contra enganos."
+        },
+        {
+          "numero": 13,
+          "rotulo": "O Chamado ao Arrependimento",
+          "titulo": "A Mensagem de Advertência em Atos 2:38-39",
+          "subtitulo": "",
+          "topicos": [
+            "As manifestações proféticas autênticas sempre conduzem os ouvintes ao profundo arrepender e à transformação do coração pecador.",
+            "O dom profético no tempo do fim desafia a igreja a abandonar a mornidão de Laodiceia e buscar uma experiência viva com Cristo.",
+            "A verdadeira mensagem de Deus confronta o pecado, mas oferece a graça graciosa e a justiça de Cristo para a salvação do crente.",
+            "O arrependimento sincero abre o caminho para a recepção da plenitude do Espírito Santo e para o testemunho poderoso no mundo."
+          ],
+          "nota": "Fazer uma aplicação prática sobre a necessidade de reavivamento e reforma pessoal como fruto do estudo da mensagem profética."
+        },
+        {
+          "numero": 14,
+          "rotulo": "Compromisso com a Missão",
+          "titulo": "A Capacitação para o Testemunho Global em Atos 1:8",
+          "subtitulo": "",
+          "topicos": [
+            "O objetivo supremo da concessão dos dons espirituais é capacitar a igreja para a proclamação do evangelho até os confins da terra.",
+            "Ellen White enfatizou que todos os membros da igreja são chamados a participar ativamente da obra evangelística no seu cotidiano.",
+            "A inatividade espiritual e a mornidão impedem o avanço da causa de Deus e privam o crente do poder do Espírito Santo em sua vida.",
+            "O remanescente possui a responsabilidade sagrada de anunciar as três mensagens angélicas a cada nação, tribo, língua e povo."
+          ],
+          "nota": "Desafiar os alunos a identificarem seus dons espirituais e se engajarem em projetos missionários locais e comunitários nesta semana."
+        },
+        {
+          "numero": 15,
+          "rotulo": "O Grande Conflito Final",
+          "titulo": "A Oposição de Satanás à Voz Profética em Apocalipse 16:14",
+          "subtitulo": "",
+          "topicos": [
+            "Satanás manifesta grande ira contra a igreja remanescente tentando desacreditar e neutralizar a voz profética concedida por Deus.",
+            "Os ataques modernos ao espírito de profecia buscam tornar os conselhos divinos irrelevantes ou distorcer a sua correta aplicação.",
+            "O inimigo promove contrafeções espirituais e falsos profetas para confundir as pessoas e desviá-las da verdade bíblica pura.",
+            "A firmeza da fé depende do estudo constante da Palavra de Deus e da aceitação humilde das orientações enviadas pelo Senhor."
+          ],
+          "nota": "Alertar a classe sobre as estratégias do inimigo para minar a confiança na mensagem profética e incentivar a vigilância espiritual."
+        },
+        {
+          "numero": 16,
+          "rotulo": "A Preparação para a Colheita",
+          "titulo": "A Proclamação da Verdade Presente em Apocalipse 14:6-7",
+          "subtitulo": "",
+          "topicos": [
+            "A mensagem do tempo do fim chama a humanidade a temer a Deus, a dar-Lhe glória e a adorar o Criador dos céus e da terra inteira.",
+            "O juízo de Deus está em andamento no santuário celestial exigindo um posicionamento claro e definitivo de cada ser humano.",
+            "O dom profético atua como um holofote que ilumina a mensagem das três mensagens angélicas e prepara o mundo para a colheita.",
+            "Os crentes fiéis devem refletir o caráter de Cristo para que a luz do evangelho brilhe com poder através de suas vidas redimidas."
+          ],
+          "nota": "Relacionar a mensagem das três mensagens angélicas de Apocalipse 14 com a preparação final do povo de Deus para a segunda vinda."
+        },
+        {
+          "numero": 17,
+          "rotulo": "Síntese Doutrinária e Prática",
+          "titulo": "Fidelidade ao Senhor e Seus Profetas em 2 Crônicas 20:20",
+          "subtitulo": "",
+          "topicos": [
+            "Crer no Senhor Nosso Deus produz segurança espiritual enquanto crer nos Seus profetas assegura a verdadeira prosperidade na fé.",
+            "A harmonia entre os mandamentos de Deus e o testemunho de Jesus constitui a fortaleza inabalável do remanescente no tempo do fim.",
+            "Os dons espirituais permanecem ativos na igreja promovendo a unidade, a maturidade e a eficiência no cumprimento da grande comissão.",
+            "A aceitação consciente da orientação profética conduz a comunidade a um estado de constante prontidão para a volta do Salvador."
+          ],
+          "nota": "Recapitular os pontos fundamentais da lição ressaltando a integração perfeita entre a lei de Deus e a voz dos profetas no fim."
+        },
+        {
+          "numero": 18,
+          "rotulo": "Conclusão e Apelo ao Compromisso",
+          "titulo": "Permanecendo Firmes até o Fim em Apocalipse 22:12-14",
+          "subtitulo": "",
+          "topicos": [
+            "Jesus promete voltar em breve trazendo consigo a recompensa para dar a cada um segundo a sua obra realizada neste mundo presente.",
+            "Os que lavam suas vestes no sangue do Cordeiro e guardam Seus mandamentos terão direito à árvore da vida e à cidade santa.",
+            "O apelo final do Espírito Santo e da esposa convida a todos os sedentos a virem e tomarem de graça da água da vida eterna amém.",
+            "A resposta do crente deve ser o compromisso renovado de viver em santidade e anunciar com fervor a esperança da segunda vinda."
+          ],
+          "nota": "Concluir a aula com um apelo fervoroso à entrega total a Cristo e à dedicação ativa no trabalho de salvar almas para a eternidade."
+        }
+      ],
+      "aprofundamentos": [
+        {
+          "titulo": "A Perenidade dos Dons Espirituais e a Refutação do Cessacionismo",
+          "texto": "O estudo dos dons espirituais no Novo Testamento revela uma concessão perene e contínua feita pelo Espírito Santo à igreja de Cristo. A posição cessacionista, que defende o encerramento dos dons extraordinários após a era apostólica, carece de fundamentação exegética bíblica. Textos como Primeira aos Coríntios capítulo 1 verso 7 e Efésios capítulo 4 indicam claramente que os dons são concedidos para a edificação do corpo até que todos cheguemos à unidade da fé e à estatura da plenitude de Cristo.\n\nA justificativa cessacionista frequentemente surge como reação ao uso inadequado dos dons em movimentos carismáticos ou neopentecostais contemporâneos. Contudo, o abuso de um dom espiritual não anula o seu uso legítimo estabelecido por Deus. A Bíblia ensina que a manifestação do Espírito é concedida visando a um fim proveitoso, operando com ordem, decência e harmonia doutrinária. Negar a vigência dos dons no tempo do fim é privar a igreja do poder essencial para cumprir a missão evangélica.\n\nNo contexto adventista, o continuísmo é compreendido como a permanência de todas as capacidades espirituais até a segunda vinda de Jesus. O argumento da necessidade demonstra que, diante do engano e da sofisticação das forças espirituais do mal nos últimos dias, o povo de Deus necessita mais do que nunca da orientação profética. Assim, o dom profético permanece como uma dádiva viva para instruir, edificar e consolar os fiéis no limiar da eternidade.",
+          "paragrafos": [
+            "O estudo dos dons espirituais no Novo Testamento revela uma concessão perene e contínua feita pelo Espírito Santo à igreja de Cristo. A posição cessacionista, que defende o encerramento dos dons extraordinários após a era apostólica, carece de fundamentação exegética bíblica. Textos como Primeira aos Coríntios capítulo 1 verso 7 e Efésios capítulo 4 indicam claramente que os dons são concedidos para a edificação do corpo até que todos cheguemos à unidade da fé e à estatura da plenitude de Cristo.",
+            "A justificativa cessacionista frequentemente surge como reação ao uso inadequado dos dons em movimentos carismáticos ou neopentecostais contemporâneos. Contudo, o abuso de um dom espiritual não anula o seu uso legítimo estabelecido por Deus. A Bíblia ensina que a manifestação do Espírito é concedida visando a um fim proveitoso, operando com ordem, decência e harmonia doutrinária. Negar a vigência dos dons no tempo do fim é privar a igreja do poder essencial para cumprir a missão evangélica.",
+            "No contexto adventista, o continuísmo é compreendido como a permanência de todas as capacidades espirituais até a segunda vinda de Jesus. O argumento da necessidade demonstra que, diante do engano e da sofisticação das forças espirituais do mal nos últimos dias, o povo de Deus necessita mais do que nunca da orientação profética. Assim, o dom profético permanece como uma dádiva viva para instruir, edificar e consolar os fiéis no limiar da eternidade."
+          ]
+        },
+        {
+          "titulo": "A Hermenêutica Apocalíptica e as Duas Chuvas do Espírito Santo",
+          "texto": "A profecia de Joel capítulo 2 estabelece uma moldura hermenêutica fundamental para a compreensão da atuação do Espírito Santo na história da redenção. Diferenciando-se da profecia clássica condicional, a visão de Joel possui caráter apocalíptico e aponta para o tempo do fim, relacionando o derramamento espiritual a sinais cósmicos no sol, na lua e nas estrelas. Esta promessa abrange toda a humanidade, superando barreiras sociais, de gênero e de idade.\n\nA metáfora agrícola das duas chuvas empregada por Joel e reafirmada no Novo Testamento elucida o desenvolvimento histórico da missão cristã. A chuva temporã ocorreu por ocasião do Pentecostes, quando os discípulos receberam o poder do Espírito Santo para semear a mensagem do evangelho no mundo greco-romano. Aquele derramamento inicial representou o cumprimento parcial da profecia, capacitando a igreja nascente para um testemunho corajoso e frutífero.\n\nA chuva cerôdia, por sua vez, refere-se ao derramamento pleno do Espírito Santo reservado para o término da colheita espiritual da terra. Esta capacitação especial prepara o remanescente para proclamar o alto clamor e suportar as provações finais do grande conflito. A recepção da chuva cerôdia exige uma experiência prévia de purificação, arrependimento e busca diária da presença de Deus sob a influência constante da chuva temporã.",
+          "paragrafos": [
+            "A profecia de Joel capítulo 2 estabelece uma moldura hermenêutica fundamental para a compreensão da atuação do Espírito Santo na história da redenção. Diferenciando-se da profecia clássica condicional, a visão de Joel possui caráter apocalíptico e aponta para o tempo do fim, relacionando o derramamento espiritual a sinais cósmicos no sol, na lua e nas estrelas. Esta promessa abrange toda a humanidade, superando barreiras sociais, de gênero e de idade.",
+            "A metáfora agrícola das duas chuvas empregada por Joel e reafirmada no Novo Testamento elucida o desenvolvimento histórico da missão cristã. A chuva temporã ocorreu por ocasião do Pentecostes, quando os discípulos receberam o poder do Espírito Santo para semear a mensagem do evangelho no mundo greco-romano. Aquele derramamento inicial representou o cumprimento parcial da profecia, capacitando a igreja nascente para um testemunho corajoso e frutífero.",
+            "A chuva cerôdia, por sua vez, refere-se ao derramamento pleno do Espírito Santo reservado para o término da colheita espiritual da terra. Esta capacitação especial prepara o remanescente para proclamar o alto clamor e suportar as provações finais do grande conflito. A recepção da chuva cerôdia exige uma experiência prévia de purificação, arrependimento e busca diária da presença de Deus sob a influência constante da chuva temporã."
+          ]
+        },
+        {
+          "titulo": "O Testemunho de Jesus e a Identidade Profética do Remanescente",
+          "texto": "O livro de Apocalipse no capítulo 12 verso 17 apresenta os traços distintivos da igreja remanescente no tempo do fim. Em meio ao conflito travado pelo dragão contra a semente da mulher, o povo de Deus é identificado por duas características inegociáveis: a obediência aos mandamentos de Deus e a posse do testemunho de Jesus. Esta dupla identidade garante a ancoragem doutrinária e a orientação espiritual da comunidade dos crentes.\n\nA definição do testemunho de Jesus é esclarecida no próprio texto apocalíptico em Apocalipse capítulo 19 verso 10, onde o anjo afirma categoricamente que o testemunho de Jesus é o espírito de profecia. Ao comparar com Apocalipse capítulo 22 verso 9, percebe-se que possuir o testemunho de Jesus significa ter no meio da comunidade os profetas que comunicam a revelação de Cristo. Trata-se do testemunho originado em Jesus e transmitido por meio do dom profético.\n\nEsta marca profética não torna a igreja soberba nem concede infalibilidade aos seus membros, mas aumenta a sua responsabilidade perante a luz recebida. O dom profético no remanescente atua como uma voz de advertência e instrução para preservar o povo na verdade bíblica pura. Assim, a igreja verdadeira guarda os Dez Mandamentos, incluindo o sábado, e aceita de coração a orientação profética enviada por Jesus para o tempo do fim.",
+          "paragrafos": [
+            "O livro de Apocalipse no capítulo 12 verso 17 apresenta os traços distintivos da igreja remanescente no tempo do fim. Em meio ao conflito travado pelo dragão contra a semente da mulher, o povo de Deus é identificado por duas características inegociáveis: a obediência aos mandamentos de Deus e a posse do testemunho de Jesus. Esta dupla identidade garante a ancoragem doutrinária e a orientação espiritual da comunidade dos crentes.",
+            "A definição do testemunho de Jesus é esclarecida no próprio texto apocalíptico em Apocalipse capítulo 19 verso 10, onde o anjo afirma categoricamente que o testemunho de Jesus é o espírito de profecia. Ao comparar com Apocalipse capítulo 22 verso 9, percebe-se que possuir o testemunho de Jesus significa ter no meio da comunidade os profetas que comunicam a revelação de Cristo. Trata-se do testemunho originado em Jesus e transmitido por meio do dom profético.",
+            "Esta marca profética não torna a igreja soberba nem concede infalibilidade aos seus membros, mas aumenta a sua responsabilidade perante a luz recebida. O dom profético no remanescente atua como uma voz de advertência e instrução para preservar o povo na verdade bíblica pura. Assim, a igreja verdadeira guarda os Dez Mandamentos, incluindo o sábado, e aceita de coração a orientação profética enviada por Jesus para o tempo do fim."
+          ]
+        },
+        {
+          "titulo": "O Papel dos Escritos de Ellen White e a Relação com o Sola Scriptura",
+          "texto": "A crença adventista no ministério profético de Ellen G. White fundamenta-se estritamente no cumprimento dos testes bíblicos e na identificação com o remanescente de Apocalipse 12:17. Ao longo de mais de sete décadas de ministério, os escritos de Ellen White demonstraram perfeita harmonia com as Escrituras Sagradas, exaltando a pessoa de Jesus Cristo como o único Salvador e Senhor, e chamando os leitores ao arrependimento e à santificação de vida.\n\nÉ imperativo ressaltar a relação de subordinação entre os escritos proféticos modernos e o cânon bíblico. Ellen White definiu seu próprio ministério como uma luz menor destinada a guiar homens e mulheres à luz maior da Bíblia. Seus escritos não adicionam novos dogmas nem substituem a autoridade bíblica; ao contrário, atuam como um filtro profético que elimina as tradições humanas e aponta para a Bíblia como a única regra infalível de fé e de prática.\n\nOs conselhos inspirados de Ellen White forneceram orientação prática indispensável para a organização institucional, educacional, médica e missionária da Igreja Adventista do Sétimo Dia. Rejeitar ou negligenciar esta orientação profética debilita o testemunho da igreja e a expõe aos enganos do tempo do fim. A atitude correta do crente consiste em estudar esses escritos com mente aberta, aplicando seus princípios cristalinos para acelerar a missão da igreja.",
+          "paragrafos": [
+            "A crença adventista no ministério profético de Ellen G. White fundamenta-se estritamente no cumprimento dos testes bíblicos e na identificação com o remanescente de Apocalipse 12:17. Ao longo de mais de sete décadas de ministério, os escritos de Ellen White demonstraram perfeita harmonia com as Escrituras Sagradas, exaltando a pessoa de Jesus Cristo como o único Salvador e Senhor, e chamando os leitores ao arrependimento e à santificação de vida.",
+            "É imperativo ressaltar a relação de subordinação entre os escritos proféticos modernos e o cânon bíblico. Ellen White definiu seu próprio ministério como uma luz menor destinada a guiar homens e mulheres à luz maior da Bíblia. Seus escritos não adicionam novos dogmas nem substituem a autoridade bíblica; ao contrário, atuam como um filtro profético que elimina as tradições humanas e aponta para a Bíblia como a única regra infalível de fé e de prática.",
+            "Os conselhos inspirados de Ellen White forneceram orientação prática indispensável para a organização institucional, educacional, médica e missionária da Igreja Adventista do Sétimo Dia. Rejeitar ou negligenciar esta orientação profética debilita o testemunho da igreja e a expõe aos enganos do tempo do fim. A atitude correta do crente consiste em estudar esses escritos com mente aberta, aplicando seus princípios cristalinos para acelerar a missão da igreja."
+          ]
+        }
+      ],
+      "guiaAluno": {
+        "titulo": "Lição 12 — Revelações Proféticas no Tempo do Fim",
+        "subtitulo": "Guia Prático de Aplicação Pessoal",
+        "textoGuardar": "E acontecerá depois que derramarei o meu Espírito sobre toda a humanidade; os filhos e as filhas de vocês profetizarão, os seus velhos sonharão e os seus jovens terão visões. (Joel 2:28)",
+        "referencia": "Joel 2:28",
+        "objetivo": "Buscar o batismo diário do Espírito Santo, fortalecer a fé na palavra profética e envolver-se ativamente na missão de proclamar as três mensagens angélicas. Esta jornada espiritual visa conduzir você ao arrependimento sincero, à unidade com a igreja e ao testemunho comunitário relevante.",
+        "reflexoes": [
+          {
+            "titulo": "A Abertura para a Atuação do Espírito Santo",
+            "reflexao": "O derramamento do Espírito Santo não é um evento meramente teórico ou restrito ao passado distante, mas uma promessa viva para o seu cotidiano espiritual. Abrir o coração para a influência diária do Espírito exige a renúncia do orgulho pessoal, o cultivo da oração fervorosa e o estudo diligente da Palavra de Deus. Quando nos submetemos à direção divina, o Espírito transforma nosso caráter, purifica nossos motivos e nos capacita a viver em perfeita harmonia com os princípios do reino dos céus.",
+            "pergunta": "Como você pode abrir mais espaço em sua rotina diária para permitir que o Espírito Santo guie suas decisões e pensamentos?"
+          },
+          {
+            "titulo": "O Conhecimento e Uso dos Dons no Cotidiano",
+            "reflexao": "Cada crente batizado recebeu capacitações espirituais concedidas soberanamente pelo Espírito Santo para a edificação da comunidade de fé e o avanço da missão. Os dons não foram entregues para alimentar a vaidade pessoal ou gerar disputas de poder, mas para serem exercidos com amor e espírito de serviço. Descobrir e colocar em prática o seu dom espiritual é um dever sagrado que traz maturidade à igreja e abençoa a vida daqueles que ainda não conhecem a graça de Jesus Cristo.",
+            "pergunta": "Qual dom espiritual você identificou em sua vida e de que maneira ele está sendo empregado para edificar a igreja e servir ao próximo?"
+          },
+          {
+            "titulo": "A Centralidade de Cristo no Testemunho Pessoal",
+            "reflexao": "Todo o verdadeiro dom profético e toda a atuação autêntica do Espírito Santo têm como objetivo supremo exaltar a pessoa do Senhor Jesus Cristo. Apresentar doutrinas ou profecias desvinculadas da graça e da justiça de Cristo resulta em um discurso espiritualmente vazio que não produz verdadeira conversão. O seu testemunho diário deve ser um reflexo vivo do amor do Salvador, atraindo as pessoas ao arrependimento sincero e à esperança da segunda vinda de nosso Senhor.",
+            "pergunta": "Suas palavras e atitudes desta semana têm refletido o amor de Cristo e atraído pessoas ao conhecimento da verdade bíblica?"
+          }
+        ],
+        "checklist": [
+          "Mantive meu momento diário de oração e estudo da Bíblia?",
+          "Orei pela missão mundial e local?",
+          "Pratiquei alguma missão esta semana?"
+        ]
+      },
+      "capa": "img/licoes/licao-2026-4t-12.png"
+    }
+
   },
   {
     id: 11,

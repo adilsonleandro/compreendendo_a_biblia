@@ -6,6 +6,438 @@
 
 const LICOES = [
   {
+    id: 12,
+    titulo: "Revelações proféticas no tempo do fim",
+    data: "12 de Dezembro de 2026",
+    semana: "Lição 12 - 4º Trimestre 2026",
+    versiculo: "Jl 2:28, 29",
+    texto: "E acontecerá, depois disso, que derramarei o Meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o Meu Espírito naqueles dias",
+    resumo: "A Bíblia revela que o dom de profecia não cessou, mas tem um papel vital de orientação para o povo de Deus no tempo do fim. Por meio da promessa da chuva serôdia e do testemunho de Jesus manifesto no remanescente, a igreja é chamada ao arrependimento e capacitada para a missão. O ministério profético de Ellen G. White cumpre essas características ao exaltar a Cristo, fundamentar a fé nas Escrituras e advertir sobre os enganos finais.",
+    leituras: [{"ref": "Jl 2:28-32", "versoes": {"naa": "“E acontecerá, depois disso, que derramarei o meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o meu Espírito naqueles dias. Mostrarei prodígios no céu e na terra: sangue, fogo e colunas de fumaça. O sol se transformará em trevas, e a lua, em sangue, antes que venha o grande e terrível Dia do SENHOR.” E acontecerá que todo aquele que invocar o nome do SENHOR será salvo. Porque, no monte Sião e em Jerusalém, estarão os que forem salvos, como o SENHOR prometeu; e, entre os sobreviventes, aqueles que o SENHOR chamar.", "ntlh": "O SENHOR diz ao seu povo: “Depois disso, eu derramarei o meu Espírito sobre todas as pessoas: os filhos e as filhas de vocês anunciarão a minha mensagem; os velhos sonharão, e os moços terão visões. Até sobre os escravos e as escravas eu derramarei o meu Espírito naqueles dias. Farei com que apareçam coisas espantosas no céu e na terra: haverá sangue, e fogo, e nuvens de fumaça. O sol ficará escuro, e a lua se tornará cor de sangue, antes que chegue o grande e terrível Dia do SENHOR.” Então todo aquele que pedir a ajuda do SENHOR será salvo. Pois o SENHOR prometeu que todos os que não tiverem sido destruídos estarão no monte Sião, em Jerusalém. Aqueles que o SENHOR escolheu serão salvos.", "nvi": "“E, depois disso, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os velhos terão sonhos, os jovens terão visões. Até sobre os servos e as servas derramarei do meu Espírito naqueles dias. Mostrarei maravilhas no céu e na terra: sangue, fogo e nuvens de fumaça. O sol se tornará em trevas, e a lua em sangue, antes que venha o grande e temível dia do SENHOR. E todo aquele que invocar o nome do SENHOR será salvo, pois, conforme prometeu o SENHOR, no monte Sião e em Jerusalém haverá livramento para os sobreviventes, para aqueles a quem o SENHOR chamar.", "acf": "E há de ser que, depois derramarei o meu Espírito sobre toda a carne, e vossos filhos e vossas filhas profetizarão, os vossos velhos terão sonhos, os vossos jovens terão visões. E também sobre os servos e sobre as servas naqueles dias derramarei o meu Espírito. E mostrarei prodígios no céu, e na terra, sangue e fogo, e colunas de fumaça. O sol se converterá em trevas, e a lua em sangue, antes que venha o grande e terrível dia do SENHOR. E há de ser que todo aquele que invocar o nome do SENHOR será salvo; porque no monte Sião e em Jerusalém haverá livramento, assim como disse o SENHOR, e entre os sobreviventes, aqueles que o SENHOR chamar."}}, {"ref": "At 2:1-21", "versoes": {"naa": "Ao cumprir-se o dia de Pentecostes, estavam todos reunidos no mesmo lugar. De repente, veio do céu um som, como de um vento impetuoso, e encheu toda a casa onde estavam sentados. E apareceram, distribuídas entre eles, línguas, como de fogo, as quais pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, segundo o Espírito lhes concedia que falassem. Estavam morando em Jerusalém judeus, homens piedosos, vindos de todas as nações debaixo do céu. Assim, quando se fez ouvir aquela voz, afluiu a multidão, que foi tomada de perplexidade, porque cada um os ouvia falar na sua própria língua. Estavam atônitos e se admiravam, dizendo: — Vejam! Não são galileus todos esses que aí estão falando? Então como os ouvimos falar, cada um em nossa própria língua materna? Somos partos, medos, elamitas e os naturais da Mesopotâmia, Judeia, Capadócia, Ponto e Ásia, da Frígia, da Panfília, do Egito e das regiões da Líbia, nas imediações de Cirene, e romanos que aqui residem, tanto judeus como prosélitos, cretenses e árabes. Como os ouvimos falar sobre as grandezas de Deus em nossas próprias línguas? Todos, atônitos e perplexos, perguntavam uns aos outros: — O que será que isso quer dizer? Outros, porém, zombando, diziam: — Estão bêbados! Então Pedro se levantou, junto com os onze, e, erguendo a voz, dirigiu-se à multidão nestes termos: — Homens da Judeia e todos vocês que moram em Jerusalém, tomem conhecimento disto e prestem atenção no que vou dizer. Estes homens não estão bêbados, como vocês estão pensando, porque são apenas nove horas da manhã. Mas o que está acontecendo é o que foi dito por meio do profeta Joel: “E acontecerá nos últimos dias, diz Deus, que derramarei o meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus jovens terão visões, e os seus velhos sonharão. Até sobre os meus servos e sobre as minhas servas derramarei o meu Espírito naqueles dias, e profetizarão. Mostrarei prodígios em cima no céu e sinais embaixo na terra: sangue, fogo e nuvens de fumaça. O sol se transformará em trevas, e a lua, em sangue, antes que venha o grande e glorioso Dia do Senhor. E acontecerá que todo aquele que invocar o nome do Senhor será salvo.”", "ntlh": "Quando chegou o dia de Pentecostes, todos os seguidores de Jesus estavam reunidos no mesmo lugar. De repente, veio do céu um barulho que parecia o de um vento soprando muito forte e esse barulho encheu toda a casa onde estavam sentados. Então todos viram umas coisas parecidas com chamas, que se espalharam como línguas de fogo; e cada pessoa foi tocada por uma dessas línguas. Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, de acordo com o poder que o Espírito dava a cada pessoa. Estavam morando ali em Jerusalém judeus religiosos vindos de todas as nações do mundo. Quando ouviram aquele barulho, uma multidão deles se ajuntou, e todos ficaram muito admirados porque cada um podia entender na sua própria língua o que os seguidores de Jesus estavam dizendo. A multidão ficou admirada e espantada e comentava: — Estas pessoas que estão falando assim são da Galileia! Como é que cada um de nós as ouvimos falar na nossa própria língua? Nós somos da Pártia, da Média, do Elão, da Mesopotâmia, da Judeia, da Capadócia, do Ponto, da província da Ásia, da Frígia, da Panfília, do Egito e das regiões da Líbia que ficam perto de Cirene. Alguns de nós são de Roma. Uns são judeus, e outros, convertidos ao Judaísmo. Alguns são de Creta, e outros, da Arábia. E como é que todos estamos ouvindo essa gente falar em nossa própria língua a respeito das grandes coisas que Deus tem feito? Todos estavam admirados, sem saberem o que pensar, e perguntavam uns aos outros: — O que será que isso quer dizer? Mas outros zombavam, dizendo: — Esse pessoal está bêbado! Então Pedro se levantou, junto com os outros onze apóstolos, e em voz bem alta começou a dizer à multidão: — Meus amigos judeus e todos vocês que moram em Jerusalém, prestem atenção e escutem o que eu vou dizer! Estas pessoas não estão bêbadas, como vocês estão pensando, pois são apenas nove horas da manhã. O que, de fato, está acontecendo é o que o profeta Joel disse: “É isto o que eu vou fazer nos últimos dias — diz Deus: Derramarei o meu Espírito sobre todas as pessoas. Os filhos e as filhas de vocês anunciarão a minha mensagem; os moços terão visões, e os velhos sonharão . Sim, eu derramarei o meu Espírito sobre os meus servos e as minhas servas, e naqueles dias eles também anunciarão a minha mensagem. Em cima, no céu, farei com que apareçam coisas espantosas; e embaixo, na terra, farei milagres. Haverá sangue, e fogo, e nuvens de fumaça; o sol ficará escuro, e a lua se tornará cor de sangue, antes que chegue o grande e glorioso Dia do Senhor. Então todos os que pedirem a ajuda do Senhor serão salvos.”", "nvi": "Chegando o dia de Pentecoste, estavam todos reunidos num só lugar. De repente veio do céu um som, como de um vento muito forte, e encheu toda a casa na qual estavam assentados. E viram o que parecia línguas de fogo, que se separaram e pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo e começaram a falar noutras línguas, conforme o Espírito os capacitava. Havia em Jerusalém judeus, devotos a Deus, vindos de todas as nações do mundo. Ouvindo-se o som, ajuntou-se uma multidão que ficou perplexa, pois cada um os ouvia falar em sua própria língua. Atônitos e maravilhados, eles perguntavam: “Acaso não são galileus todos estes homens que estão falando? Então, como os ouvimos, cada um de nós, em nossa própria língua materna? Partos, medos e elamitas; habitantes da Mesopotâmia, Judeia e Capadócia, do Ponto e da província da Ásia, Frígia e Panfília, Egito e das partes da Líbia próximas a Cirene; visitantes vindos de Roma, tanto judeus como convertidos ao judaísmo; cretenses e árabes. Nós os ouvimos declarar as maravilhas de Deus em nossa própria língua!” Atônitos e perplexos, todos perguntavam uns aos outros: “Que significa isto?” Alguns outros, todavia, zombavam e diziam: “Eles beberam vinho demais”. Então Pedro levantou-se com os Onze e, em alta voz, dirigiu-se à multidão: “Homens da Judeia e todos os que vivem em Jerusalém, deixem-me explicar isto! Ouçam com atenção: estes homens não estão bêbados, como vocês supõem. Ainda são nove horas da manhã! Ao contrário, isto é o que foi predito pelo profeta Joel: “ ‘Nos últimos dias, diz Deus, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os jovens terão visões, os velhos terão sonhos. Sobre os meus servos e as minhas servas derramarei do meu Espírito naqueles dias, e eles profetizarão. Mostrarei maravilhas em cima, no céu, e sinais em baixo, na terra: sangue, fogo e nuvens de fumaça. O sol se tornará em trevas e a lua em sangue, antes que venha o grande e glorioso dia do Senhor. E todo aquele que invocar o nome do Senhor será salvo!’", "acf": "E, CUMPRINDO-SE o dia de Pentecostes, estavam todos concordemente no mesmo lugar; E de repente veio do céu um som, como de um vento veemente e impetuoso, e encheu toda a casa em que estavam assentados. E foram vistas por eles línguas repartidas, como que de fogo, as quais pousaram sobre cada um deles. E todos foram cheios do Espírito Santo, e começaram a falar noutras línguas, conforme o Espírito Santo lhes concedia que falassem. E em Jerusalém estavam habitando judeus, homens religiosos, de todas as nações que estão debaixo do céu. E, quando aquele som ocorreu, ajuntou-se uma multidão, e estava confusa, porque cada um os ouvia falar na sua própria língua. E todos pasmavam e se maravilhavam, dizendo uns aos outros: Pois quê! não são galileus todos esses homens que estão falando? Como, pois, os ouvimos, cada um, na nossa própria língua em que somos nascidos? Partos e medos, elamitas e os que habitam na Mesopotâmia, Judéia, Capadócia, Ponto e Ásia, E Frígia e Panfília, Egito e partes da Líbia, junto a Cirene, e forasteiros romanos, tanto judeus como prosélitos, Cretenses e árabes, todos nós temos ouvido em nossas próprias línguas falar das grandezas de Deus. E todos se maravilhavam e estavam suspensos, dizendo uns para os outros: Que quer isto dizer? E outros, zombando, diziam: Estão cheios de mosto. Pedro, porém, pondo-se em pé com os onze, levantou a sua voz, e disse-lhes: Homens judeus, e todos os que habitais em Jerusalém, seja-vos isto notório, e escutai as minhas palavras. Estes homens não estão embriagados, como vós pensais, sendo a terceira hora do dia. Mas isto é o que foi dito pelo profeta Joel: E nos últimos dias acontecerá, diz Deus, Que do meu Espírito derramarei sobre toda a carne; E os vossos filhos e as vossas filhas profetizarão, Os vossos jovens terão visões, E os vossos velhos terão sonhos; E também do meu Espírito derramarei sobre os meus servos e as minhas servas naqueles dias, e profetizarão; E farei aparecer prodígios em cima, no céu; E sinais em baixo na terra, Sangue, fogo e vapor de fumo. O sol se converterá em trevas, E a lua em sangue, Antes de chegar o grande e glorioso dia do Senhor; E acontecerá que todo aquele que invocar o nome do Senhor será salvo."}}, {"ref": "Ef 4:11-14", "versoes": {"naa": "E ele mesmo concedeu uns para apóstolos, outros para profetas, outros para evangelistas e outros para pastores e mestres, com vistas ao aperfeiçoamento dos santos para o desempenho do seu serviço, para a edificação do corpo de Cristo, até que todos cheguemos à unidade da fé e do pleno conhecimento do Filho de Deus, ao estado de pessoa madura, à medida da estatura da plenitude de Cristo, para que não mais sejamos como crianças, arrastados pelas ondas e levados de um lado para outro por qualquer vento de doutrina, pela artimanha das pessoas, pela astúcia com que induzem ao erro.", "ntlh": "Foi ele quem “deu dons às pessoas”. Ele escolheu alguns para serem apóstolos, outros para profetas, outros para evangelistas e ainda outros para pastores e mestres da Igreja. Ele fez isso para preparar o povo de Deus para o serviço cristão, a fim de construir o corpo de Cristo. Desse modo todos nós chegaremos a ser um na nossa fé e no nosso conhecimento do Filho de Deus. E assim seremos pessoas maduras e alcançaremos a altura espiritual de Cristo. Então não seremos mais como crianças, arrastados pelas ondas e empurrados por qualquer vento de ensinamentos de pessoas falsas. Essas pessoas inventam mentiras e, por meio delas, levam outros para caminhos errados.", "nvi": "E ele designou alguns para apóstolos, outros para profetas, outros para evangelistas, e outros para pastores e mestres, com o fim de preparar os santos para a obra do ministério, para que o corpo de Cristo seja edificado, até que todos alcancemos a unidade da fé e do conhecimento do Filho de Deus, e cheguemos à maturidade, atingindo a medida da plenitude de Cristo. O propósito é que não sejamos mais como crianças, levados de um lado para outro pelas ondas, nem jogados para cá e para lá por todo vento de doutrina e pela astúcia e esperteza de homens que induzem ao erro.", "acf": "E ele mesmo deu uns para apóstolos, e outros para profetas, e outros para evangelistas, e outros para pastores e doutores, Querendo o aperfeiçoamento dos santos, para a obra do ministério, para edificação do corpo de Cristo; Até que todos cheguemos à unidade da fé, e ao conhecimento do Filho de Deus, a homem perfeito, à medida da estatura completa de Cristo, Para que não sejamos mais meninos inconstantes, levados em roda por todo o vento de doutrina, pelo engano dos homens que com astúcia enganam fraudulosamente."}}, {"ref": "Ap 12:17", "versoes": {"naa": "O dragão ficou irado com a mulher e foi travar guerra com o restante da descendência dela, ou seja, os que guardam os mandamentos de Deus e têm o testemunho de Jesus.", "ntlh": "O dragão ficou furioso com a mulher e foi combater contra o resto dos descendentes dela, isto é, aqueles que obedecem aos mandamentos de Deus e são fiéis à verdade revelada por Jesus.", "nvi": "O dragão irou-se contra a mulher e saiu para guerrear contra o restante da sua descendência, os que obedecem aos mandamentos de Deus e se mantêm fiéis ao testemunho de Jesus.", "acf": "E o dragão irou-se contra a mulher, e foi fazer guerra ao remanescente da sua semente, os que guardam os mandamentos de Deus, e têm o testemunho de Jesus Cristo."}}, {"ref": "At 2:36-42", "versoes": {"naa": "— Portanto, toda a casa de Israel esteja absolutamente certa de que a este Jesus, que vocês crucificaram, Deus o fez Senhor e Cristo. Quando ouviram isso, ficaram muito comovidos e perguntaram a Pedro e aos demais apóstolos: — Que faremos, irmãos? Pedro respondeu: — Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para remissão dos seus pecados, e vocês receberão o dom do Espírito Santo. Porque a promessa é para vocês e para os seus filhos, e para todos os que ainda estão longe, isto é, para todos aqueles que o Senhor, nosso Deus, chamar. Com muitas outras palavras deu testemunho e exortava-os, dizendo: — Salvem-se desta geração perversa. Então os que aceitaram a palavra de Pedro foram batizados, havendo um acréscimo naquele dia de quase três mil pessoas. E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações.", "ntlh": "Todo o povo de Israel deve ficar bem certo de que este Jesus que vocês crucificaram é aquele que Deus tornou Senhor e Messias. Quando ouviram isso, todos ficaram muito aflitos e perguntaram a Pedro e aos outros apóstolos: — Irmãos, o que devemos fazer? Pedro respondeu: — Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para que os seus pecados sejam perdoados, e vocês receberão de Deus o Espírito Santo. Pois essa promessa é para vocês, para os seus filhos e para todos os que estão longe, isto é, para todos aqueles que o Senhor, nosso Deus, chamar. Pedro continuou a dar o seu testemunho e, com muitas outras explicações, procurou convencê-los, dizendo: — Saiam do meio dessa gente má e salvem-se! Muitos acreditaram na mensagem de Pedro e foram batizados. Naquele dia quase três mil se juntaram ao grupo dos seguidores de Jesus. E todos continuavam firmes, seguindo os ensinamentos dos apóstolos, vivendo em amor cristão, partindo o pão juntos e fazendo orações.", "nvi": "“Portanto, que todo o Israel fique certo disto: Este Jesus, a quem vocês crucificaram, Deus o fez Senhor e Cristo”. Quando ouviram isso, ficaram aflitos em seu coração e perguntaram a Pedro e aos outros apóstolos: “Irmãos, que faremos?” Pedro respondeu: “Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para perdão dos seus pecados, e receberão o dom do Espírito Santo. Pois a promessa é para vocês, para os seus filhos e para todos os que estão longe, para todos quantos o Senhor, o nosso Deus, chamar”. Com muitas outras palavras os advertia e insistia com eles: “Salvem-se desta geração corrompida!” Os que aceitaram a mensagem foram batizados, e naquele dia houve um acréscimo de cerca de três mil pessoas. Eles se dedicavam ao ensino dos apóstolos e à comunhão, ao partir do pão e às orações.", "acf": "Saiba, pois, com certeza toda a casa de Israel que a esse Jesus, a quem vós crucificastes, Deus o fez Senhor e Cristo. E, ouvindo eles isto, compungiram-se em seu coração, e perguntaram a Pedro e aos demais apóstolos: Que faremos, homens irmãos? E disse-lhes Pedro: Arrependei-vos, e cada um de vós seja batizado em nome de Jesus Cristo, para perdão dos pecados; e recebereis o dom do Espírito Santo; Porque a promessa vos diz respeito a vós, a vossos filhos, e a todos os que estão longe, a tantos quantos Deus nosso Senhor chamar. E com muitas outras palavras isto testificava, e os exortava, dizendo: Salvai-vos desta geração perversa. De sorte que foram batizados os que de bom grado receberam a sua palavra; e naquele dia agregaram-se quase três mil almas, E perseveravam na doutrina dos apóstolos, e na comunhão, e no partir do pão, e nas orações."}}],
+    abertura: {
+      versiculo: "E acontecerá, depois disso, que derramarei o Meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o Meu Espírito naqueles dias",
+      periodo: "12 de dezembro a 18 de dezembro de 2026",
+      resumo: "Verso para memorizar:\n\n“E acontecerá, depois disso, que derramarei o Meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o Meu Espírito naqueles dias” (Jl 2:28, 29).\n\nLeituras da semana:\n\nJl 2:28-32; At 2:1-21; Ef 4:11-14; Ap 12:17; 19:10; At 2:36-42\n\nEm algumas leis, há um dispositivo que estabelece que certa norma deixará automaticamente de vigorar em uma data previamente fixada. Os governos incluem esse tipo de cláusula por vários motivos. Por exemplo, podem aprovar leis que restrinjam certos direitos dos cidadãos em tempos de perigo nacional, mas prever, no próprio texto legal, que essas restrições deixarão de valer em data determinada, restabelecendo os direitos temporariamente suspensos.\n\nSerá que Deus estabeleceu algo semelhante quando o Espírito Santo concedeu, nos tempos antigos, o dom de profecia? Existirá, antes da volta de Jesus, um momento em que esse dom deixará de atuar? Na semana passada, vimos que Deus falou por meio de profetas ao Seu povo em momentos cruciais. Nesta semana, estudaremos o dom profético no tempo do fim – sua função especial e sua permanência –, bem como o papel do ministério profético de Ellen White à medida que a segunda vinda de Cristo se aproxima.",
+      reflexao: "Que Deus nos fale por meio desta lição."
+    },
+    perguntas: [
+      {
+        pergunta: "Leia Joel 2:28-32. O que Deus promete fazer nos últimos dias?",
+        resposta: "Deus promete derramar Seu Espírito sobre toda a humanidade, concedendo visões, sonhos e mensagens proféticas antes do grande e terrível Dia do Senhor.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Atos 2:1-21. Por que Pedro citou Joel no contexto da primeira vinda de Cristo? Que papel a profecia desempenha nessa passagem?",
+        resposta: "Pedro citou Joel para demonstrar que o derramamento do Espírito havia começado a se cumprir, servindo como advertência e apelo ao arrependimento diante da realidade do Messias.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Efésios 4:11-14. Por que Deus concede esses dons à igreja? De que maneira o dom de profecia contribui para o cumprimento dos planos de Deus para a igreja?",
+        resposta: "Deus concede os dons para aperfeiçoar os santos, edificar o corpo de Cristo e evitar enganos doutrinários, conduzindo a igreja à unidade e maturidade na fé.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Apocalipse 12:17. O que é o “testemunho de Jesus”? Compare Apocalipse 19:10 com Apocalipse 22:8, 9.",
+        resposta: "O testemunho de Jesus é a manifestação da Sua própria voz e direção comunicada à igreja por meio do dom de profecia.",
+        versoes: {}
+      },
+      {
+        pergunta: "Leia Atos 2:36-42. Qual foi a mensagem central do sermão de Pedro no dia de Pentecostes? Como o público reagiu à sua pregação?",
+        resposta: "A mensagem central foi que Jesus, a quem crucificaram, é Senhor e Cristo; comovidos, três mil ouvintes se arrependeram e foram batizados.",
+        versoes: {}
+      },
+    ],
+    dias: [
+      {
+        dia: "Sábado",
+        titulo: "Introdução: Revelações proféticas no tempo do fim",
+        resumo: "Ao contrário de certas leis humanas que contêm prazos determinados de validade, Deus nunca estabeleceu uma data de expiração para a atuação do dom de profecia. Em momentos cruciais da história da salvação, o Senhor sempre levantou mensageiros inspirados para instruir, advertir e guiar Seu povo.\n\nNesta semana, o estudo analisa a função e a permanência do dom profético no cenário escatológico, destacando sua relevância antes do retorno de Cristo e a atuação de Ellen G. White na preparação do remanescente.",
+        perguntas: [
+        ]
+      },
+      {
+        dia: "Domingo",
+        titulo: "A promessa de Joel",
+        resumo: "A profecia de Joel 2:28-32 transcende o tempo histórico de seu autor e se classifica como apocalíptica, empregando sinais cósmicos no Sol e na Lua para indicar a proximidade do Dia do Senhor.\n\nEsses mesmos prodígios foram reafirmados por Jesus e pelo apóstolo João em relação aos momentos que antecedem a segunda vinda de Cristo. Desse modo, o derramamento do Espírito Santo prometido por Joel encontra sua aplicação culminante na preparação dos fiéis nos últimos dias.",
+        perguntas: [
+          {
+            pergunta: "Leia Joel 2:28-32. O que Deus promete fazer nos últimos dias?",
+            resposta: "Deus promete derramar Seu Espírito sobre toda a humanidade, concedendo visões, sonhos e mensagens proféticas antes do grande e terrível Dia do Senhor.",
+            versoes: {"naa": "“E acontecerá, depois disso, que derramarei o meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus velhos sonharão, e os seus jovens terão visões. Até sobre os servos e sobre as servas derramarei o meu Espírito naqueles dias. Mostrarei prodígios no céu e na terra: sangue, fogo e colunas de fumaça. O sol se transformará em trevas, e a lua, em sangue, antes que venha o grande e terrível Dia do SENHOR.” E acontecerá que todo aquele que invocar o nome do SENHOR será salvo. Porque, no monte Sião e em Jerusalém, estarão os que forem salvos, como o SENHOR prometeu; e, entre os sobreviventes, aqueles que o SENHOR chamar.", "ntlh": "O SENHOR diz ao seu povo: “Depois disso, eu derramarei o meu Espírito sobre todas as pessoas: os filhos e as filhas de vocês anunciarão a minha mensagem; os velhos sonharão, e os moços terão visões. Até sobre os escravos e as escravas eu derramarei o meu Espírito naqueles dias. Farei com que apareçam coisas espantosas no céu e na terra: haverá sangue, e fogo, e nuvens de fumaça. O sol ficará escuro, e a lua se tornará cor de sangue, antes que chegue o grande e terrível Dia do SENHOR.” Então todo aquele que pedir a ajuda do SENHOR será salvo. Pois o SENHOR prometeu que todos os que não tiverem sido destruídos estarão no monte Sião, em Jerusalém. Aqueles que o SENHOR escolheu serão salvos.", "nvi": "“E, depois disso, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os velhos terão sonhos, os jovens terão visões. Até sobre os servos e as servas derramarei do meu Espírito naqueles dias. Mostrarei maravilhas no céu e na terra: sangue, fogo e nuvens de fumaça. O sol se tornará em trevas, e a lua em sangue, antes que venha o grande e temível dia do SENHOR. E todo aquele que invocar o nome do SENHOR será salvo, pois, conforme prometeu o SENHOR, no monte Sião e em Jerusalém haverá livramento para os sobreviventes, para aqueles a quem o SENHOR chamar.", "acf": "E há de ser que, depois derramarei o meu Espírito sobre toda a carne, e vossos filhos e vossas filhas profetizarão, os vossos velhos terão sonhos, os vossos jovens terão visões. E também sobre os servos e sobre as servas naqueles dias derramarei o meu Espírito. E mostrarei prodígios no céu, e na terra, sangue e fogo, e colunas de fumaça. O sol se converterá em trevas, e a lua em sangue, antes que venha o grande e terrível dia do SENHOR. E há de ser que todo aquele que invocar o nome do SENHOR será salvo; porque no monte Sião e em Jerusalém haverá livramento, assim como disse o SENHOR, e entre os sobreviventes, aqueles que o SENHOR chamar."}
+          },
+        ]
+      },
+      {
+        dia: "Segunda-feira",
+        titulo: "Pentecostes",
+        resumo: "No Pentecostes, Pedro identificou a descida do Espírito Santo como o cumprimento inaugural da profecia de Joel, caracterizando a 'chuva temporã' que fez brotar e fortaleceu a igreja cristã primitiva.\n\nO cumprimento final dessa profecia ocorrerá pouco antes do fim por meio da 'chuva serôdia'. Assim como no ministério apostólico, os profetas do tempo do fim têm a missão de chamar o povo ao arrependimento genuíno e apontar para a salvação exclusiva em Jesus.",
+        perguntas: [
+          {
+            pergunta: "Leia Atos 2:1-21. Por que Pedro citou Joel no contexto da primeira vinda de Cristo? Que papel a profecia desempenha nessa passagem?",
+            resposta: "Pedro citou Joel para demonstrar que o derramamento do Espírito havia começado a se cumprir, servindo como advertência e apelo ao arrependimento diante da realidade do Messias.",
+            versoes: {"naa": "Ao cumprir-se o dia de Pentecostes, estavam todos reunidos no mesmo lugar. De repente, veio do céu um som, como de um vento impetuoso, e encheu toda a casa onde estavam sentados. E apareceram, distribuídas entre eles, línguas, como de fogo, as quais pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, segundo o Espírito lhes concedia que falassem. Estavam morando em Jerusalém judeus, homens piedosos, vindos de todas as nações debaixo do céu. Assim, quando se fez ouvir aquela voz, afluiu a multidão, que foi tomada de perplexidade, porque cada um os ouvia falar na sua própria língua. Estavam atônitos e se admiravam, dizendo: — Vejam! Não são galileus todos esses que aí estão falando? Então como os ouvimos falar, cada um em nossa própria língua materna? Somos partos, medos, elamitas e os naturais da Mesopotâmia, Judeia, Capadócia, Ponto e Ásia, da Frígia, da Panfília, do Egito e das regiões da Líbia, nas imediações de Cirene, e romanos que aqui residem, tanto judeus como prosélitos, cretenses e árabes. Como os ouvimos falar sobre as grandezas de Deus em nossas próprias línguas? Todos, atônitos e perplexos, perguntavam uns aos outros: — O que será que isso quer dizer? Outros, porém, zombando, diziam: — Estão bêbados! Então Pedro se levantou, junto com os onze, e, erguendo a voz, dirigiu-se à multidão nestes termos: — Homens da Judeia e todos vocês que moram em Jerusalém, tomem conhecimento disto e prestem atenção no que vou dizer. Estes homens não estão bêbados, como vocês estão pensando, porque são apenas nove horas da manhã. Mas o que está acontecendo é o que foi dito por meio do profeta Joel: “E acontecerá nos últimos dias, diz Deus, que derramarei o meu Espírito sobre toda a humanidade. Os filhos e as filhas de vocês profetizarão, os seus jovens terão visões, e os seus velhos sonharão. Até sobre os meus servos e sobre as minhas servas derramarei o meu Espírito naqueles dias, e profetizarão. Mostrarei prodígios em cima no céu e sinais embaixo na terra: sangue, fogo e nuvens de fumaça. O sol se transformará em trevas, e a lua, em sangue, antes que venha o grande e glorioso Dia do Senhor. E acontecerá que todo aquele que invocar o nome do Senhor será salvo.”", "ntlh": "Quando chegou o dia de Pentecostes, todos os seguidores de Jesus estavam reunidos no mesmo lugar. De repente, veio do céu um barulho que parecia o de um vento soprando muito forte e esse barulho encheu toda a casa onde estavam sentados. Então todos viram umas coisas parecidas com chamas, que se espalharam como línguas de fogo; e cada pessoa foi tocada por uma dessas línguas. Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, de acordo com o poder que o Espírito dava a cada pessoa. Estavam morando ali em Jerusalém judeus religiosos vindos de todas as nações do mundo. Quando ouviram aquele barulho, uma multidão deles se ajuntou, e todos ficaram muito admirados porque cada um podia entender na sua própria língua o que os seguidores de Jesus estavam dizendo. A multidão ficou admirada e espantada e comentava: — Estas pessoas que estão falando assim são da Galileia! Como é que cada um de nós as ouvimos falar na nossa própria língua? Nós somos da Pártia, da Média, do Elão, da Mesopotâmia, da Judeia, da Capadócia, do Ponto, da província da Ásia, da Frígia, da Panfília, do Egito e das regiões da Líbia que ficam perto de Cirene. Alguns de nós são de Roma. Uns são judeus, e outros, convertidos ao Judaísmo. Alguns são de Creta, e outros, da Arábia. E como é que todos estamos ouvindo essa gente falar em nossa própria língua a respeito das grandes coisas que Deus tem feito? Todos estavam admirados, sem saberem o que pensar, e perguntavam uns aos outros: — O que será que isso quer dizer? Mas outros zombavam, dizendo: — Esse pessoal está bêbado! Então Pedro se levantou, junto com os outros onze apóstolos, e em voz bem alta começou a dizer à multidão: — Meus amigos judeus e todos vocês que moram em Jerusalém, prestem atenção e escutem o que eu vou dizer! Estas pessoas não estão bêbadas, como vocês estão pensando, pois são apenas nove horas da manhã. O que, de fato, está acontecendo é o que o profeta Joel disse: “É isto o que eu vou fazer nos últimos dias — diz Deus: Derramarei o meu Espírito sobre todas as pessoas. Os filhos e as filhas de vocês anunciarão a minha mensagem; os moços terão visões, e os velhos sonharão . Sim, eu derramarei o meu Espírito sobre os meus servos e as minhas servas, e naqueles dias eles também anunciarão a minha mensagem. Em cima, no céu, farei com que apareçam coisas espantosas; e embaixo, na terra, farei milagres. Haverá sangue, e fogo, e nuvens de fumaça; o sol ficará escuro, e a lua se tornará cor de sangue, antes que chegue o grande e glorioso Dia do Senhor. Então todos os que pedirem a ajuda do Senhor serão salvos.”", "nvi": "Chegando o dia de Pentecoste, estavam todos reunidos num só lugar. De repente veio do céu um som, como de um vento muito forte, e encheu toda a casa na qual estavam assentados. E viram o que parecia línguas de fogo, que se separaram e pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo e começaram a falar noutras línguas, conforme o Espírito os capacitava. Havia em Jerusalém judeus, devotos a Deus, vindos de todas as nações do mundo. Ouvindo-se o som, ajuntou-se uma multidão que ficou perplexa, pois cada um os ouvia falar em sua própria língua. Atônitos e maravilhados, eles perguntavam: “Acaso não são galileus todos estes homens que estão falando? Então, como os ouvimos, cada um de nós, em nossa própria língua materna? Partos, medos e elamitas; habitantes da Mesopotâmia, Judeia e Capadócia, do Ponto e da província da Ásia, Frígia e Panfília, Egito e das partes da Líbia próximas a Cirene; visitantes vindos de Roma, tanto judeus como convertidos ao judaísmo; cretenses e árabes. Nós os ouvimos declarar as maravilhas de Deus em nossa própria língua!” Atônitos e perplexos, todos perguntavam uns aos outros: “Que significa isto?” Alguns outros, todavia, zombavam e diziam: “Eles beberam vinho demais”. Então Pedro levantou-se com os Onze e, em alta voz, dirigiu-se à multidão: “Homens da Judeia e todos os que vivem em Jerusalém, deixem-me explicar isto! Ouçam com atenção: estes homens não estão bêbados, como vocês supõem. Ainda são nove horas da manhã! Ao contrário, isto é o que foi predito pelo profeta Joel: “ ‘Nos últimos dias, diz Deus, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os jovens terão visões, os velhos terão sonhos. Sobre os meus servos e as minhas servas derramarei do meu Espírito naqueles dias, e eles profetizarão. Mostrarei maravilhas em cima, no céu, e sinais em baixo, na terra: sangue, fogo e nuvens de fumaça. O sol se tornará em trevas e a lua em sangue, antes que venha o grande e glorioso dia do Senhor. E todo aquele que invocar o nome do Senhor será salvo!’", "acf": "E, CUMPRINDO-SE o dia de Pentecostes, estavam todos concordemente no mesmo lugar; E de repente veio do céu um som, como de um vento veemente e impetuoso, e encheu toda a casa em que estavam assentados. E foram vistas por eles línguas repartidas, como que de fogo, as quais pousaram sobre cada um deles. E todos foram cheios do Espírito Santo, e começaram a falar noutras línguas, conforme o Espírito Santo lhes concedia que falassem. E em Jerusalém estavam habitando judeus, homens religiosos, de todas as nações que estão debaixo do céu. E, quando aquele som ocorreu, ajuntou-se uma multidão, e estava confusa, porque cada um os ouvia falar na sua própria língua. E todos pasmavam e se maravilhavam, dizendo uns aos outros: Pois quê! não são galileus todos esses homens que estão falando? Como, pois, os ouvimos, cada um, na nossa própria língua em que somos nascidos? Partos e medos, elamitas e os que habitam na Mesopotâmia, Judéia, Capadócia, Ponto e Ásia, E Frígia e Panfília, Egito e partes da Líbia, junto a Cirene, e forasteiros romanos, tanto judeus como prosélitos, Cretenses e árabes, todos nós temos ouvido em nossas próprias línguas falar das grandezas de Deus. E todos se maravilhavam e estavam suspensos, dizendo uns para os outros: Que quer isto dizer? E outros, zombando, diziam: Estão cheios de mosto. Pedro, porém, pondo-se em pé com os onze, levantou a sua voz, e disse-lhes: Homens judeus, e todos os que habitais em Jerusalém, seja-vos isto notório, e escutai as minhas palavras. Estes homens não estão embriagados, como vós pensais, sendo a terceira hora do dia. Mas isto é o que foi dito pelo profeta Joel: E nos últimos dias acontecerá, diz Deus, Que do meu Espírito derramarei sobre toda a carne; E os vossos filhos e as vossas filhas profetizarão, Os vossos jovens terão visões, E os vossos velhos terão sonhos; E também do meu Espírito derramarei sobre os meus servos e as minhas servas naqueles dias, e profetizarão; E farei aparecer prodígios em cima, no céu; E sinais em baixo na terra, Sangue, fogo e vapor de fumo. O sol se converterá em trevas, E a lua em sangue, Antes de chegar o grande e glorioso dia do Senhor; E acontecerá que todo aquele que invocar o nome do Senhor será salvo."}
+          },
+        ]
+      },
+      {
+        dia: "Terça-feira",
+        titulo: "Dons do Espírito",
+        resumo: "O Espírito Santo concede dons à igreja com o objetivo de edificar a comunidade dos crentes e capacitá-la para a proclamação do evangelho. Entre esses dons, a profecia figura de maneira proeminente em todas as listas de Paulo no Novo Testamento.\n\nO verdadeiro mensageiro de Deus é chamado pelo Senhor, apresenta mensagens em perfeita harmonia com as Escrituras e manifesta frutos divinos em seu viver, constituindo uma proteção indispensável contra os falsos profetas do tempo do fim.",
+        perguntas: [
+          {
+            pergunta: "Leia Efésios 4:11-14. Por que Deus concede esses dons à igreja? De que maneira o dom de profecia contribui para o cumprimento dos planos de Deus para a igreja?",
+            resposta: "Deus concede os dons para aperfeiçoar os santos, edificar o corpo de Cristo e evitar enganos doutrinários, conduzindo a igreja à unidade e maturidade na fé.",
+            versoes: {"naa": "E ele mesmo concedeu uns para apóstolos, outros para profetas, outros para evangelistas e outros para pastores e mestres, com vistas ao aperfeiçoamento dos santos para o desempenho do seu serviço, para a edificação do corpo de Cristo, até que todos cheguemos à unidade da fé e do pleno conhecimento do Filho de Deus, ao estado de pessoa madura, à medida da estatura da plenitude de Cristo, para que não mais sejamos como crianças, arrastados pelas ondas e levados de um lado para outro por qualquer vento de doutrina, pela artimanha das pessoas, pela astúcia com que induzem ao erro.", "ntlh": "Foi ele quem “deu dons às pessoas”. Ele escolheu alguns para serem apóstolos, outros para profetas, outros para evangelistas e ainda outros para pastores e mestres da Igreja. Ele fez isso para preparar o povo de Deus para o serviço cristão, a fim de construir o corpo de Cristo. Desse modo todos nós chegaremos a ser um na nossa fé e no nosso conhecimento do Filho de Deus. E assim seremos pessoas maduras e alcançaremos a altura espiritual de Cristo. Então não seremos mais como crianças, arrastados pelas ondas e empurrados por qualquer vento de ensinamentos de pessoas falsas. Essas pessoas inventam mentiras e, por meio delas, levam outros para caminhos errados.", "nvi": "E ele designou alguns para apóstolos, outros para profetas, outros para evangelistas, e outros para pastores e mestres, com o fim de preparar os santos para a obra do ministério, para que o corpo de Cristo seja edificado, até que todos alcancemos a unidade da fé e do conhecimento do Filho de Deus, e cheguemos à maturidade, atingindo a medida da plenitude de Cristo. O propósito é que não sejamos mais como crianças, levados de um lado para outro pelas ondas, nem jogados para cá e para lá por todo vento de doutrina e pela astúcia e esperteza de homens que induzem ao erro.", "acf": "E ele mesmo deu uns para apóstolos, e outros para profetas, e outros para evangelistas, e outros para pastores e doutores, Querendo o aperfeiçoamento dos santos, para a obra do ministério, para edificação do corpo de Cristo; Até que todos cheguemos à unidade da fé, e ao conhecimento do Filho de Deus, a homem perfeito, à medida da estatura completa de Cristo, Para que não sejamos mais meninos inconstantes, levados em roda por todo o vento de doutrina, pelo engano dos homens que com astúcia enganam fraudulosamente."}
+          },
+        ]
+      },
+      {
+        dia: "Quarta-feira",
+        titulo: "O remanescente do tempo do fim",
+        resumo: "O livro do Apocalipse aponta duas marcas essenciais da igreja remanescente nos últimos dias: a fidelidade aos Dez Mandamentos de Deus — incluindo o sábado — e a posse do 'testemunho de Jesus'.\n\nA comparação entre Apocalipse 19:10 e 22:8-9 deixa explícito que o testemunho de Jesus equivale ao espírito de profecia. Isso confirma que Cristo Se comunica diretamente com Seu povo no fim dos tempos por meio do ministério profético.",
+        perguntas: [
+          {
+            pergunta: "Leia Apocalipse 12:17. O que é o “testemunho de Jesus”? Compare Apocalipse 19:10 com Apocalipse 22:8, 9.",
+            resposta: "O testemunho de Jesus é a manifestação da Sua própria voz e direção comunicada à igreja por meio do dom de profecia.",
+            versoes: {"naa": "O dragão ficou irado com a mulher e foi travar guerra com o restante da descendência dela, ou seja, os que guardam os mandamentos de Deus e têm o testemunho de Jesus.", "ntlh": "O dragão ficou furioso com a mulher e foi combater contra o resto dos descendentes dela, isto é, aqueles que obedecem aos mandamentos de Deus e são fiéis à verdade revelada por Jesus.", "nvi": "O dragão irou-se contra a mulher e saiu para guerrear contra o restante da sua descendência, os que obedecem aos mandamentos de Deus e se mantêm fiéis ao testemunho de Jesus.", "acf": "E o dragão irou-se contra a mulher, e foi fazer guerra ao remanescente da sua semente, os que guardam os mandamentos de Deus, e têm o testemunho de Jesus Cristo."}
+          },
+        ]
+      },
+      {
+        dia: "Quinta-feira",
+        titulo: "Manifestações atuais",
+        resumo: "O Pentecostes antecipou em menor escala o poder do derramamento final do Espírito Santo sob a chuva serôdia, cujo objetivo é preparar uma igreja missionária e amadurecer os campos para a colheita.\n\nAs manifestações proféticas legítimas dos últimos dias se distinguem por exaltar a Cristo, convocar ao arrependimento e motivar a missão. Essas três características definiram com clareza todo o ministério exercido por Ellen G. White.",
+        perguntas: [
+          {
+            pergunta: "Leia Atos 2:36-42. Qual foi a mensagem central do sermão de Pedro no dia de Pentecostes? Como o público reagiu à sua pregação?",
+            resposta: "A mensagem central foi que Jesus, a quem crucificaram, é Senhor e Cristo; comovidos, três mil ouvintes se arrependeram e foram batizados.",
+            versoes: {"naa": "— Portanto, toda a casa de Israel esteja absolutamente certa de que a este Jesus, que vocês crucificaram, Deus o fez Senhor e Cristo. Quando ouviram isso, ficaram muito comovidos e perguntaram a Pedro e aos demais apóstolos: — Que faremos, irmãos? Pedro respondeu: — Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para remissão dos seus pecados, e vocês receberão o dom do Espírito Santo. Porque a promessa é para vocês e para os seus filhos, e para todos os que ainda estão longe, isto é, para todos aqueles que o Senhor, nosso Deus, chamar. Com muitas outras palavras deu testemunho e exortava-os, dizendo: — Salvem-se desta geração perversa. Então os que aceitaram a palavra de Pedro foram batizados, havendo um acréscimo naquele dia de quase três mil pessoas. E perseveravam na doutrina dos apóstolos e na comunhão, no partir do pão e nas orações.", "ntlh": "Todo o povo de Israel deve ficar bem certo de que este Jesus que vocês crucificaram é aquele que Deus tornou Senhor e Messias. Quando ouviram isso, todos ficaram muito aflitos e perguntaram a Pedro e aos outros apóstolos: — Irmãos, o que devemos fazer? Pedro respondeu: — Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para que os seus pecados sejam perdoados, e vocês receberão de Deus o Espírito Santo. Pois essa promessa é para vocês, para os seus filhos e para todos os que estão longe, isto é, para todos aqueles que o Senhor, nosso Deus, chamar. Pedro continuou a dar o seu testemunho e, com muitas outras explicações, procurou convencê-los, dizendo: — Saiam do meio dessa gente má e salvem-se! Muitos acreditaram na mensagem de Pedro e foram batizados. Naquele dia quase três mil se juntaram ao grupo dos seguidores de Jesus. E todos continuavam firmes, seguindo os ensinamentos dos apóstolos, vivendo em amor cristão, partindo o pão juntos e fazendo orações.", "nvi": "“Portanto, que todo o Israel fique certo disto: Este Jesus, a quem vocês crucificaram, Deus o fez Senhor e Cristo”. Quando ouviram isso, ficaram aflitos em seu coração e perguntaram a Pedro e aos outros apóstolos: “Irmãos, que faremos?” Pedro respondeu: “Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para perdão dos seus pecados, e receberão o dom do Espírito Santo. Pois a promessa é para vocês, para os seus filhos e para todos os que estão longe, para todos quantos o Senhor, o nosso Deus, chamar”. Com muitas outras palavras os advertia e insistia com eles: “Salvem-se desta geração corrompida!” Os que aceitaram a mensagem foram batizados, e naquele dia houve um acréscimo de cerca de três mil pessoas. Eles se dedicavam ao ensino dos apóstolos e à comunhão, ao partir do pão e às orações.", "acf": "Saiba, pois, com certeza toda a casa de Israel que a esse Jesus, a quem vós crucificastes, Deus o fez Senhor e Cristo. E, ouvindo eles isto, compungiram-se em seu coração, e perguntaram a Pedro e aos demais apóstolos: Que faremos, homens irmãos? E disse-lhes Pedro: Arrependei-vos, e cada um de vós seja batizado em nome de Jesus Cristo, para perdão dos pecados; e recebereis o dom do Espírito Santo; Porque a promessa vos diz respeito a vós, a vossos filhos, e a todos os que estão longe, a tantos quantos Deus nosso Senhor chamar. E com muitas outras palavras isto testificava, e os exortava, dizendo: Salvai-vos desta geração perversa. De sorte que foram batizados os que de bom grado receberam a sua palavra; e naquele dia agregaram-se quase três mil almas, E perseveravam na doutrina dos apóstolos, e na comunhão, e no partir do pão, e nas orações."}
+          },
+        ]
+      },
+      {
+        dia: "Sexta-feira",
+        titulo: "Compromisso com a missão",
+        resumo: "A finalidade essencial dos dons espirituais e do dom profético é impulsionar os crentes a um compromisso inabalável com a proclamação das três mensagens angélicas, mantendo a cruz de Cristo no centro de cada verdade ensinada.\n\nSatanás busca neutralizar a influência do Espírito de Profecia semeando desconfiança ou tentando tornar os escritos de Ellen White esquecidos. A igreja é fortalecida quando cada membro estuda essas mensagens e se engaja ativamente no salvamento de almas.",
+        perguntas: [
+        ]
+      },
+    ],
+    estudoProfessor: {
+      "titulo": "Revelações Proféticas no Tempo do Fim",
+      "subtitulo": "",
+      "versoChave": "E acontecerá depois que derramarei o meu Espírito sobre toda a humanidade; os filhos e as filhas de vocês profetizarão. (Joel 2:28)",
+      "objetivo": "Compreender a continuidade e a função do dom profético no tempo do fim para edificar o remanescente e impulsionar a missão global.",
+      "slides": [
+        {
+          "numero": 1,
+          "rotulo": "Capa",
+          "titulo": "A Promessa Universal do Espírito em Joel 2:28-29",
+          "subtitulo": "",
+          "topicos": [
+            "Verso-Chave: E acontecerá depois que derramarei o meu Espírito sobre toda a humanidade; os filhos e as filhas de vocês profetizarão. (Joel 2:28)",
+            "Objetivo da Aula: Compreender a continuidade e a função do dom profético no tempo do fim para edificar o remanescente e impulsionar a missão global.",
+            "A promessa de Joel anuncia um derramamento abrangente do Espírito Santo sobre toda a humanidade sem distinção de idade, gênero ou classe.",
+            "Deus estabeleceu a manifestação de dons espirituais para orientar o Seu povo em momentos decisivos da história e na crise do tempo do fim.",
+            "O dom profético atua como guia seguro para conduzir os crentes à Bíblia e preparar uma comunidade madura para a breve volta de Cristo.",
+            "A experiência espiritual do remanescente exige a busca ativa pelo batismo do Espírito Santo e o engajamento pessoal na missão evangelística."
+          ],
+          "nota": "Iniciar a aula destacando a relevância da orientação profética no tempo do fim e incentivando a participação ativa dos alunos."
+        },
+        {
+          "numero": 2,
+          "rotulo": "Aprofundamento Introdutório",
+          "titulo": "A Inexistência de Cláusula de Caducidade em 1 Coríntios 1:7-8",
+          "subtitulo": "",
+          "topicos": [
+            "As Escrituras não estabelecem qualquer data de validade para a cessação dos dons espirituais antes da segunda vinda gloriosa de Jesus.",
+            "A posição continuísta apoia-se no ensino bíblico de que a igreja necessita de todos os dons para alcançar a maturidade até o fim dos tempos.",
+            "O argumento da necessidade demonstra que Deus concede revelações proféticas para proteger Seu povo contra os enganos do tempo do fim.",
+            "A rejeição dos dons proféticos priva a comunidade de fé da capacitação necessária para enfrentar os grandes desafios dos últimos dias."
+          ],
+          "nota": "Explicar a diferença entre o posicionamento cessacionista e continuísta com base nos textos paulinos sobre a permanência dos dons."
+        },
+        {
+          "numero": 3,
+          "rotulo": "Contexto Profético de Joel",
+          "titulo": "A Estrutura das Profecias Apocalípticas em Joel 2:30-31",
+          "subtitulo": "",
+          "topicos": [
+            "Joel distingue entre a profecia clássica ligada a eventos locais e a profecia apocalíptica marcada por grandes sinais de alcance cósmico.",
+            "Os sinais no sol, na lua e nas estrelas situam o cumprimento definitivo da promessa no período imediatamente anterior ao dia do Senhor.",
+            "A linguagem simbólica utilizada por Joel aponta para um mover sobrenatural de alcance global na fase final do grande conflito.",
+            "O derramamento do Espírito no tempo do fim visa preparar a terra para a colheita final e conduzir os pecadores ao verdadeiro arrepender."
+          ],
+          "nota": "Diferenciar profecia clássica e apocalíptica ajudando a classe a identificar os marcos temporais do cumprimento de Joel."
+        },
+        {
+          "numero": 4,
+          "rotulo": "O Cumprimento no Pentecostes",
+          "titulo": "A Manifestação da Chuva Temporã em Atos 2:16-17",
+          "subtitulo": "",
+          "topicos": [
+            "O apóstolo Pedro identificou o derramamento do Espírito no Pentecostes como o início do cumprimento da promessa profetizada por Joel.",
+            "O milagre das línguas em Atos permitiu a pregação fluente do evangelho a pessoas de diversas nações reunidas na cidade de Jerusalém.",
+            "A concessão de idiomas reais visava vencer barreiras linguísticas e acelerar a proclamação da mensagem da salvação no primeiro século.",
+            "O foco da pregação no Pentecostes não esteve nos sinais vistosos, mas na exaltação de Cristo crucificado e na chamada ao arrependimento."
+          ],
+          "nota": "Ressaltar que os dons sempre possuem finalidade missionária e nunca devem ser buscados como exibição ostensiva ou busca de poder."
+        },
+        {
+          "numero": 5,
+          "rotulo": "As Duas Chuvas Espirituais",
+          "titulo": "A Chuva Temporã e a Chuva Cerôdia em Joel 2:23",
+          "subtitulo": "",
+          "topicos": [
+            "A agricultura da antiga Palestina ilustra as duas fases do derramamento do Espírito Santo na história do desenvolvimento da igreja.",
+            "A chuva temporã fez germinar a semente no Pentecostes capacitando os discípulos para o início da evangelização do mundo conhecido.",
+            "A chuva cerôdia será concedida no final da história para amadurecer os frutos e preparar o povo de Deus para a grande colheita final.",
+            "A preparação individual diária é indispensável para que o crente possa receber a plenitude do Espírito na fase da chuva cerôdia."
+          ],
+          "nota": "Utilizar a metáfora agrícola para explicar a progressão do trabalho do Espírito Santo até o encerramento do tempo da graça."
+        },
+        {
+          "numero": 6,
+          "rotulo": "Propósito dos Dons Espirituais",
+          "titulo": "Edificação e Maturidade do Corpo em Efésios 4:11-13",
+          "subtitulo": "",
+          "topicos": [
+            "Deus concedeu apóstolos, profetas, evangelistas, pastores e mestres com o propósito de capacitar os santos para o desempenho do serviço.",
+            "Os dons espirituais não são prêmios de mérito pessoal, mas ferramentas concedidas pelo Espírito Santo para a edificação da igreja.",
+            "A diversidade de dons garante a cooperação mútua impedindo que um único membro centralize todas as funções do corpo de Cristo.",
+            "A maturidade cristã e a unidade da fé são alcançadas à medida que cada membro exerce sua capacidade com amor e humildade servidora."
+          ],
+          "nota": "Enfatizar que cada crente recebeu ao menos um dom espiritual que deve ser colocado ativamente a serviço da comunidade e da missão."
+        },
+        {
+          "numero": 7,
+          "rotulo": "Diversidade e Unidade dos Dons",
+          "titulo": "A Distribuição Soberana do Espírito em 1 Coríntios 12:8-10",
+          "subtitulo": "",
+          "topicos": [
+            "O Espírito Santo distribui dons diferentes a cada crente visando ao bem comum e à expansão organizada do reino dos céus na terra.",
+            "A analogia do corpo humano demonstra que nenhuma função espiritual é inútil ou superior às demais na comunidade dos crentes.",
+            "O dom de profecia destaca-se nas listas paulinas como um meio de edificar, exortar e consolar o povo de Deus diante das provações.",
+            "O exercício de qualquer dom desconectado do amor cristão perde seu valor espiritual e corre o risco de gerar divisão e vaidade."
+          ],
+          "nota": "Promover a reflexão sobre a importância do amor como elemento qualificador de todos os dons exercidos no corpo de Cristo."
+        },
+        {
+          "numero": 8,
+          "rotulo": "Características do Dom Profético",
+          "titulo": "O Perfil do Mensageiro Verdadeiro em Números 12:6",
+          "subtitulo": "",
+          "topicos": [
+            "O profeta verdadeiro é chamado soberanamente por Deus e frequentemente manifesta senso de incapacidade diante da santa missão.",
+            "Deus comunica Suas mensagens aos profetas por meio de sonhos, visões divinas e declarações audíveis acompanhadas por sinais físicos.",
+            "A mensagem profética deve apresentar perfeita harmonia com as revelações anteriores pois o Senhor não se contradiz em Sua palavra.",
+            "O fruto da vida do profeta e a fidelidade doutrinária comprovam a origem divina da mensagem comunicada ao povo de Deus no tempo."
+          ],
+          "nota": "Apresentar os critérios bíblicos que permitem à igreja discernir entre o verdadeiro dom profético e as manifestações enganosas."
+        },
+        {
+          "numero": 9,
+          "rotulo": "A Identidade do Remanescente",
+          "titulo": "As Marcas da Igreja Verdadeira em Apocalipse 12:17",
+          "subtitulo": "",
+          "topicos": [
+            "O texto de Apocalipse 12 aponta para o conflito final entre o dragão e o remanescente da descendência da mulher no tempo do fim.",
+            "A primeira marca identificadora do remanescente é a obediência amorosa aos mandamentos de Deus incluindo o sábado do quarto mandamento.",
+            "A segunda marca distintiva é a posse do testemunho de Jesus que orienta e protege o povo contra as sutilezas de Satanás no fim.",
+            "A igreja verdadeira não se define por tradições humanas, mas por sua fidelidade irrestrita à lei de Deus e à orientação profética."
+          ],
+          "nota": "Analisar com a classe a importância doutrinária e prática das duas características da igreja remanescente no livro de Apocalipse."
+        },
+        {
+          "numero": 10,
+          "rotulo": "O Testemunho de Jesus",
+          "titulo": "A Definição do Espírito de Profecia em Apocalipse 19:10",
+          "subtitulo": "",
+          "topicos": [
+            "A própria Bíblia explica que o testemunho de Jesus é a manifestação viva do espírito de profecia no meio da comunidade dos crentes.",
+            "Ao comparar Apocalipse 19 com Apocalipse 22 percebe-se que ter o testemunho de Jesus significa contar com a voz dos profetas de Deus.",
+            "O testemunho de Jesus é a mensagem enviada pelo próprio Cristo para instruir, advertir e encorajar Sua igreja nos últimos dias.",
+            "A presença do dom profético no remanescente confirma o cuidado contínuo de Cristo em guiar Seu povo em meio às trevas espirituais."
+          ],
+          "nota": "Esclarecer o significado bíblico do termo Espírito de Profecia demonstrando sua aplicação ao dom profético na igreja remanescente."
+        },
+        {
+          "numero": 11,
+          "rotulo": "O Dom Profético Moderno",
+          "titulo": "A Manifestação no Ministério de Ellen White em Isaías 8:20",
+          "subtitulo": "",
+          "topicos": [
+            "Os adventistas do sétimo dia reconhecem que o dom profético se manifestou de forma autêntica na vida e obra de Ellen G. White.",
+            "Os escritos de Ellen White não substituem nem complementam a Bíblia, mas atuam como uma luz menor que conduz à luz maior das Escrituras.",
+            "A função dos escritos proféticos modernos é chamar o povo de volta à Bíblia exaltando a Cristo e promovendo a santidade de vida.",
+            "Todo ensino presente nos escritos de Ellen White deve ser testado e verificado pela norma suprema da Palavra Sagrada de Deus."
+          ],
+          "nota": "Destacar a relação de subordinação dos escritos de Ellen White em relação à Bíblia Sagrada reforçando o princípio do Sola Scriptura."
+        },
+        {
+          "numero": 12,
+          "rotulo": "Critérios de Avaliação Profética",
+          "titulo": "Testando os Espíritos em 1 João 4:1",
+          "subtitulo": "",
+          "topicos": [
+            "A Bíblia ordena que a igreja teste todas as alegações proféticas para distinguir entre o ensino verdadeiro e as contrafeções do mal.",
+            "O primeiro teste exige que o profeta confesse a encarnação e a divindade de Jesus Cristo colocando-O como o centro de tudo.",
+            "O segundo teste avalia a harmonia da mensagem com a Bíblia e o cumprimento das predições feitas em nome do Senhor Deus.",
+            "O terceiro teste observa os frutos produzidos na vida do mensageiro e o impacto de suas palavras na edificação espiritual da igreja."
+          ],
+          "nota": "Ensinar a classe a aplicar os testes bíblicos para avaliar manifestações espirituais e proteger a comunidade contra enganos."
+        },
+        {
+          "numero": 13,
+          "rotulo": "O Chamado ao Arrependimento",
+          "titulo": "A Mensagem de Advertência em Atos 2:38-39",
+          "subtitulo": "",
+          "topicos": [
+            "As manifestações proféticas autênticas sempre conduzem os ouvintes ao profundo arrepender e à transformação do coração pecador.",
+            "O dom profético no tempo do fim desafia a igreja a abandonar a mornidão de Laodiceia e buscar uma experiência viva com Cristo.",
+            "A verdadeira mensagem de Deus confronta o pecado, mas oferece a graça graciosa e a justiça de Cristo para a salvação do crente.",
+            "O arrependimento sincero abre o caminho para a recepção da plenitude do Espírito Santo e para o testemunho poderoso no mundo."
+          ],
+          "nota": "Fazer uma aplicação prática sobre a necessidade de reavivamento e reforma pessoal como fruto do estudo da mensagem profética."
+        },
+        {
+          "numero": 14,
+          "rotulo": "Compromisso com a Missão",
+          "titulo": "A Capacitação para o Testemunho Global em Atos 1:8",
+          "subtitulo": "",
+          "topicos": [
+            "O objetivo supremo da concessão dos dons espirituais é capacitar a igreja para a proclamação do evangelho até os confins da terra.",
+            "Ellen White enfatizou que todos os membros da igreja são chamados a participar ativamente da obra evangelística no seu cotidiano.",
+            "A inatividade espiritual e a mornidão impedem o avanço da causa de Deus e privam o crente do poder do Espírito Santo em sua vida.",
+            "O remanescente possui a responsabilidade sagrada de anunciar as três mensagens angélicas a cada nação, tribo, língua e povo."
+          ],
+          "nota": "Desafiar os alunos a identificarem seus dons espirituais e se engajarem em projetos missionários locais e comunitários nesta semana."
+        },
+        {
+          "numero": 15,
+          "rotulo": "O Grande Conflito Final",
+          "titulo": "A Oposição de Satanás à Voz Profética em Apocalipse 16:14",
+          "subtitulo": "",
+          "topicos": [
+            "Satanás manifesta grande ira contra a igreja remanescente tentando desacreditar e neutralizar a voz profética concedida por Deus.",
+            "Os ataques modernos ao espírito de profecia buscam tornar os conselhos divinos irrelevantes ou distorcer a sua correta aplicação.",
+            "O inimigo promove contrafeções espirituais e falsos profetas para confundir as pessoas e desviá-las da verdade bíblica pura.",
+            "A firmeza da fé depende do estudo constante da Palavra de Deus e da aceitação humilde das orientações enviadas pelo Senhor."
+          ],
+          "nota": "Alertar a classe sobre as estratégias do inimigo para minar a confiança na mensagem profética e incentivar a vigilância espiritual."
+        },
+        {
+          "numero": 16,
+          "rotulo": "A Preparação para a Colheita",
+          "titulo": "A Proclamação da Verdade Presente em Apocalipse 14:6-7",
+          "subtitulo": "",
+          "topicos": [
+            "A mensagem do tempo do fim chama a humanidade a temer a Deus, a dar-Lhe glória e a adorar o Criador dos céus e da terra inteira.",
+            "O juízo de Deus está em andamento no santuário celestial exigindo um posicionamento claro e definitivo de cada ser humano.",
+            "O dom profético atua como um holofote que ilumina a mensagem das três mensagens angélicas e prepara o mundo para a colheita.",
+            "Os crentes fiéis devem refletir o caráter de Cristo para que a luz do evangelho brilhe com poder através de suas vidas redimidas."
+          ],
+          "nota": "Relacionar a mensagem das três mensagens angélicas de Apocalipse 14 com a preparação final do povo de Deus para a segunda vinda."
+        },
+        {
+          "numero": 17,
+          "rotulo": "Síntese Doutrinária e Prática",
+          "titulo": "Fidelidade ao Senhor e Seus Profetas em 2 Crônicas 20:20",
+          "subtitulo": "",
+          "topicos": [
+            "Crer no Senhor Nosso Deus produz segurança espiritual enquanto crer nos Seus profetas assegura a verdadeira prosperidade na fé.",
+            "A harmonia entre os mandamentos de Deus e o testemunho de Jesus constitui a fortaleza inabalável do remanescente no tempo do fim.",
+            "Os dons espirituais permanecem ativos na igreja promovendo a unidade, a maturidade e a eficiência no cumprimento da grande comissão.",
+            "A aceitação consciente da orientação profética conduz a comunidade a um estado de constante prontidão para a volta do Salvador."
+          ],
+          "nota": "Recapitular os pontos fundamentais da lição ressaltando a integração perfeita entre a lei de Deus e a voz dos profetas no fim."
+        },
+        {
+          "numero": 18,
+          "rotulo": "Conclusão e Apelo ao Compromisso",
+          "titulo": "Permanecendo Firmes até o Fim em Apocalipse 22:12-14",
+          "subtitulo": "",
+          "topicos": [
+            "Jesus promete voltar em breve trazendo consigo a recompensa para dar a cada um segundo a sua obra realizada neste mundo presente.",
+            "Os que lavam suas vestes no sangue do Cordeiro e guardam Seus mandamentos terão direito à árvore da vida e à cidade santa.",
+            "O apelo final do Espírito Santo e da esposa convida a todos os sedentos a virem e tomarem de graça da água da vida eterna amém.",
+            "A resposta do crente deve ser o compromisso renovado de viver em santidade e anunciar com fervor a esperança da segunda vinda."
+          ],
+          "nota": "Concluir a aula com um apelo fervoroso à entrega total a Cristo e à dedicação ativa no trabalho de salvar almas para a eternidade."
+        }
+      ],
+      "aprofundamentos": [
+        {
+          "titulo": "A Perenidade dos Dons Espirituais e a Refutação do Cessacionismo",
+          "texto": "O estudo dos dons espirituais no Novo Testamento revela uma concessão perene e contínua feita pelo Espírito Santo à igreja de Cristo. A posição cessacionista, que defende o encerramento dos dons extraordinários após a era apostólica, carece de fundamentação exegética bíblica. Textos como Primeira aos Coríntios capítulo 1 verso 7 e Efésios capítulo 4 indicam claramente que os dons são concedidos para a edificação do corpo até que todos cheguemos à unidade da fé e à estatura da plenitude de Cristo.\n\nA justificativa cessacionista frequentemente surge como reação ao uso inadequado dos dons em movimentos carismáticos ou neopentecostais contemporâneos. Contudo, o abuso de um dom espiritual não anula o seu uso legítimo estabelecido por Deus. A Bíblia ensina que a manifestação do Espírito é concedida visando a um fim proveitoso, operando com ordem, decência e harmonia doutrinária. Negar a vigência dos dons no tempo do fim é privar a igreja do poder essencial para cumprir a missão evangélica.\n\nNo contexto adventista, o continuísmo é compreendido como a permanência de todas as capacidades espirituais até a segunda vinda de Jesus. O argumento da necessidade demonstra que, diante do engano e da sofisticação das forças espirituais do mal nos últimos dias, o povo de Deus necessita mais do que nunca da orientação profética. Assim, o dom profético permanece como uma dádiva viva para instruir, edificar e consolar os fiéis no limiar da eternidade.",
+          "paragrafos": [
+            "O estudo dos dons espirituais no Novo Testamento revela uma concessão perene e contínua feita pelo Espírito Santo à igreja de Cristo. A posição cessacionista, que defende o encerramento dos dons extraordinários após a era apostólica, carece de fundamentação exegética bíblica. Textos como Primeira aos Coríntios capítulo 1 verso 7 e Efésios capítulo 4 indicam claramente que os dons são concedidos para a edificação do corpo até que todos cheguemos à unidade da fé e à estatura da plenitude de Cristo.",
+            "A justificativa cessacionista frequentemente surge como reação ao uso inadequado dos dons em movimentos carismáticos ou neopentecostais contemporâneos. Contudo, o abuso de um dom espiritual não anula o seu uso legítimo estabelecido por Deus. A Bíblia ensina que a manifestação do Espírito é concedida visando a um fim proveitoso, operando com ordem, decência e harmonia doutrinária. Negar a vigência dos dons no tempo do fim é privar a igreja do poder essencial para cumprir a missão evangélica.",
+            "No contexto adventista, o continuísmo é compreendido como a permanência de todas as capacidades espirituais até a segunda vinda de Jesus. O argumento da necessidade demonstra que, diante do engano e da sofisticação das forças espirituais do mal nos últimos dias, o povo de Deus necessita mais do que nunca da orientação profética. Assim, o dom profético permanece como uma dádiva viva para instruir, edificar e consolar os fiéis no limiar da eternidade."
+          ]
+        },
+        {
+          "titulo": "A Hermenêutica Apocalíptica e as Duas Chuvas do Espírito Santo",
+          "texto": "A profecia de Joel capítulo 2 estabelece uma moldura hermenêutica fundamental para a compreensão da atuação do Espírito Santo na história da redenção. Diferenciando-se da profecia clássica condicional, a visão de Joel possui caráter apocalíptico e aponta para o tempo do fim, relacionando o derramamento espiritual a sinais cósmicos no sol, na lua e nas estrelas. Esta promessa abrange toda a humanidade, superando barreiras sociais, de gênero e de idade.\n\nA metáfora agrícola das duas chuvas empregada por Joel e reafirmada no Novo Testamento elucida o desenvolvimento histórico da missão cristã. A chuva temporã ocorreu por ocasião do Pentecostes, quando os discípulos receberam o poder do Espírito Santo para semear a mensagem do evangelho no mundo greco-romano. Aquele derramamento inicial representou o cumprimento parcial da profecia, capacitando a igreja nascente para um testemunho corajoso e frutífero.\n\nA chuva cerôdia, por sua vez, refere-se ao derramamento pleno do Espírito Santo reservado para o término da colheita espiritual da terra. Esta capacitação especial prepara o remanescente para proclamar o alto clamor e suportar as provações finais do grande conflito. A recepção da chuva cerôdia exige uma experiência prévia de purificação, arrependimento e busca diária da presença de Deus sob a influência constante da chuva temporã.",
+          "paragrafos": [
+            "A profecia de Joel capítulo 2 estabelece uma moldura hermenêutica fundamental para a compreensão da atuação do Espírito Santo na história da redenção. Diferenciando-se da profecia clássica condicional, a visão de Joel possui caráter apocalíptico e aponta para o tempo do fim, relacionando o derramamento espiritual a sinais cósmicos no sol, na lua e nas estrelas. Esta promessa abrange toda a humanidade, superando barreiras sociais, de gênero e de idade.",
+            "A metáfora agrícola das duas chuvas empregada por Joel e reafirmada no Novo Testamento elucida o desenvolvimento histórico da missão cristã. A chuva temporã ocorreu por ocasião do Pentecostes, quando os discípulos receberam o poder do Espírito Santo para semear a mensagem do evangelho no mundo greco-romano. Aquele derramamento inicial representou o cumprimento parcial da profecia, capacitando a igreja nascente para um testemunho corajoso e frutífero.",
+            "A chuva cerôdia, por sua vez, refere-se ao derramamento pleno do Espírito Santo reservado para o término da colheita espiritual da terra. Esta capacitação especial prepara o remanescente para proclamar o alto clamor e suportar as provações finais do grande conflito. A recepção da chuva cerôdia exige uma experiência prévia de purificação, arrependimento e busca diária da presença de Deus sob a influência constante da chuva temporã."
+          ]
+        },
+        {
+          "titulo": "O Testemunho de Jesus e a Identidade Profética do Remanescente",
+          "texto": "O livro de Apocalipse no capítulo 12 verso 17 apresenta os traços distintivos da igreja remanescente no tempo do fim. Em meio ao conflito travado pelo dragão contra a semente da mulher, o povo de Deus é identificado por duas características inegociáveis: a obediência aos mandamentos de Deus e a posse do testemunho de Jesus. Esta dupla identidade garante a ancoragem doutrinária e a orientação espiritual da comunidade dos crentes.\n\nA definição do testemunho de Jesus é esclarecida no próprio texto apocalíptico em Apocalipse capítulo 19 verso 10, onde o anjo afirma categoricamente que o testemunho de Jesus é o espírito de profecia. Ao comparar com Apocalipse capítulo 22 verso 9, percebe-se que possuir o testemunho de Jesus significa ter no meio da comunidade os profetas que comunicam a revelação de Cristo. Trata-se do testemunho originado em Jesus e transmitido por meio do dom profético.\n\nEsta marca profética não torna a igreja soberba nem concede infalibilidade aos seus membros, mas aumenta a sua responsabilidade perante a luz recebida. O dom profético no remanescente atua como uma voz de advertência e instrução para preservar o povo na verdade bíblica pura. Assim, a igreja verdadeira guarda os Dez Mandamentos, incluindo o sábado, e aceita de coração a orientação profética enviada por Jesus para o tempo do fim.",
+          "paragrafos": [
+            "O livro de Apocalipse no capítulo 12 verso 17 apresenta os traços distintivos da igreja remanescente no tempo do fim. Em meio ao conflito travado pelo dragão contra a semente da mulher, o povo de Deus é identificado por duas características inegociáveis: a obediência aos mandamentos de Deus e a posse do testemunho de Jesus. Esta dupla identidade garante a ancoragem doutrinária e a orientação espiritual da comunidade dos crentes.",
+            "A definição do testemunho de Jesus é esclarecida no próprio texto apocalíptico em Apocalipse capítulo 19 verso 10, onde o anjo afirma categoricamente que o testemunho de Jesus é o espírito de profecia. Ao comparar com Apocalipse capítulo 22 verso 9, percebe-se que possuir o testemunho de Jesus significa ter no meio da comunidade os profetas que comunicam a revelação de Cristo. Trata-se do testemunho originado em Jesus e transmitido por meio do dom profético.",
+            "Esta marca profética não torna a igreja soberba nem concede infalibilidade aos seus membros, mas aumenta a sua responsabilidade perante a luz recebida. O dom profético no remanescente atua como uma voz de advertência e instrução para preservar o povo na verdade bíblica pura. Assim, a igreja verdadeira guarda os Dez Mandamentos, incluindo o sábado, e aceita de coração a orientação profética enviada por Jesus para o tempo do fim."
+          ]
+        },
+        {
+          "titulo": "O Papel dos Escritos de Ellen White e a Relação com o Sola Scriptura",
+          "texto": "A crença adventista no ministério profético de Ellen G. White fundamenta-se estritamente no cumprimento dos testes bíblicos e na identificação com o remanescente de Apocalipse 12:17. Ao longo de mais de sete décadas de ministério, os escritos de Ellen White demonstraram perfeita harmonia com as Escrituras Sagradas, exaltando a pessoa de Jesus Cristo como o único Salvador e Senhor, e chamando os leitores ao arrependimento e à santificação de vida.\n\nÉ imperativo ressaltar a relação de subordinação entre os escritos proféticos modernos e o cânon bíblico. Ellen White definiu seu próprio ministério como uma luz menor destinada a guiar homens e mulheres à luz maior da Bíblia. Seus escritos não adicionam novos dogmas nem substituem a autoridade bíblica; ao contrário, atuam como um filtro profético que elimina as tradições humanas e aponta para a Bíblia como a única regra infalível de fé e de prática.\n\nOs conselhos inspirados de Ellen White forneceram orientação prática indispensável para a organização institucional, educacional, médica e missionária da Igreja Adventista do Sétimo Dia. Rejeitar ou negligenciar esta orientação profética debilita o testemunho da igreja e a expõe aos enganos do tempo do fim. A atitude correta do crente consiste em estudar esses escritos com mente aberta, aplicando seus princípios cristalinos para acelerar a missão da igreja.",
+          "paragrafos": [
+            "A crença adventista no ministério profético de Ellen G. White fundamenta-se estritamente no cumprimento dos testes bíblicos e na identificação com o remanescente de Apocalipse 12:17. Ao longo de mais de sete décadas de ministério, os escritos de Ellen White demonstraram perfeita harmonia com as Escrituras Sagradas, exaltando a pessoa de Jesus Cristo como o único Salvador e Senhor, e chamando os leitores ao arrependimento e à santificação de vida.",
+            "É imperativo ressaltar a relação de subordinação entre os escritos proféticos modernos e o cânon bíblico. Ellen White definiu seu próprio ministério como uma luz menor destinada a guiar homens e mulheres à luz maior da Bíblia. Seus escritos não adicionam novos dogmas nem substituem a autoridade bíblica; ao contrário, atuam como um filtro profético que elimina as tradições humanas e aponta para a Bíblia como a única regra infalível de fé e de prática.",
+            "Os conselhos inspirados de Ellen White forneceram orientação prática indispensável para a organização institucional, educacional, médica e missionária da Igreja Adventista do Sétimo Dia. Rejeitar ou negligenciar esta orientação profética debilita o testemunho da igreja e a expõe aos enganos do tempo do fim. A atitude correta do crente consiste em estudar esses escritos com mente aberta, aplicando seus princípios cristalinos para acelerar a missão da igreja."
+          ]
+        }
+      ],
+      "guiaAluno": {
+        "titulo": "Lição 12 — Revelações Proféticas no Tempo do Fim",
+        "subtitulo": "Guia Prático de Aplicação Pessoal",
+        "textoGuardar": "E acontecerá depois que derramarei o meu Espírito sobre toda a humanidade; os filhos e as filhas de vocês profetizarão, os seus velhos sonharão e os seus jovens terão visões. (Joel 2:28)",
+        "referencia": "Joel 2:28",
+        "objetivo": "Buscar o batismo diário do Espírito Santo, fortalecer a fé na palavra profética e envolver-se ativamente na missão de proclamar as três mensagens angélicas. Esta jornada espiritual visa conduzir você ao arrependimento sincero, à unidade com a igreja e ao testemunho comunitário relevante.",
+        "reflexoes": [
+          {
+            "titulo": "A Abertura para a Atuação do Espírito Santo",
+            "reflexao": "O derramamento do Espírito Santo não é um evento meramente teórico ou restrito ao passado distante, mas uma promessa viva para o seu cotidiano espiritual. Abrir o coração para a influência diária do Espírito exige a renúncia do orgulho pessoal, o cultivo da oração fervorosa e o estudo diligente da Palavra de Deus. Quando nos submetemos à direção divina, o Espírito transforma nosso caráter, purifica nossos motivos e nos capacita a viver em perfeita harmonia com os princípios do reino dos céus.",
+            "pergunta": "Como você pode abrir mais espaço em sua rotina diária para permitir que o Espírito Santo guie suas decisões e pensamentos?"
+          },
+          {
+            "titulo": "O Conhecimento e Uso dos Dons no Cotidiano",
+            "reflexao": "Cada crente batizado recebeu capacitações espirituais concedidas soberanamente pelo Espírito Santo para a edificação da comunidade de fé e o avanço da missão. Os dons não foram entregues para alimentar a vaidade pessoal ou gerar disputas de poder, mas para serem exercidos com amor e espírito de serviço. Descobrir e colocar em prática o seu dom espiritual é um dever sagrado que traz maturidade à igreja e abençoa a vida daqueles que ainda não conhecem a graça de Jesus Cristo.",
+            "pergunta": "Qual dom espiritual você identificou em sua vida e de que maneira ele está sendo empregado para edificar a igreja e servir ao próximo?"
+          },
+          {
+            "titulo": "A Centralidade de Cristo no Testemunho Pessoal",
+            "reflexao": "Todo o verdadeiro dom profético e toda a atuação autêntica do Espírito Santo têm como objetivo supremo exaltar a pessoa do Senhor Jesus Cristo. Apresentar doutrinas ou profecias desvinculadas da graça e da justiça de Cristo resulta em um discurso espiritualmente vazio que não produz verdadeira conversão. O seu testemunho diário deve ser um reflexo vivo do amor do Salvador, atraindo as pessoas ao arrependimento sincero e à esperança da segunda vinda de nosso Senhor.",
+            "pergunta": "Suas palavras e atitudes desta semana têm refletido o amor de Cristo e atraído pessoas ao conhecimento da verdade bíblica?"
+          }
+        ],
+        "checklist": [
+          "Mantive meu momento diário de oração e estudo da Bíblia?",
+          "Orei pela missão mundial e local?",
+          "Pratiquei alguma missão esta semana?"
+        ]
+      },
+      "capa": "img/licoes/licao-2026-4t-12.png"
+    }
+
+  },
+  {
     id: 11,
     titulo: "Manifestação profética em momentos decisivos",
     data: "5 de Dezembro de 2026",
