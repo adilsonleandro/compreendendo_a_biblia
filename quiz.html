@@ -226,11 +226,47 @@
 <script src="js/quiz.js"></script>
 </body>
 </html>
-<!-- # python -m http.server 8000 
-# Para testar localmente, abra o navegador e acesse: http://localhost:8000/quiz.html -->
 
-<<<<<<< HEAD
-<!-- python -m http.server 8000 
-# Para testar localmente, abra o navegador e acesse: http://localhost:8000/quiz.html --> 
-=======
->>>>>>> 19fdc87a05387d646a470bb4b2724d59c6329d19
+
+<!--   
+1° passo:
+cd "C:\Users\adilson.rosa\OneDrive - Adventistas\01_projetos\compreendendo_a_biblia" no terminar rodar o comando abaixo, para criar o servidor local e acessar o quiz no navegador:
+python -m http.server 8000
+
+2° passo:
+Quiz (como o aluno vê)	http://localhost:8000/quiz.html?licao=1
+Placar	http://localhost:8000/placar.html?licao=1
+
+A cada semana, troque o número no final: ?licao=2, ?licao=3, etc.
+
+Use janela anônima (Ctrl + Shift + N) ou Ctrl + Shift + R para o navegador não pegar versão antiga em cache.
+Atenção: ao terminar o quiz no local, o resultado é gravado na planilha de verdade. Depois apague a linha de teste.
+
+Para encerrar o servidor: Ctrl + C no terminal.
+
+-->
+
+<!-- 
+2. Link para enviar ao pessoal (depois de publicado)
+
+O link é o do GitHub Pages:
+
+Quiz da semana (o que vai no QR):
+
+https://adilsonleandro.github.io/compreendendo_a_biblia/quiz.html?licao=1
+
+Troque o 1 pelo número da lição da semana. Não precisa ser só link — você pode enviar a imagem do QR gerada em img/qr/quiz-2027-1t-licao-1.png (é o que a pessoa escaneia na projeção ou no grupo).
+
+Placar (para você projetar no sábado):
+
+https://adilsonleandro.github.io/compreendendo_a_biblia/placar.html?licao=1
+
+ licao=1 é o filtro do placar daquela lição (pódio + do 4º ao 10º lugar). A cada semana, troque o número:
+
+• Lição 1 → ?licao=1
+• Lição 2 → ?licao=2
+• Lição 3 → ?licao=3
+
+
+
+-->
