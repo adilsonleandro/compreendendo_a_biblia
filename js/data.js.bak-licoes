@@ -6,6 +6,468 @@
 
 const LICOES = [
   {
+    id: 13,
+    titulo: "Bênçãos da palavra profética",
+    data: "19 de Dezembro de 2026",
+    semana: "Lição 13 - 4º Trimestre 2026",
+    versiculo: "2Tm 3:16, 17",
+    texto: "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra",
+    resumo: "A palavra profética é uma dádiva divina essencial para guiar, proteger e consolar o povo de Deus ao longo da história humana. O genuíno dom de profecia sempre exalta a pessoa de Cristo e reafirma a autoridade suprema das Sagradas Escrituras. Por meio dessas mensagens inspiradas, a igreja é unida e capacitada a discernir a verdade em meio aos enganos dos últimos dias.",
+    leituras: [{"ref": "1Co 2:2", "versoes": {"naa": "Porque decidi nada saber entre vocês, a não ser Jesus Cristo, e este, crucificado.", "ntlh": "Porque, quando estive com vocês, resolvi esquecer tudo, a não ser Jesus Cristo e principalmente a sua morte na cruz.", "nvi": "Pois decidi nada saber entre vocês, a não ser Jesus Cristo, e este crucificado.", "acf": "Porque nada me propus saber entre vós, senão a Jesus Cristo, e este crucificado."}}, {"ref": "Jo 1:1-5", "versoes": {"naa": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por ele, e, sem ele, nada do que foi feito se fez. A vida estava nele e a vida era a luz dos homens. A luz resplandece nas trevas, e as trevas não prevaleceram contra ela.", "ntlh": "No começo aquele que é a Palavra já existia. Ele estava com Deus e era Deus. Desde o princípio, a Palavra estava com Deus. Por meio da Palavra, Deus fez todas as coisas, e nada do que existe foi feito sem ela. A Palavra era a fonte da vida, e essa vida trouxe a luz para todas as pessoas. A luz brilha na escuridão, e a escuridão não conseguiu apagá-la.", "nvi": "No princípio era aquele que é a Palavra. Ele estava com Deus e era Deus. Ele estava com Deus no princípio. Todas as coisas foram feitas por intermédio dele; sem ele, nada do que existe teria sido feito. Nele estava a vida, e esta era a luz dos homens. A luz brilha nas trevas, e as trevas não a derrotaram.", "acf": "NO princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por ele, e sem ele nada do que foi feito se fez. Nele estava a vida, e a vida era a luz dos homens. E a luz resplandece nas trevas, e as trevas não a compreenderam."}}, {"ref": "2Tm 3:16, 17", "versoes": {"naa": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra.", "ntlh": "Pois toda a Escritura Sagrada é inspirada por Deus e é útil para ensinar a verdade, condenar o erro, corrigir as faltas e ensinar a maneira certa de viver. E isso para que o servo de Deus esteja completamente preparado e pronto para fazer todo tipo de boas ações.", "nvi": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça, para que o homem de Deus seja apto e plenamente preparado para toda boa obra.", "acf": "Toda a Escritura é divinamente inspirada, e proveitosa para ensinar, para redargüir, para corrigir, para instruir em justiça; Para que o homem de Deus seja perfeito, e perfeitamente instruído para toda a boa obra."}}, {"ref": "Is 40:1-5", "versoes": {"naa": "“Consolem, consolem o meu povo”, diz o Deus de vocês. “Falem ao coração de Jerusalém e anunciem que o tempo da sua escravidão já acabou, que a sua iniquidade está perdoada e que ela já recebeu em dobro das mãos do SENHOR por todos os seus pecados.” Uma voz clama: “No deserto preparem o caminho do SENHOR! No ermo façam uma estrada reta para o nosso Deus! Todos os vales serão levantados, e todos os montes e colinas serão rebaixados; o que é tortuoso será retificado, e os lugares ásperos serão aplanados. A glória do SENHOR se manifestará, e toda a humanidade a verá, pois a boca do SENHOR o disse.”", "ntlh": "O SENHOR, nosso Deus, diz: “Consolem, consolem o meu povo. Falem carinhosamente aos moradores de Jerusalém e digam-lhes que já terminou a sua escravidão e que os seus pecados foram perdoados. Eles receberam de mim duas vezes mais castigos do que os pecados que cometeram.” Alguém está gritando: “Preparem no deserto um caminho para o SENHOR, abram ali uma estrada reta para o nosso Deus passar! Todos os vales serão aterrados, e todos os morros e montes serão aplanados; os terrenos cheios de altos e baixos ficarão planos, e as regiões montanhosas virarão planícies. Então o SENHOR mostrará a sua glória, e toda a humanidade a verá. O próprio SENHOR Deus prometeu que vai fazer isso.”", "nvi": "Consolem, consolem o meu povo, diz o Deus de vocês. Encorajem Jerusalém e anunciem que ela já cumpriu o trabalho que lhe foi imposto, pagou por sua iniquidade e recebeu da mão do SENHOR em dobro por todos os seus pecados. Uma voz clama: “No deserto preparem o caminho para o SENHOR; façam no deserto um caminho reto para o nosso Deus. Todos os vales serão levantados, todos os montes e colinas serão aplanados; os terrenos acidentados se tornarão planos; as escarpas serão niveladas. A glória do SENHOR será revelada, e, juntos, todos a verão. Pois é o SENHOR quem fala”.", "acf": "CONSOLAI, consolai o meu povo, diz o vosso Deus. Falai benignamente a Jerusalém, e bradai-lhe que já a sua milícia é acabada, que a sua iniqüidade está expiada e que já recebeu em dobro da mão do SENHOR, por todos os seus pecados. Voz do que clama no deserto: Preparai o caminho do SENHOR; endireitai no ermo vereda a nosso Deus. Todo o vale será exaltado, e todo o monte e todo o outeiro será abatido; e o que é torcido se endireitará, e o que é áspero se aplainará. E a glória do SENHOR se manifestará, e toda a carne juntamente a verá, pois a boca do SENHOR o disse."}}, {"ref": "Jo 17:20-23", "versoes": {"naa": "— Não peço somente por estes, mas também por aqueles que vierem a crer em mim, por meio da palavra que eles falarem, a fim de que todos sejam um. E como tu, ó Pai, estás em mim e eu em ti, também eles estejam em nós, para que o mundo creia que tu me enviaste. Eu lhes transmiti a glória que me deste, para que sejam um, como nós o somos; eu neles, e tu em mim, a fim de que sejam aperfeiçoados na unidade, para que o mundo conheça que tu me enviaste e os amaste, como também amaste a mim.", "ntlh": "— Não peço somente por eles, mas também em favor das pessoas que vão crer em mim por meio da mensagem deles. E peço que todos sejam um. E assim como tu, meu Pai, estás unido comigo, e eu estou unido contigo, que todos os que crerem também estejam unidos a nós para que o mundo creia que tu me enviaste. A natureza divina que tu me deste eu reparti com eles a fim de que possam ser um, assim como tu e eu somos um. Eu estou unido com eles, e tu estás unido comigo, para que eles sejam completamente unidos, a fim de que o mundo saiba que me enviaste e que amas os meus seguidores como também me amas.", "nvi": "“Minha oração não é apenas por eles. Rogo também por aqueles que crerão em mim, por meio da mensagem deles, para que todos sejam um, Pai, como tu estás em mim e eu em ti. Que eles também estejam em nós, para que o mundo creia que tu me enviaste. Dei-lhes a glória que me deste, para que eles sejam um, assim como nós somos um: eu neles e tu em mim. Que eles sejam levados à plena unidade, para que o mundo saiba que tu me enviaste, e os amaste como igualmente me amaste.", "acf": "E não rogo somente por estes, mas também por aqueles que pela sua palavra hão de crer em mim; Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti; que também eles sejam um em nós, para que o mundo creia que tu me enviaste. E eu dei-lhes a glória que a mim me deste, para que sejam um, como nós somos um. Eu neles, e tu em mim, para que eles sejam perfeitos em unidade, e para que o mundo conheça que tu me enviaste a mim, e que os tens amado a eles como me tens amado a mim."}}, {"ref": "1Co 1:10-13", "versoes": {"naa": "Irmãos, pelo nome de nosso Senhor Jesus Cristo, peço-lhes que todos estejam de acordo naquilo que falam e que não haja divisões entre vocês; pelo contrário, que vocês sejam unidos no mesmo modo de pensar e num mesmo propósito. Pois, meus irmãos, fui informado a respeito de vocês por alguns membros da casa de Cloe de que há brigas entre vocês. Refiro-me ao fato de cada um de vocês dizer: “Eu sou de Paulo”, “Eu sou de Apolo”, “Eu sou de Cefas”, “Eu sou de Cristo”. Será que Cristo está dividido? Será que Paulo foi crucificado por vocês ou será que vocês foram batizados em nome de Paulo?", "ntlh": "Irmãos, peço, pela autoridade do nosso Senhor Jesus Cristo, que vocês estejam de acordo no que dizem e que não haja divisões entre vocês. Sejam completamente unidos num só pensamento e numa só intenção. Pois, meus irmãos, algumas pessoas da família de Cloé me contaram que há brigas entre vocês. O que eu quero dizer é isto: cada um de vocês diz uma coisa diferente. Um diz: “Eu sou de Paulo”; outro, “Eu sou de Apolo”; outro, “Eu sou de Pedro”; e ainda outro, “Eu sou de Cristo”. Por acaso Cristo foi dividido em várias partes? Será que Paulo morreu crucificado em favor de vocês? Ou será que vocês foram batizados em nome de Paulo?", "nvi": "Irmãos, em nome de nosso Senhor Jesus Cristo suplico a todos vocês que concordem uns com os outros no que falam, para que não haja divisões entre vocês; antes, que todos estejam unidos num só pensamento e num só parecer. Meus irmãos, fui informado por alguns da casa de Cloe de que há divisões entre vocês. Com isso quero dizer que algum de vocês afirma: “Eu sou de Paulo”; ou “Eu sou de Apolo”; ou “Eu sou de Pedro ”; ou ainda “Eu sou de Cristo”. Acaso Cristo está dividido? Foi Paulo crucificado em favor de vocês? Foram vocês batizados em nome de Paulo?", "acf": "Rogo-vos, porém, irmãos, pelo nome de nosso Senhor Jesus Cristo, que digais todos uma mesma coisa, e que não haja entre vós dissensões; antes sejais unidos em um mesmo pensamento e em um mesmo parecer. Porque a respeito de vós, irmãos meus, me foi comunicado pelos da família de Cloé que há contendas entre vós. Quero dizer com isto, que cada um de vós diz: Eu sou de Paulo, e eu de Apolo, e eu de Cefas, e eu de Cristo. Está Cristo dividido? foi Paulo crucificado por vós? ou fostes vós batizados em nome de Paulo?"}}],
+    abertura: {
+      versiculo: "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra",
+      periodo: "19 de dezembro a 25 de dezembro de 2026",
+      resumo: "Verso para memorizar:\n\n“Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra” (2Tm 3:16, 17).\n\nLeituras da semana:\n\n1Co 2:2; Jo 1:1-5; 2Tm 3:16, 17; 4:1-5; Is 40:1-5; Jo 17:20-23; 1Co 1:10-13\n\nDeus nunca nos pede uma fé cega – as evidências de Sua existência são contundentes. A natureza, mesmo após 6 mil anos de pecado, ainda revela não apenas o poder criativo de Deus (veja as imagens do Telescópio Espacial James Webb), mas também Seu amor.\n\nE ainda há mais. Pedro declarou: “Nós ouvimos esta voz vinda do céu quando estávamos com Ele no monte santo” (2Pe 1:18). Mesmo assim, ele acrescentou: “Temos ainda mais segura a palavra profética, e vocês fazem bem em dar atenção a ela, como a uma luz que brilha em lugar escuro, até que o dia clareie e a estrela da alva nasça no coração de vocês” (2Pe 1:19). Talvez não tenhamos ouvido a voz de Deus como Pedro ouviu, mas também dispomos dessa “palavra profética”, “ainda mais segura”.\n\nDeus nos fala por meio de Seus profetas, tanto canônicos (cujos escritos estão na Bíblia) quanto não canônicos (cujos escritos não fazem parte da Bíblia). A história sagrada mostra que muitos não estiveram dispostos a receber as mensagens divinas. Que, pela graça de Deus, não cometamos o mesmo erro.",
+      reflexao: "Que Deus nos fale por meio desta lição."
+    },
+    perguntas: [
+      {
+        pergunta: "Como Paulo compreendia o propósito de sua vida e de seu ministério – a grande motivação pela qual vivia?",
+        resposta: "Paulo entendia que o centro exclusivo de sua vida e ministério era Cristo crucificado, recusando gloriar-se em qualquer coisa que não fosse a cruz de Jesus.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que esses versos nos dizem sobre quem é Jesus?",
+        resposta: "Revelam que Jesus é o Verbo eterno, Deus Criador de todas as coisas e a Fonte da vida e da verdadeira luz que ilumina a humanidade.",
+        versoes: {}
+      },
+      {
+        pergunta: "Como essa passagem enfatiza tanto a autoridade quanto a inspiração das Escrituras?",
+        resposta: "O texto afirma que toda a Escritura é inspirada por Deus e perfeitamente útil para o ensino, repreensão e formação na justiça, habilitando o servo divino para toda boa obra.",
+        versoes: {}
+      },
+      {
+        pergunta: "Depois de Sua ressurreição, o que Jesus usou para ajudar dois discípulos desanimados a compreender o verdadeiro propósito de Sua missão?",
+        resposta: "Jesus recorreu a Moisés e a todos os profetas, expondo nas Escrituras tudo o que a Seu respeito estava predito.",
+        versoes: {}
+      },
+      {
+        pergunta: "Que conselho importante Paulo deu a Timóteo sobre a Palavra de Deus? Por que ele insistiu tanto para que Timóteo estivesse espiritualmente preparado para o que viria?",
+        resposta: "Paulo aconselhou a pregar a Palavra com fidelidade e constância, pois viria um tempo em que as pessoas rejeitariam a sã doutrina para buscar fábulas conforme seus próprios desejos.",
+        versoes: {}
+      },
+      {
+        pergunta: "O que Jesus nos manda fazer? Que promessa Ele faz a todos os que vão até Ele?",
+        resposta: "Jesus nos convida a ir até Ele e tomar Seu jugo manso, prometendo alívio e descanso para as nossas almas.",
+        versoes: {}
+      },
+      {
+        pergunta: "Que mensagem Deus deu ao profeta para Seu povo em aflição? Como podemos aplicar esse princípio a nós hoje?",
+        resposta: "Deus ordenou que Seu povo fosse ternamente consolado com o anúncio do perdão e da redenção, assegurando-nos hoje que Suas promessas de graça superam qualquer tribulação.",
+        versoes: {}
+      },
+      {
+        pergunta: "Que apelo central encontramos em João 17:20-23 e 1 Coríntios 1:10-13?",
+        resposta: "O apelo central é pela perfeita união de fé, espírito e julgamento entre os crentes, eliminando divisões para que o mundo creia no Salvador.",
+        versoes: {}
+      },
+    ],
+    dias: [
+      {
+        dia: "Sábado",
+        titulo: "Bênçãos da palavra profética",
+        resumo: "Deus não nos exige uma fé cega, pois nos provê evidências contundentes de Seu poder criador e de Seu amor infinito por meio da natureza e da revelação. Embora não tenhamos presenciado acontecimentos visíveis e audíveis como os apóstolos no monte da transfiguração, o Senhor nos concedeu a Sua segura palavra profética para nos guiar em meio às trevas morais do mundo.\n\nAo longo da história sagrada, o Senhor Se comunicou de forma constante com Seus servos por meio de profetas canônicos e não canônicos. Cabe ao povo de Deus de hoje não incorrer na negligência do passado, mas acolher com zelo essas mensagens para fortalecer a fé e a caminhada cristã.",
+        perguntas: [
+        ]
+      },
+      {
+        dia: "Domingo",
+        titulo: "A profecia exalta Cristo",
+        resumo: "A profecia é o canal estabelecido por Deus para manter comunhão viva com o Seu povo e preservá-lo conectado a Ele. Justamente por isso, Satanás investe seus ataques contra o remanescente fiel, caracterizado por guardar os mandamentos de Deus e reter o espírito de profecia.\n\nO ministério profético autêntico tem como foco indispensável a exaltação de Jesus Cristo. Do início do Antigo Testamento até o encerramento do Novo Testamento, as profecias entrelaçam evidências sólidas que revelam o Redentor prometido, apelando não somente ao intelecto, mas à consagração do coração.",
+        perguntas: [
+          {
+            pergunta: "Como Paulo compreendia o propósito de sua vida e de seu ministério – a grande motivação pela qual vivia?",
+            resposta: "Paulo entendia que o centro exclusivo de sua vida e ministério era Cristo crucificado, recusando gloriar-se em qualquer coisa que não fosse a cruz de Jesus.",
+            versoes: {"naa": "Porque decidi nada saber entre vocês, a não ser Jesus Cristo, e este, crucificado. Mas longe de mim gloriar-me, senão na cruz de nosso Senhor Jesus Cristo, pela qual o mundo está crucificado para mim, e eu estou crucificado para o mundo.", "ntlh": "Porque, quando estive com vocês, resolvi esquecer tudo, a não ser Jesus Cristo e principalmente a sua morte na cruz. Mas eu me orgulharei somente da cruz do nosso Senhor Jesus Cristo. Pois, por meio da cruz, o mundo está morto para mim, e eu estou morto para o mundo.", "nvi": "Pois decidi nada saber entre vocês, a não ser Jesus Cristo, e este crucificado. Quanto a mim, que eu jamais me glorie, a não ser na cruz de nosso Senhor Jesus Cristo, por meio da qual o mundo foi crucificado para mim, e eu para o mundo.", "acf": "Porque nada me propus saber entre vós, senão a Jesus Cristo, e este crucificado. Mas longe esteja de mim gloriar-me, a não ser na cruz de nosso Senhor Jesus Cristo, pela qual o mundo está crucificado para mim e eu para o mundo."}
+          },
+          {
+            pergunta: "O que esses versos nos dizem sobre quem é Jesus?",
+            resposta: "Revelam que Jesus é o Verbo eterno, Deus Criador de todas as coisas e a Fonte da vida e da verdadeira luz que ilumina a humanidade.",
+            versoes: {"naa": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por ele, e, sem ele, nada do que foi feito se fez. A vida estava nele e a vida era a luz dos homens. A luz resplandece nas trevas, e as trevas não prevaleceram contra ela.", "ntlh": "No começo aquele que é a Palavra já existia. Ele estava com Deus e era Deus. Desde o princípio, a Palavra estava com Deus. Por meio da Palavra, Deus fez todas as coisas, e nada do que existe foi feito sem ela. A Palavra era a fonte da vida, e essa vida trouxe a luz para todas as pessoas. A luz brilha na escuridão, e a escuridão não conseguiu apagá-la.", "nvi": "No princípio era aquele que é a Palavra. Ele estava com Deus e era Deus. Ele estava com Deus no princípio. Todas as coisas foram feitas por intermédio dele; sem ele, nada do que existe teria sido feito. Nele estava a vida, e esta era a luz dos homens. A luz brilha nas trevas, e as trevas não a derrotaram.", "acf": "NO princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por ele, e sem ele nada do que foi feito se fez. Nele estava a vida, e a vida era a luz dos homens. E a luz resplandece nas trevas, e as trevas não a compreenderam."}
+          },
+        ]
+      },
+      {
+        dia: "Segunda-feira",
+        titulo: "A profecia reafirma a Bíblia",
+        resumo: "As Sagradas Escrituras foram geradas pela ação direta do Espírito Santo, que moveu homens piedosos para registrar a mensagem divina. Sem a Bíblia como bússola segura, a humanidade estaria entregue à própria sorte diante das armadilhas mortais do pecado.\n\nUma das funções mais nobres do verdadeiro dom profético consiste em reafirmar e honrar a Bíblia Sagrada. O próprio Cristo, sendo a encarnação do Verbo e o ápice da profecia, fundamentou Seu ministério nos escritos sagrados, indicando que toda manifestação profética autêntica deve conduzir os crentes de volta à Palavra de Deus.",
+        perguntas: [
+          {
+            pergunta: "Como essa passagem enfatiza tanto a autoridade quanto a inspiração das Escrituras?",
+            resposta: "O texto afirma que toda a Escritura é inspirada por Deus e perfeitamente útil para o ensino, repreensão e formação na justiça, habilitando o servo divino para toda boa obra.",
+            versoes: {"naa": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça, a fim de que o servo de Deus seja perfeito e perfeitamente habilitado para toda boa obra.", "ntlh": "Pois toda a Escritura Sagrada é inspirada por Deus e é útil para ensinar a verdade, condenar o erro, corrigir as faltas e ensinar a maneira certa de viver. E isso para que o servo de Deus esteja completamente preparado e pronto para fazer todo tipo de boas ações.", "nvi": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça, para que o homem de Deus seja apto e plenamente preparado para toda boa obra.", "acf": "Toda a Escritura é divinamente inspirada, e proveitosa para ensinar, para redargüir, para corrigir, para instruir em justiça; Para que o homem de Deus seja perfeito, e perfeitamente instruído para toda a boa obra."}
+          },
+          {
+            pergunta: "Depois de Sua ressurreição, o que Jesus usou para ajudar dois discípulos desanimados a compreender o verdadeiro propósito de Sua missão?",
+            resposta: "Jesus recorreu a Moisés e a todos os profetas, expondo nas Escrituras tudo o que a Seu respeito estava predito.",
+            versoes: {"naa": "E, começando por Moisés e todos os Profetas, explicou-lhes o que constava a respeito dele em todas as Escrituras.", "ntlh": "E começou a explicar todas as passagens das Escrituras Sagradas que falavam dele, iniciando com os livros de Moisés e os escritos de todos os Profetas.", "nvi": "E, começando por Moisés e todos os profetas, explicou-lhes o que constava a respeito dele em todas as Escrituras.", "acf": "E, começando por Moisés, e por todos os profetas, explicava-lhes o que dele se achava em todas as Escrituras."}
+          },
+        ]
+      },
+      {
+        dia: "Terça-feira",
+        titulo: "A profecia é o detector da verdade divina",
+        resumo: "A enorme proliferação de denominações religiosas com ensinos conflitantes decorre de interpretações humanas errôneas da Bíblia. Desde o Éden, a principal artimanha do inimigo tem sido mesclar a verdade com a mentira para desencaminhar os seres humanos da vontade do Criador.\n\nNesse contexto de engano, a profecia funciona como um instrumento eficiente para discernir a verdade divina do erro. Princípios proféticos bem fundamentados, como a vigência do sábado e a mortalidade da alma, agem como salvaguardas claras para guiar os sinceros à igreja remanescente de Deus.",
+        perguntas: [
+          {
+            pergunta: "Que conselho importante Paulo deu a Timóteo sobre a Palavra de Deus? Por que ele insistiu tanto para que Timóteo estivesse espiritualmente preparado para o que viria?",
+            resposta: "Paulo aconselhou a pregar a Palavra com fidelidade e constância, pois viria um tempo em que as pessoas rejeitariam a sã doutrina para buscar fábulas conforme seus próprios desejos.",
+            versoes: {"naa": "Diante de Deus e de Cristo Jesus, que há de julgar vivos e mortos, pela sua manifestação e pelo seu Reino, peço a você com insistência que pregue a palavra, insista, quer seja oportuno, quer não, corrija, repreenda, exorte com toda a paciência e doutrina. Pois virá o tempo em que não suportarão a sã doutrina; pelo contrário, se rodearão de mestres segundo as suas próprias cobiças, como que sentindo coceira nos ouvidos. Eles se recusarão a dar ouvidos à verdade, entregando-se às fábulas. Mas você seja sóbrio em todas as coisas, suporte as aflições, faça o trabalho de um evangelista, cumpra plenamente o seu ministério.", "ntlh": "Na presença de Deus e de Cristo Jesus, que julgará todos os seres humanos, tanto os que estiverem vivos como os que estiverem mortos, eu ordeno a você, com toda a firmeza, o seguinte: por causa da vinda de Cristo e do seu Reino, pregue a mensagem e insista em anunciá-la, seja no tempo certo ou não. Procure convencer, repreenda, anime e ensine com toda a paciência. Pois vai chegar o tempo em que as pessoas não vão dar atenção ao verdadeiro ensinamento, mas seguirão os seus próprios desejos. E arranjarão para si mesmas uma porção de mestres, que vão dizer a elas o que elas querem ouvir. Essas pessoas deixarão de ouvir a verdade para dar atenção às lendas. Mas você, seja moderado em todas as situações. Suporte o sofrimento, faça o trabalho de um pregador do evangelho e cumpra bem o seu dever de servo de Deus.", "nvi": "Na presença de Deus e de Cristo Jesus, que há de julgar os vivos e os mortos por sua manifestação e por seu Reino, eu o exorto solenemente: Pregue a palavra, esteja preparado a tempo e fora de tempo, repreenda, corrija, exorte com toda a paciência e doutrina. Pois virá o tempo em que não suportarão a sã doutrina; ao contrário, sentindo coceira nos ouvidos, juntarão mestres para si mesmos, segundo os seus próprios desejos. Eles se recusarão a dar ouvidos à verdade, voltando-se para os mitos. Você, porém, seja moderado em tudo, suporte os sofrimentos, faça a obra de um evangelista, cumpra plenamente o seu ministério.", "acf": "CONJURO-TE, pois, diante de Deus, e do Senhor Jesus Cristo, que há de julgar os vivos e os mortos, na sua vinda e no seu reino, Que pregues a palavra, instes a tempo e fora de tempo, redarguas, repreendas, exortes, com toda a longanimidade e doutrina. Porque virá tempo em que não suportarão a sã doutrina; mas, tendo comichão nos ouvidos, amontoarão para si doutores conforme as suas próprias concupiscências; E desviarão os ouvidos da verdade, voltando às fábulas. Mas tu, sê sóbrio em tudo, sofre as aflições, faze a obra de um evangelista, cumpre o teu ministério."}
+          },
+        ]
+      },
+      {
+        dia: "Quarta-feira",
+        titulo: "A profecia consola o povo de Deus",
+        resumo: "Deus sempre Se preocupou com a restauração e o bem-estar de Suas criaturas, providenciando amparo desde o momento da queda no Éden com a promessa do Redentor. Uma bênção preciosa e muitas vezes negligenciada da profecia é seu papel consolador em favor dos crentes aflitos.\n\nNas profecias bíblicas, as palavras de advertência vêm acompanhadas por manifestações ternas de carinho e esperança da parte do Senhor. Diante das perseguições e lutas vindouras, as orientações proféticas continuarão fortalecendo e trazendo ânimo à igreja até o regresso glorioso de Jesus.",
+        perguntas: [
+          {
+            pergunta: "O que Jesus nos manda fazer? Que promessa Ele faz a todos os que vão até Ele?",
+            resposta: "Jesus nos convida a ir até Ele e tomar Seu jugo manso, prometendo alívio e descanso para as nossas almas.",
+            versoes: {"naa": "— Venham a mim todos vocês que estão cansados e sobrecarregados, e eu os aliviarei. Tomem sobre vocês o meu jugo e aprendam de mim, porque sou manso e humilde de coração; e vocês acharão descanso para a sua alma.", "ntlh": "— Venham a mim, todos vocês que estão cansados de carregar as suas pesadas cargas, e eu lhes darei descanso. Sejam meus seguidores e aprendam comigo porque sou bondoso e tenho um coração humilde; e vocês encontrarão descanso.", "nvi": "“Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês. Tomem sobre vocês o meu jugo e aprendam de mim, pois sou manso e humilde de coração, e vocês encontrarão descanso para as suas almas.", "acf": "Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei. Tomai sobre vós o meu jugo, e aprendei de mim, que sou manso e humilde de coração; e encontrareis descanso para as vossas almas."}
+          },
+          {
+            pergunta: "Que mensagem Deus deu ao profeta para Seu povo em aflição? Como podemos aplicar esse princípio a nós hoje?",
+            resposta: "Deus ordenou que Seu povo fosse ternamente consolado com o anúncio do perdão e da redenção, assegurando-nos hoje que Suas promessas de graça superam qualquer tribulação.",
+            versoes: {"naa": "“Consolem, consolem o meu povo”, diz o Deus de vocês. “Falem ao coração de Jerusalém e anunciem que o tempo da sua escravidão já acabou, que a sua iniquidade está perdoada e que ela já recebeu em dobro das mãos do SENHOR por todos os seus pecados.” Uma voz clama: “No deserto preparem o caminho do SENHOR! No ermo façam uma estrada reta para o nosso Deus! Todos os vales serão levantados, e todos os montes e colinas serão rebaixados; o que é tortuoso será retificado, e os lugares ásperos serão aplanados. A glória do SENHOR se manifestará, e toda a humanidade a verá, pois a boca do SENHOR o disse.”", "ntlh": "O SENHOR, nosso Deus, diz: “Consolem, consolem o meu povo. Falem carinhosamente aos moradores de Jerusalém e digam-lhes que já terminou a sua escravidão e que os seus pecados foram perdoados. Eles receberam de mim duas vezes mais castigos do que os pecados que cometeram.” Alguém está gritando: “Preparem no deserto um caminho para o SENHOR, abram ali uma estrada reta para o nosso Deus passar! Todos os vales serão aterrados, e todos os morros e montes serão aplanados; os terrenos cheios de altos e baixos ficarão planos, e as regiões montanhosas virarão planícies. Então o SENHOR mostrará a sua glória, e toda a humanidade a verá. O próprio SENHOR Deus prometeu que vai fazer isso.”", "nvi": "Consolem, consolem o meu povo, diz o Deus de vocês. Encorajem Jerusalém e anunciem que ela já cumpriu o trabalho que lhe foi imposto, pagou por sua iniquidade e recebeu da mão do SENHOR em dobro por todos os seus pecados. Uma voz clama: “No deserto preparem o caminho para o SENHOR; façam no deserto um caminho reto para o nosso Deus. Todos os vales serão levantados, todos os montes e colinas serão aplanados; os terrenos acidentados se tornarão planos; as escarpas serão niveladas. A glória do SENHOR será revelada, e, juntos, todos a verão. Pois é o SENHOR quem fala”.", "acf": "CONSOLAI, consolai o meu povo, diz o vosso Deus. Falai benignamente a Jerusalém, e bradai-lhe que já a sua milícia é acabada, que a sua iniqüidade está expiada e que já recebeu em dobro da mão do SENHOR, por todos os seus pecados. Voz do que clama no deserto: Preparai o caminho do SENHOR; endireitai no ermo vereda a nosso Deus. Todo o vale será exaltado, e todo o monte e todo o outeiro será abatido; e o que é torcido se endireitará, e o que é áspero se aplainará. E a glória do SENHOR se manifestará, e toda a carne juntamente a verá, pois a boca do SENHOR o disse."}
+          },
+        ]
+      },
+      {
+        dia: "Quinta-feira",
+        titulo: "A profecia une a igreja em Cristo",
+        resumo: "Pouco antes de ir à cruz, Jesus expressou em oração Seu desejo supremo de que Seus seguidores fossem unidos em amor e propósito, assim como Ele e o Pai são um. Essa unidade não representa uma uniformidade sem vida, mas a comunhão harmoniosa de uma comunidade de origens diversas pelo poder do Espírito Santo.\n\nA manifestação do dom de profecia é fundamental para consolidar essa unidade doutrinária e espiritual no seio da igreja. Quando os crentes se amam desinteressadamente e caminham sob a mesma verdade, o mundo é convencido de que Jesus foi verdadeiramente enviado por Deus.",
+        perguntas: [
+          {
+            pergunta: "Que apelo central encontramos em João 17:20-23 e 1 Coríntios 1:10-13?",
+            resposta: "O apelo central é pela perfeita união de fé, espírito e julgamento entre os crentes, eliminando divisões para que o mundo creia no Salvador.",
+            versoes: {"naa": "— Não peço somente por estes, mas também por aqueles que vierem a crer em mim, por meio da palavra que eles falarem, a fim de que todos sejam um. E como tu, ó Pai, estás em mim e eu em ti, também eles estejam em nós, para que o mundo creia que tu me enviaste. Eu lhes transmiti a glória que me deste, para que sejam um, como nós o somos; eu neles, e tu em mim, a fim de que sejam aperfeiçoados na unidade, para que o mundo conheça que tu me enviaste e os amaste, como também amaste a mim. Irmãos, pelo nome de nosso Senhor Jesus Cristo, peço-lhes que todos estejam de acordo naquilo que falam e que não haja divisões entre vocês; pelo contrário, que vocês sejam unidos no mesmo modo de pensar e num mesmo propósito. Pois, meus irmãos, fui informado a respeito de vocês por alguns membros da casa de Cloe de que há brigas entre vocês. Refiro-me ao fato de cada um de vocês dizer: “Eu sou de Paulo”, “Eu sou de Apolo”, “Eu sou de Cefas”, “Eu sou de Cristo”. Será que Cristo está dividido? Será que Paulo foi crucificado por vocês ou será que vocês foram batizados em nome de Paulo?", "ntlh": "— Não peço somente por eles, mas também em favor das pessoas que vão crer em mim por meio da mensagem deles. E peço que todos sejam um. E assim como tu, meu Pai, estás unido comigo, e eu estou unido contigo, que todos os que crerem também estejam unidos a nós para que o mundo creia que tu me enviaste. A natureza divina que tu me deste eu reparti com eles a fim de que possam ser um, assim como tu e eu somos um. Eu estou unido com eles, e tu estás unido comigo, para que eles sejam completamente unidos, a fim de que o mundo saiba que me enviaste e que amas os meus seguidores como também me amas. Irmãos, peço, pela autoridade do nosso Senhor Jesus Cristo, que vocês estejam de acordo no que dizem e que não haja divisões entre vocês. Sejam completamente unidos num só pensamento e numa só intenção. Pois, meus irmãos, algumas pessoas da família de Cloé me contaram que há brigas entre vocês. O que eu quero dizer é isto: cada um de vocês diz uma coisa diferente. Um diz: “Eu sou de Paulo”; outro, “Eu sou de Apolo”; outro, “Eu sou de Pedro”; e ainda outro, “Eu sou de Cristo”. Por acaso Cristo foi dividido em várias partes? Será que Paulo morreu crucificado em favor de vocês? Ou será que vocês foram batizados em nome de Paulo?", "nvi": "“Minha oração não é apenas por eles. Rogo também por aqueles que crerão em mim, por meio da mensagem deles, para que todos sejam um, Pai, como tu estás em mim e eu em ti. Que eles também estejam em nós, para que o mundo creia que tu me enviaste. Dei-lhes a glória que me deste, para que eles sejam um, assim como nós somos um: eu neles e tu em mim. Que eles sejam levados à plena unidade, para que o mundo saiba que tu me enviaste, e os amaste como igualmente me amaste. Irmãos, em nome de nosso Senhor Jesus Cristo suplico a todos vocês que concordem uns com os outros no que falam, para que não haja divisões entre vocês; antes, que todos estejam unidos num só pensamento e num só parecer. Meus irmãos, fui informado por alguns da casa de Cloe de que há divisões entre vocês. Com isso quero dizer que algum de vocês afirma: “Eu sou de Paulo”; ou “Eu sou de Apolo”; ou “Eu sou de Pedro ”; ou ainda “Eu sou de Cristo”. Acaso Cristo está dividido? Foi Paulo crucificado em favor de vocês? Foram vocês batizados em nome de Paulo?", "acf": "E não rogo somente por estes, mas também por aqueles que pela sua palavra hão de crer em mim; Para que todos sejam um, como tu, ó Pai, o és em mim, e eu em ti; que também eles sejam um em nós, para que o mundo creia que tu me enviaste. E eu dei-lhes a glória que a mim me deste, para que sejam um, como nós somos um. Eu neles, e tu em mim, para que eles sejam perfeitos em unidade, e para que o mundo conheça que tu me enviaste a mim, e que os tens amado a eles como me tens amado a mim. Rogo-vos, porém, irmãos, pelo nome de nosso Senhor Jesus Cristo, que digais todos uma mesma coisa, e que não haja entre vós dissensões; antes sejais unidos em um mesmo pensamento e em um mesmo parecer. Porque a respeito de vós, irmãos meus, me foi comunicado pelos da família de Cloé que há contendas entre vós. Quero dizer com isto, que cada um de vós diz: Eu sou de Paulo, e eu de Apolo, e eu de Cefas, e eu de Cristo. Está Cristo dividido? foi Paulo crucificado por vós? ou fostes vós batizados em nome de Paulo?"}
+          },
+        ]
+      },
+      {
+        dia: "Sexta-feira",
+        titulo: "Experimente de novo",
+        resumo: "Muitos adventistas limitam seu contato com o espírito de profecia a informações biográficas, sem ler e assimilar pessoalmente as mensagens inspiradas. Para receber as bênçãos espirituais prometidas, é indispensável experimentar diretamente a leitura desses escritos em seu devido contexto.\n\nPesquisas comprovam que aqueles que mantêm o hábito regular de estudar os livros de Ellen G. White desfrutam de comunhão mais íntima com Cristo, maior firmeza na salvação e dedicação missionária mais viva. O dom profético fortalece o testemunho pessoal e prepara a igreja para o breve retorno do Senhor.",
+        perguntas: [
+        ]
+      },
+    ],
+    estudoProfessor: {
+      "titulo": "Bênçãos da Palavra Profética",
+      "subtitulo": "",
+      "versoChave": "Temos, assim, tanto mais confirmada a palavra profética, e fazeis bem em atendê-la como a uma candeia que ilumina em lugar escuro. (2 Pedro 1:19)",
+      "objetivo": "Compreender as cinco grandes bênçãos da palavra profética e aplicar esses ensinamentos na jornada diária de fé e na missão da igreja.",
+      "slides": [
+        {
+          "numero": 1,
+          "rotulo": "Capa: As Bênçãos da Palavra Profética",
+          "titulo": "As Bênçãos da Palavra Profética — 2 Pedro 1:19",
+          "subtitulo": "",
+          "topicos": [
+            "Verso-Chave: Temos, assim, tanto mais confirmada a palavra profética, e fazeis bem em atendê-la como a uma candeia que ilumina em lugar escuro. (2 Pedro 1:19)",
+            "Objetivo da Aula: Compreender as cinco grandes bênçãos da palavra profética e aplicar esses ensinamentos na jornada diária de fé e na missão da igreja.",
+            "A palavra profética foi dada por Deus para iluminar nossa caminhada espiritual e nos conduzir à salvação em Cristo Jesus.",
+            "Estudar as profecias bíblicas fortalece a fé cristã e nos protege dos enganos e fábulas doutrinárias dos últimos dias.",
+            "O Espírito Santo inspirou os profetas bíblicos para transmitir a vontade divina com clareza, autoridade e amor restaurador.",
+            "As bênçãos proféticas promovem a unidade da igreja de Deus e confortam os corações aflitos nos momentos de provação humana."
+          ],
+          "nota": "Apresente o tema ressaltando que o estudo das profecias deve sempre nos aproximar da pessoa de Jesus Cristo e transformar nossa vida."
+        },
+        {
+          "numero": 2,
+          "rotulo": "Aprofundamento Introdutório: A Natureza da Profecia",
+          "titulo": "A Candeia em Lugar Escuro — 2 Pedro 1:19",
+          "subtitulo": "",
+          "topicos": [
+            "A profecia bíblica atua como uma luz brilhante que dissipa as trevas morais e espirituais deste mundo em constante crise.",
+            "Prestar atenção à mensagem profética transforma o coração humano até que o dia da volta de Cristo clareie plenamente.",
+            "Deus não entregou a profecia para satisfazer curiosidades sobre datas ou números, mas para revelar Seu plano redentor.",
+            "A luz profética nos orienta no caminho da justiça e nos prepara adequadamente para encontrar o Senhor Jesus em glória."
+          ],
+          "nota": "Enfatize a metáfora da candeia usada por Pedro, destacando a necessidade de estudo diário e atento da palavra de Deus."
+        },
+        {
+          "numero": 3,
+          "rotulo": "A Revelação Cristocêntrica: Cristo no Centro",
+          "titulo": "A Exaltação de Cristo na Profecia — Apocalipse 19:10",
+          "subtitulo": "",
+          "topicos": [
+            "O testemunho de Jesus é a essência do dom profético e o centro vivo de toda a mensagem revelada na Bíblia Sagrada.",
+            "Todas as profecias bíblicas convergem para o sacrifício supremo de Cristo na cruz e Sua vitória gloriosa sobre o mal.",
+            "Estudar o apocalipse sem colocar Jesus no centro transforma a mensagem em meros diagramas sem poder salvador de vida.",
+            "Ao revelá-lo como Salvador, a palavra profética desperta em nós a adoração sincera e o amor profundo pelo Redentor."
+          ],
+          "nota": "Oriente a classe a buscar a pessoa de Jesus em cada símbolo profético estudado nos livros de Daniel e Apocalipse."
+        },
+        {
+          "numero": 4,
+          "rotulo": "O Alvo da Profecia: Conduzir a Jesus",
+          "titulo": "Encontrando Jesus nas Escrituras — Lucas 24:27",
+          "subtitulo": "",
+          "topicos": [
+            "No caminho de Emaús, Jesus explicou aos discípulos o que os profetas escreveram a respeito de Sua vida e ministério.",
+            "A interpretação correta das profecias desfaz a dor do desapontamento e restaura a esperança no coração dos crentes.",
+            "Jesus é a pedra angular em Daniel e o Cordeiro vitorioso em Apocalipse, garantindo o triunfo final do Reino de Deus.",
+            "Toda revelação verdadeira nos guia de volta para a palavra de Deus, onde encontramos a presença viva do próprio Senhor."
+          ],
+          "nota": "Mostre como a experiência dos discípulos no caminho de Emaús revela o poder da Bíblia para aquecer o coração desanimado."
+        },
+        {
+          "numero": 5,
+          "rotulo": "Confirmação da Bíblia: A Inspiração Divina",
+          "titulo": "A Palavra Soprada por Deus — 2 Timóteo 3:16",
+          "subtitulo": "",
+          "topicos": [
+            "Toda a Escritura foi soprada por Deus e possui autoridade suprema para ensinar, repreender, corrigir e educar.",
+            "A palavra profética confirma a veracidade das Escrituras Sagradas como a única regra infalível de fé e de prática.",
+            "A mensagem bíblica transmite o poder transformador do Espírito Santo para habilitar o crente para toda boa obra.",
+            "A autoridade da Bíblia não provém da sabedoria humana, mas da própria voz de Deus comunicada aos Seus mensageiros."
+          ],
+          "nota": "Reforce que a palavra profética não substitui a Bíblia, mas estabelece sua autoridade inquestionável no viver diário."
+        },
+        {
+          "numero": 6,
+          "rotulo": "Homens Movidos pelo Espírito: Origem da Palavra",
+          "titulo": "Movidos pelo Espírito Santo — 2 Pedro 1:21",
+          "subtitulo": "",
+          "topicos": [
+            "A profecia nunca teve sua origem na vontade humana, mas em homens santos movidos diretamente pelo Espírito Santo.",
+            "O Espírito Santo respeitou a individualidade e o estilo dos profetas, garantindo a pureza e a fidelidade da mensagem.",
+            "Seja um médico, um boiadeiro ou um erudito, cada escritor profético transmitiu a mensagem divina com selo celestial.",
+            "Compreender a origem divina da Bíblia nos leva a aceitar seus ensinos com reverência, gratidão e inteira submissão."
+          ],
+          "nota": "Explique a harmoniosa cooperação entre a inspiração do Espírito Santo e as características pessoais dos profetas."
+        },
+        {
+          "numero": 7,
+          "rotulo": "Distinção entre Verdade e Erro: A Luz Doutrinária",
+          "titulo": "A Palavra como Filtro contra o Erro — 2 Timóteo 4:3-4",
+          "subtitulo": "",
+          "topicos": [
+            "Nos últimos dias, muitos abandonarão a sã doutrina para seguir fábulas e ensinos adaptados às suas concupiscências.",
+            "O dom de profecia atua como um escudo protetor contra o relativismo moral e as falsas interpretações da verdade.",
+            "A palavra profética separa com precisão a luz divina das trevas do engano, mantendo a igreja firme na verdade bíblica.",
+            "Apenas o estudo diligente das escrituras nos capacita a discernir entre a voz de Deus e as filosofias enganosas do mundo."
+          ],
+          "nota": "Alertar a classe sobre os perigos de relativizar os mandamentos e doutrinas bíblicas na sociedade pós-moderna."
+        },
+        {
+          "numero": 8,
+          "rotulo": "Proteção contra Fábulas Modernas: Firmeza na Fé",
+          "titulo": "Permanecendo na Sã Doutrina — 2 Timóteo 4:3",
+          "subtitulo": "",
+          "topicos": [
+            "As fábulas modernas tentam adaptar os Dez Mandamentos à cultura atual, anulando o poder da lei eterna de Deus.",
+            "O verdadeiro estudante da Bíblia rejeita inovações teológicas que contradizem os ensinamentos claros do Senhor.",
+            "A palavra profética nos mantém enraizados nos pilares da fé, impedindo que sejamos levados por ventos de doutrina.",
+            "Ao permanecer fiéis ao assim diz o Senhor, encontramos segurança espiritual e vitória sobre as ciladas do inimigo."
+          ],
+          "nota": "Promova um debate saudável sobre como manter a fidelidade aos princípios bíblicos sem cair no formalismo estéril."
+        },
+        {
+          "numero": 9,
+          "rotulo": "Fonte de Consolo nas Tribulações: Conforto Divino",
+          "titulo": "Consolem o Meu Povo — Isaías 40:1-2",
+          "subtitulo": "",
+          "topicos": [
+            "A mensagem profética não traz apenas advertências de juízo, mas transmite o consolo amoroso do Pai celestial.",
+            "Mesmo em meio ao sofrimento e às consequências dos erros humanos, Deus estende Sua graça e oferece perdão sincero.",
+            "O Espírito Santo é revelado como o Consolador que suaviza nossas dores e renova nossa esperança nas promessas.",
+            "O consolo divino nos prepara para encorajar outras pessoas que atravessam lutas e momentos de profunda dor."
+          ],
+          "nota": "Destaque o caráter compassivo de Deus, que envia Sua palavra para curar corações quebrantados e trazer paz divina."
+        },
+        {
+          "numero": 10,
+          "rotulo": "Esperança em Tempos de Crise: A Vitória Final",
+          "titulo": "O Reino Eterno de Deus — Daniel 7:13-14",
+          "subtitulo": "",
+          "topicos": [
+            "Livros proféticos como Daniel e Apocalipse surgiram em momentos de forte opressão para animar o povo perseguido.",
+            "As visões proféticas revelam que Deus continua no controle absoluto da história humana e do destino de Seus filhos.",
+            "A promessa da erradicação total do pecado e do sofrimento nos dá forças para perseverar com fidelidade exemplar.",
+            "Saber que Cristo vencerá o mal nos enche de coragem para enfrentar as provações presentes com firme esperança."
+          ],
+          "nota": "Reafirme a certeza do triunfo de Deus e da breve volta de Jesus como a maior esperança do povo remanescente."
+        },
+        {
+          "numero": 11,
+          "rotulo": "Promoção da Unidade da Igreja: Um só Propósito",
+          "titulo": "A Oração de Jesus pela Unidade — João 17:17, 21",
+          "subtitulo": "",
+          "topicos": [
+            "A palavra profética é o alicerce fundamental para a verdadeira unidade da igreja na verdade e na missão divina.",
+            "Jesus orou fervorosamente para que Seus discípulos fossem um, santificados pela verdade da palavra do Pai celestial.",
+            "A unidade cristã não significa uniformidade cultural, mas comunhão no amor, na fé e no propósito de salvar almas.",
+            "Ao aceitarmos os conselhos proféticos, superamos divisões e trabalhamos harmoniosamente no cumprimento do ide."
+          ],
+          "nota": "Enfatize que a verdadeira unidade da igreja só é possível quando todos se submetem à verdade revelada nas Escrituras."
+        },
+        {
+          "numero": 12,
+          "rotulo": "Os Dons e a Maturidade Espiritual: Plenitude",
+          "titulo": "Crescendo até a Plenitude de Cristo — Efésios 4:13",
+          "subtitulo": "",
+          "topicos": [
+            "Deus concede dons espirituais à igreja para promover o crescimento saudável e a maturidade de cada crente.",
+            "O dom de profecia conduz a comunidade de fé à plenitude de Cristo e ao conhecimento profundo do Filho de Deus.",
+            "Igreja fortalecida pelos dons proféticos não se deixa enganar por falsos mestres nem por ilusões mundanas.",
+            "O exercício correto dos dons aperfeiçoa os santos e edifica o corpo de Cristo para um testemunho poderoso."
+          ],
+          "nota": "Mostre como os dons espirituais operam em conjunto para preparar uma igreja madura, santa e atuante no mundo."
+        },
+        {
+          "numero": 13,
+          "rotulo": "O Papel do Dom Profético: Luz Menor",
+          "titulo": "O Testemunho de Jesus no Fim do Tempo — Apocalipse 12:17",
+          "subtitulo": "",
+          "topicos": [
+            "O dom profético no tempo do fim é uma bênção especial concedida à igreja para guiá-la em momentos decisivos.",
+            "Os escritos do Espírito de Profecia atuam como luz menor para guiar homens e mulheres de volta à luz maior.",
+            "O ministério profético contemporâneo não acrescenta nada à Bíblia, mas ajuda a aplicar seus eternos princípios.",
+            "Reconhecer a voz de Deus nos escritos proféticos fortalece a experiência espiritual do crente no tempo do fim."
+          ],
+          "nota": "Esclareça a relação correta entre a Bíblia como regra de fé e os escritos proféticos não canônicos na vida da igreja."
+        },
+        {
+          "numero": 14,
+          "rotulo": "O Ministério de Ellen White: Apontando para a Bíblia",
+          "titulo": "Recomendo-vos Este Livro — 2 Timóteo 3:17",
+          "subtitulo": "",
+          "topicos": [
+            "O ministério de Ellen White teve como objetivo constante exaltar a pessoa de Cristo e a autoridade da Bíblia.",
+            "Em seu último sermão público, a profetisa segurou a Bíblia Sagrada e recomendou aquele livro a toda a igreja.",
+            "Seus escritos oferecem instruções práticas para a saúde, educação, evangelismo e preparação para o fim.",
+            "A leitura fervorosa dessas mensagens proféticas renova a fé e nos impulsiona ao compromisso com a missão divina."
+          ],
+          "nota": "Destaque o testemunho histórico do compromisso de Ellen White com a supremacia da Palavra de Deus em todo o seu trabalho."
+        },
+        {
+          "numero": 15,
+          "rotulo": "Experimentando as Bênçãos: Aplicação Pessoal",
+          "titulo": "Ouvindo a Voz de Deus no Coração — Isaías 46:9-10",
+          "subtitulo": "",
+          "topicos": [
+            "Não basta possuir a Bíblia ou os livros proféticos; é preciso ler, meditar e praticar seus ensinos diariamente.",
+            "Muitos cristãos perdem grandes bênçãos espirituais porque mantêm um contato superficial com a palavra de Deus.",
+            "Deus nos convida a lembrar dos feitos passados para termos certeza absoluta de que Ele conduz o nosso futuro.",
+            "Experimentar o poder da profecia exige entrega sincera da vontade e obediência fiel aos conselhos do Senhor."
+          ],
+          "nota": "Desafie os alunos a desenvolverem um plano consistente de leitura diária da Bíblia e do Espírito de Profecia."
+        },
+        {
+          "numero": 16,
+          "rotulo": "Da Revelação à Prática: Vida de Testemunho",
+          "titulo": "Habilitados para Toda Boa Obra — 2 Timóteo 3:17",
+          "subtitulo": "",
+          "topicos": [
+            "A compreensão da palavra profética deve se traduzir em atos concretos de amor, serviço e compaixão humana.",
+            "A luz recebida do céu nos capacita a ajudar pessoas em desespero, apontando o caminho do consolo e da salvação.",
+            "O estudo da profecia transforma o caráter do crente, tornando-o perfeitamente habilitado para toda boa obra.",
+            "Um testemunho vivo e fundamentado na Palavra atrai outros para a verdade e glorifica o nome do Pai celestial."
+          ],
+          "nota": "Conclua enfatizando que a teologia precisa resultar em prática amorosa e engajamento ativo no serviço missionário."
+        },
+        {
+          "numero": 17,
+          "rotulo": "Síntese dos Aprendizados: Resumo Trimestral",
+          "titulo": "As Cinco Grandes Bênçãos — 2 Pedro 1:19-21",
+          "subtitulo": "",
+          "topicos": [
+            "A palavra profética exalta a Cristo, confirma a Bíblia e separa com clareza a verdade das fábulas terrenas.",
+            "As profecias trazem consolo profundo nas aflições e promovem a unidade harmoniosa da igreja no cumprimento da missão.",
+            "Ao longo das treze lições do trimestre, vimos como Deus usou mensageiros inspirados para orientar Seu povo.",
+            "Guardar a palavra profética no coração é a garantia de vitória espiritual até a vinda gloriosa do Rei dos reis."
+          ],
+          "nota": "Faça um resumo dinâmico destacando a coerência e a beleza do dom de profecia ao longo de toda a história humana."
+        },
+        {
+          "numero": 18,
+          "rotulo": "Conclusão e Apelo: Aceitando a Palavra",
+          "titulo": "A Vinda da Estrela da Alva — Apocalipse 21:4",
+          "subtitulo": "",
+          "topicos": [
+            "Em breve, o grande conflito terminará, o pecado será destruído e Deus enxugará dos olhos toda a lágrima.",
+            "A estrela da alva nascerá em nossos corações ao aceitarmos plenamente o conselho da palavra profética de Deus.",
+            "Hoje somos chamados a decidir em qual grupo permaneceremos: entre os que rejeitam ou os que obedecem à verdade.",
+            "Entregue sua vida inteiramente a Jesus Cristo e permita que a Palavra de Deus seja a candeia dos seus passos."
+          ],
+          "nota": "Faça um apelo fervoroso à dedicação total a Cristo e ao estudo diário da Bíblia Sagrada."
+        }
+      ],
+      "aprofundamentos": [
+        {
+          "titulo": "O Princípio Cristocêntrico na Interpretação Profética",
+          "texto": "A interpretação das profecias bíblicas deve ser sempre fundamentada na pessoa e na obra de Jesus Cristo. Ao longo das Escrituras, a revelação profética não foi entregue por Deus para satisfazer a curiosidade humana sobre números, datas ou acontecimentos mirabolantes. Seu propósito supremo é revelar o Salvador, exaltar Seu sacrifício na cruz e apresentar Sua vitória definitiva sobre as forças do mal. Quando o estudo profético se afasta de Cristo, corre-se o risco de transformar a verdade divina em especulações estéreis e teorias humanas que não possuem poder para converter nem transformar o coração do crente.\n\nNo caminho de Emaús, o próprio Cristo ressuscitado estabeleceu o modelo hermenêutico correto ao percorrer os escritos de Moisés e de todos os profetas, explicando aos discípulos o que constava a Seu respeito em todas as Escrituras. Essa abordagem cristocêntrica demonstra que tanto no livro de Daniel quanto no Apocalipse, os símbolos, impérios e juízos apontam para a soberania do Cordeiro de Deus. Jesus é o Filho do Homem em Daniel 7, a Pedra Angular em Daniel 2 e o Rei dos reis em Apocalipse 19. A profecia ganha seu real sentido quando conduz a comunidade de fé a uma adoração sincera e renovada à pessoa do Senhor.\n\nEsse mesmo princípio deve governar a leitura e a aplicação dos escritos de Ellen G. White no tempo do fim. O ministério profético não canônico foi concedido à igreja remanescente não para substituir a Bíblia nem para criar uma nova regra de fé, mas para guiar os crentes de volta às Escrituras Sagradas e exaltar a beleza do caráter de Jesus. Ao manter Cristo como o centro inabalável de toda a revelação profética, a igreja é preservada de desvios doutrinários e motivada a viver uma fé viva, graciosa e focada na breve volta de nosso Senhor e Redentor.",
+          "paragrafos": [
+            "A interpretação das profecias bíblicas deve ser sempre fundamentada na pessoa e na obra de Jesus Cristo. Ao longo das Escrituras, a revelação profética não foi entregue por Deus para satisfazer a curiosidade humana sobre números, datas ou acontecimentos mirabolantes. Seu propósito supremo é revelar o Salvador, exaltar Seu sacrifício na cruz e apresentar Sua vitória definitiva sobre as forças do mal. Quando o estudo profético se afasta de Cristo, corre-se o risco de transformar a verdade divina em especulações estéreis e teorias humanas que não possuem poder para converter nem transformar o coração do crente.",
+            "No caminho de Emaús, o próprio Cristo ressuscitado estabeleceu o modelo hermenêutico correto ao percorrer os escritos de Moisés e de todos os profetas, explicando aos discípulos o que constava a Seu respeito em todas as Escrituras. Essa abordagem cristocêntrica demonstra que tanto no livro de Daniel quanto no Apocalipse, os símbolos, impérios e juízos apontam para a soberania do Cordeiro de Deus. Jesus é o Filho do Homem em Daniel 7, a Pedra Angular em Daniel 2 e o Rei dos reis em Apocalipse 19. A profecia ganha seu real sentido quando conduz a comunidade de fé a uma adoração sincera e renovada à pessoa do Senhor.",
+            "Esse mesmo princípio deve governar a leitura e a aplicação dos escritos de Ellen G. White no tempo do fim. O ministério profético não canônico foi concedido à igreja remanescente não para substituir a Bíblia nem para criar uma nova regra de fé, mas para guiar os crentes de volta às Escrituras Sagradas e exaltar a beleza do caráter de Jesus. Ao manter Cristo como o centro inabalável de toda a revelação profética, a igreja é preservada de desvios doutrinários e motivada a viver uma fé viva, graciosa e focada na breve volta de nosso Senhor e Redentor."
+          ]
+        },
+        {
+          "titulo": "A Inspiração Divina e a Autoridade da Palavra",
+          "texto": "A doutrina da inspiração bíblica ensina que a Palavra de Deus veio até nós mediante a atuação direta do Espírito Santo na vida e na mente de mensageiros humanos escolhidos. Como afirma o apóstolo Pedro, a profecia nunca foi produzida por vontade humana, mas homens santos falaram da parte de Deus movidos pelo Espírito Santo. A palavra grega utilizada por Paulo em Segunda Timóteo para descrever essa inspiração é \"theopneustos\", indicando que cada ensino da Bíblia foi soprado pela própria boca de Deus para instruir, repreender, corrigir e educar a humanidade na justiça.\n\nÉ fundamental compreender que o Espírito Santo não anulou a individualidade, o vocabulário, o estilo ou a personalidade dos escritores bíblicos ao inspirá-los. Quer fossem eruditos como Paulo, médicos como Lucas ou agricultores como Amós, o Espírito guiou as mentes humanas para que transmitissem com perfeita fidelidade o pensamento divino. Essa harmoniosa união entre o divino e o humano confere às Escrituras Sagradas uma autoridade suprema e inquestionável, tornando a Bíblia a única regra infalível de fé, doutrina e prática para a igreja de Deus em todos os tempos e culturas.\n\nA aceitação da autoridade bíblica exige que toda mensagem, ensino ou manifestação espiritual seja testada e julgada pelo padrão do \"assim diz o Senhor\". O dom de profecia concedido à igreja remanescente atua justamente para confirmar a veracidade das Escrituras e defender os crentes contra as fábulas modernas e o relativismo doutrinário. Quando a igreja se submete à Palavra inspirada, ela encontra segurança espiritual, clareza teológica e a capacitação necessária para que o servo de Deus seja perfeito e habilitado para toda boa obra.",
+          "paragrafos": [
+            "A doutrina da inspiração bíblica ensina que a Palavra de Deus veio até nós mediante a atuação direta do Espírito Santo na vida e na mente de mensageiros humanos escolhidos. Como afirma o apóstolo Pedro, a profecia nunca foi produzida por vontade humana, mas homens santos falaram da parte de Deus movidos pelo Espírito Santo. A palavra grega utilizada por Paulo em Segunda Timóteo para descrever essa inspiração é \"theopneustos\", indicando que cada ensino da Bíblia foi soprado pela própria boca de Deus para instruir, repreender, corrigir e educar a humanidade na justiça.",
+            "É fundamental compreender que o Espírito Santo não anulou a individualidade, o vocabulário, o estilo ou a personalidade dos escritores bíblicos ao inspirá-los. Quer fossem eruditos como Paulo, médicos como Lucas ou agricultores como Amós, o Espírito guiou as mentes humanas para que transmitissem com perfeita fidelidade o pensamento divino. Essa harmoniosa união entre o divino e o humano confere às Escrituras Sagradas uma autoridade suprema e inquestionável, tornando a Bíblia a única regra infalível de fé, doutrina e prática para a igreja de Deus em todos os tempos e culturas.",
+            "A aceitação da autoridade bíblica exige que toda mensagem, ensino ou manifestação espiritual seja testada e julgada pelo padrão do \"assim diz o Senhor\". O dom de profecia concedido à igreja remanescente atua justamente para confirmar a veracidade das Escrituras e defender os crentes contra as fábulas modernas e o relativismo doutrinário. Quando a igreja se submete à Palavra inspirada, ela encontra segurança espiritual, clareza teológica e a capacitação necessária para que o servo de Deus seja perfeito e habilitado para toda boa obra."
+          ]
+        },
+        {
+          "titulo": "O Dom Profético como Fonte de Consolo e Esperança",
+          "texto": "Uma das funções mais nobres e profundas da palavra profética é oferecer consolo e esperança ao povo de Deus durante seus momentos de aflição e provação. Embora os profetas fossem frequentemente chamados para advertir contra o pecado e anunciar juízos divinos, a mensagem profética carrega em seu cerne o lenitivo e a ternura do Pai celestial. No livro de Isaías, a ordem divina ecoa com clareza: \"Consolem, consolem o meu povo\". Essa mensagem de conforto foi transmitida em um contexto de crise e exílio iminente, assegurando que o Senhor jamais abandona Seus filhos na dor.\n\nAs grandes profecias apocalípticas de Daniel e Apocalipse surgiram igualmente em cenários de severa opressão e perseguição contra a comunidade de fé. Nesses momentos em que as circunstâncias terrenas pareciam totalmente fora de controle, as visões proféticas rasgaram o véu do tempo para revelar que Deus continua regendo soberanamente a história humana. A palavra profética garante que as forças do mal têm um limite estabelecido por Deus e que o sofrimento presente dará lugar à vitória eterna do Reino dos céus, onde não haverá mais dor, nem choro, nem morte.\n\nAlém disso, o Espírito Santo, que inspirou a palavra profética, é identificado por Jesus como o outro Consolador, que habita nos crentes para suavizar as dores e renovar as forças. O conforto recebido mediante as promessas proféticas não deve parar no indivíduo, mas deve nos capacitar a acolher, encorajar e fortalecer outras pessoas que sofrem. O ministério profético de Ellen White desempenhou essa mesma missão consoladora nos momentos de desapontamento da igreja, apontando para a presença contínua de Cristo e para a bendita esperança do lar eterno.",
+          "paragrafos": [
+            "Uma das funções mais nobres e profundas da palavra profética é oferecer consolo e esperança ao povo de Deus durante seus momentos de aflição e provação. Embora os profetas fossem frequentemente chamados para advertir contra o pecado e anunciar juízos divinos, a mensagem profética carrega em seu cerne o lenitivo e a ternura do Pai celestial. No livro de Isaías, a ordem divina ecoa com clareza: \"Consolem, consolem o meu povo\". Essa mensagem de conforto foi transmitida em um contexto de crise e exílio iminente, assegurando que o Senhor jamais abandona Seus filhos na dor.",
+            "As grandes profecias apocalípticas de Daniel e Apocalipse surgiram igualmente em cenários de severa opressão e perseguição contra a comunidade de fé. Nesses momentos em que as circunstâncias terrenas pareciam totalmente fora de controle, as visões proféticas rasgaram o véu do tempo para revelar que Deus continua regendo soberanamente a história humana. A palavra profética garante que as forças do mal têm um limite estabelecido por Deus e que o sofrimento presente dará lugar à vitória eterna do Reino dos céus, onde não haverá mais dor, nem choro, nem morte.",
+            "Além disso, o Espírito Santo, que inspirou a palavra profética, é identificado por Jesus como o outro Consolador, que habita nos crentes para suavizar as dores e renovar as forças. O conforto recebido mediante as promessas proféticas não deve parar no indivíduo, mas deve nos capacitar a acolher, encorajar e fortalecer outras pessoas que sofrem. O ministério profético de Ellen White desempenhou essa mesma missão consoladora nos momentos de desapontamento da igreja, apontando para a presença contínua de Cristo e para a bendita esperança do lar eterno."
+          ]
+        },
+        {
+          "titulo": "A Unidade Doutrinária e o Cumprimento da Missão",
+          "texto": "A palavra profética desempenha um papel indispensável na promoção e preservação da unidade da igreja de Deus ao longo da história sagrada. Na oração intercessória registrada no evangelho de João, Jesus pediu ao Pai que Seus discípulos fossem santificados na verdade e que permanecessem unidos em um só propósito de amor e missão. Essa unidade cristã autêntica não é alcançada por meio de acordos ecumênicos vagos ou liturgias padronizadas, mas mediante o retorno sincero e irrestrito à Palavra de Deus e a aceitação dos conselhos proféticos enviados pelo Senhor.\n\nDeus concedeu os dons espirituais, incluindo o dom de profecia, com o objetivo claro de edificar o corpo de Cristo até que todos alcancemos a unidade da fé e do conhecimento do Filho de Deus. O dom profético atua como um elemento agregador e protetor, que impede a comunidade de fé de se fragmentar diante de ventos de doutrina e ensinamentos enganosos. Quando os membros da igreja compartilham da mesma compreensão profética e aceitam as orientações do Espírito de Profecia, surge uma harmonia profunda de visão, amor fraterno e cooperação no trabalho evangélico.\n\nEssa unidade doutrinária e espiritual não é um fim em si mesma, mas o meio essencial para que a igreja cumpra sua missão global de pregar o evangelho ao mundo. Uma igreja unida pela mensagem profética torna-se um testemunho vivo do poder de Deus perante as nações e atua com eficácia na preparação de um povo para o retorno de Jesus. Ao valorizar e obedecer à palavra profética, a igreja remanescente cumpre seu papel profético na história, proclamando a verdade presente com amor, autoridade e poder restaurador.",
+          "paragrafos": [
+            "A palavra profética desempenha um papel indispensável na promoção e preservação da unidade da igreja de Deus ao longo da história sagrada. Na oração intercessória registrada no evangelho de João, Jesus pediu ao Pai que Seus discípulos fossem santificados na verdade e que permanecessem unidos em um só propósito de amor e missão. Essa unidade cristã autêntica não é alcançada por meio de acordos ecumênicos vagos ou liturgias padronizadas, mas mediante o retorno sincero e irrestrito à Palavra de Deus e a aceitação dos conselhos proféticos enviados pelo Senhor.",
+            "Deus concedeu os dons espirituais, incluindo o dom de profecia, com o objetivo claro de edificar o corpo de Cristo até que todos alcancemos a unidade da fé e do conhecimento do Filho de Deus. O dom profético atua como um elemento agregador e protetor, que impede a comunidade de fé de se fragmentar diante de ventos de doutrina e ensinamentos enganosos. Quando os membros da igreja compartilham da mesma compreensão profética e aceitam as orientações do Espírito de Profecia, surge uma harmonia profunda de visão, amor fraterno e cooperação no trabalho evangélico.",
+            "Essa unidade doutrinária e espiritual não é um fim em si mesma, mas o meio essencial para que a igreja cumpra sua missão global de pregar o evangelho ao mundo. Uma igreja unida pela mensagem profética torna-se um testemunho vivo do poder de Deus perante as nações e atua com eficácia na preparação de um povo para o retorno de Jesus. Ao valorizar e obedecer à palavra profética, a igreja remanescente cumpre seu papel profético na história, proclamando a verdade presente com amor, autoridade e poder restaurador."
+          ]
+        }
+      ],
+      "guiaAluno": {
+        "titulo": "Lição 13 — Bênçãos da Palavra Profética",
+        "subtitulo": "Guia Prático de Aplicação Pessoal",
+        "textoGuardar": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção, para a educação na justiça. (2 Timóteo 3:16)",
+        "referencia": "2 Timóteo 3:16",
+        "objetivo": "Dedicar tempo diário à leitura atenta da Bíblia e dos escritos do Espírito de Profecia, permitindo que a luz da palavra ilumine suas decisões diárias. Buscar aplicar os princípios proféticos na promoção da unidade comunitária e no testemunho pessoal do amor de Cristo aos necessitados. Vivenciar o consolo das promessas divinas e renovar a esperança na breve volta de Jesus Cristo Nosso Senhor.",
+        "reflexoes": [
+          {
+            "titulo": "Cristo como o Centro de Toda Profecia",
+            "reflexao": "A profecia bíblica não foi entregue por Deus como um enigma intelectual ou um passatempo sobre o futuro, mas como a revelação graciosa da pessoa e da vitória de Jesus Cristo. Quando estudamos as Escrituras Sagradas sob uma perspectiva cristocêntrica, cada símbolo de Daniel e Apocalipse ganha vida e reforça nosso amor pelo Salvador. A palavra profética fortalece nossa fé ao nos mostrar que o Senhor dos exércitos reina sobre a história e conduz Seus filhos com segurança.",
+            "pergunta": "Como o seu estudo das profecias bíblicas tem aproximado você da pessoa de Jesus e transformado a sua maneira de adorá-Lo no dia a dia?"
+          },
+          {
+            "titulo": "A Palavra Profética como Filtro para a Verdade",
+            "reflexao": "Vivemos em uma época caracterizada pelo relativismo moral e pela disseminação de filosofias que buscam adaptar os mandamentos divinos aos desejos humanos e às fábulas modernas. A palavra profética atua como um filtro divino e infalível, separando a verdade clara do erro enganoso e protegendo a igreja contra os desvios doutrinários. Ao nos apegarmos ao assim diz o Senhor, encontramos firmeza e discernimento para caminhar com segurança em meio às trevas morais do mundo atual.",
+            "pergunta": "De que maneira prática você tem usado as Escrituras e os conselhos proféticos para avaliar os ensinos e tendências culturais que surgem ao seu redor?"
+          },
+          {
+            "titulo": "Consolo e Unidade por Meio da Palavra",
+            "reflexao": "As bênçãos da palavra profética alcançam o ápice quando trazem conforto nos momentos de dor e promovem a unidade harmoniosa da igreja no cumprimento da missão evangélica. O Deus de toda a consolação nos oferece Sua Palavra para suavizar nossas dores, enxugar nossas lágrimas e nos capacitar a ser canais de bênção para os necessitados. Quando nos submetemos aos ensinos divinos, superamos divergências pessoais e trabalhamos juntos na preparação do mundo para o breve regresso de Jesus.",
+            "pergunta": "Qual ação concreta você pode realizar esta semana para consolar alguém que sofre ou para promover a unidade e a paz em sua comunidade local?"
+          }
+        ],
+        "checklist": [
+          "Mantive meu momento diário de oração e estudo da Bíblia?",
+          "Orei pela missão mundial e local?",
+          "Pratiquei alguma missão esta semana?"
+        ]
+      },
+      "capa": "img/licoes/licao-2026-4t-13.png"
+    }
+
+  },
+  {
     id: 12,
     titulo: "Revelações proféticas no tempo do fim",
     data: "12 de Dezembro de 2026",
